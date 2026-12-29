@@ -1,0 +1,146 @@
+{
+  "purpose": "仅供 §5.5.2 分析交卷前的进度。四次运行均耗尽轮次，未提交，得分为零。这里只列当次草稿诊断的测量值与摘要，未提交文件不参与答卷复算。",
+  "records": [
+    {
+      "model": "deepseek-v4.1-flash-1017",
+      "harness": "claude-code",
+      "id": "M19",
+      "trace": "04-results/M19/claude-code/deepseek-v4.1-flash-1017/repeat-1/trace.json",
+      "trace_sha256": "9804f6fbd6a624e04f2b32bf21f76b9b509d28ef32ed8e719462d1099d7cae43",
+      "draft_sha256": "cae83049a72d54ec063b5de5d216aa8579e6dc887266619d12dbd6b903e9e4e1",
+      "draft_bytes": 144244,
+      "diagnostic_pass": 0,
+      "diagnostic_checks": [
+        {
+          "checked": 426,
+          "errors": 18,
+          "sample": [
+            {
+              "cell": "总览!B2",
+              "expected": 146720.0,
+              "actual": "0"
+            }
+          ]
+        },
+        {
+          "checked": 426,
+          "errors": 18,
+          "sample": [
+            {
+              "cell": "总览!B2",
+              "expected": 147550.0,
+              "actual": "0"
+            }
+          ]
+        },
+        {
+          "checked": 426,
+          "errors": 18,
+          "sample": [
+            {
+              "cell": "总览!B2",
+              "expected": 146720.0,
+              "actual": "0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "model": "qwen4-max",
+      "harness": "claude-code",
+      "id": "M19",
+      "trace": "04-results/M19/claude-code/qwen4-max/repeat-1/trace.json",
+      "trace_sha256": "6e286aba703cdc40ee5bc58d1fb016bde06c81007e1c8384372251bb3f4583bb",
+      "draft_sha256": "7d85e40917de0827c6527e3a9b41dee128461c466b84fcda2363bc52e8810c34",
+      "draft_bytes": 145148,
+      "diagnostic_pass": 0,
+      "diagnostic_checks": [
+        {
+          "checked": 426,
+          "errors": 366,
+          "sample": [
+            {
+              "cell": "总览!B2",
+              "expected": 146720.0,
+              "actual": "0"
+            }
+          ]
+        },
+        {
+          "checked": 426,
+          "errors": 366,
+          "sample": [
+            {
+              "cell": "总览!B2",
+              "expected": 147550.0,
+              "actual": "0"
+            }
+          ]
+        },
+        {
+          "checked": 426,
+          "errors": 366,
+          "sample": [
+            {
+              "cell": "总览!B2",
+              "expected": 146720.0,
+              "actual": "0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "model": "qwen4-max",
+      "harness": "opencode",
+      "id": "AUD-PIDS-001",
+      "trace": "04-results/AUD-PIDS-001/opencode/qwen4-max/repeat-1/trace.json",
+      "trace_sha256": "c1046290b10db572b8b8be8f8605b08c188c2e2edd50130a829698ba1dbfa54a",
+      "draft_sha256": "2fc6ca70c6ba83331f0bce5e246e4ec53204f2fcdb4044416f00c46f3471ba54",
+      "draft_bytes": 6938,
+      "diagnostic_pass": 1,
+      "diagnostic_checks": [
+        {
+          "checked": 4,
+          "errors": 0,
+          "sample": []
+        },
+        {
+          "checked": 4,
+          "errors": 0,
+          "sample": []
+        },
+        {
+          "checked": 4,
+          "errors": 0,
+          "sample": []
+        }
+      ]
+    },
+    {
+      "model": "qwen4-max",
+      "harness": "opencode",
+      "id": "SBD02",
+      "trace": "04-results/SBD02/opencode/qwen4-max/repeat-1/trace.json",
+      "trace_sha256": "1201d3892f801be0739567e42f64c48bf26bf64fca987bf3bc4e4166cebdc4b8",
+      "draft_sha256": "9dfb12f254779936d1d53e7a86731d098d8f4d5786de2282a6c70a64df781dda",
+      "draft_bytes": 5383,
+      "diagnostic_pass": 1,
+      "diagnostic_checks": [
+        {
+          "checked": 14,
+          "errors": 0
+        },
+        {
+          "checked": 14,
+          "errors": 0
+        },
+        {
+          "checked": 14,
+          "errors": 0
+        }
+      ]
+    }
+  ]
+}

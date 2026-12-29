@@ -1,0 +1,49 @@
+{
+  "id": "AUD-PIDS-008",
+  "model": "kimi-k3.1-pro",
+  "harness": "Pi",
+  "suite": "audit10",
+  "difficulty": "hard",
+  "repeat": 1,
+  "state": "submitted",
+  "submitted": 1,
+  "score": 1,
+  "category": "通过",
+  "artifact_sha256": "2b5bb2bb089ff306cd3796b51108942936dc7ba261317c0ad5dcd8d94fcb6042",
+  "task_hash": "b064b44deac5b18cfe7a5b060fb701ba306313b50fc09a8845c65b27ea2b6634",
+  "plan_id": "b227207209b77697023063f75200aa99b9598e37659c67ccc7a19795694c19aa",
+  "trace_sha256": "9f3bb2e877bb90fd620dd5bb84a38c2aa84d40e8f7eac214f9ee41f28982d2a8",
+  "metrics": {
+    "turns": 8,
+    "tools": 19,
+    "tools_failed": 0,
+    "elapsed_ms": 62305,
+    "http_requests": 8,
+    "input_tokens": 25352,
+    "output_tokens": 1845
+  },
+  "grading_detail": {
+    "score": 1,
+    "targets": 7,
+    "checkpoints": {
+      "preservation": "passed",
+      "scenarios": {
+        "base": {
+          "checked": 12,
+          "passed": 12,
+          "failures": []
+        },
+        "change-1": {
+          "checked": 12,
+          "passed": 12,
+          "failures": []
+        },
+        "change-2": {
+          "checked": 12,
+          "passed": 12,
+          "failures": []
+        }
+      }
+    }
+  }
+}

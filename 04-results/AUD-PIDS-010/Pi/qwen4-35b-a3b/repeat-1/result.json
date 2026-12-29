@@ -1,0 +1,107 @@
+{
+  "id": "AUD-PIDS-010",
+  "model": "qwen4-35b-a3b",
+  "harness": "Pi",
+  "suite": "audit10",
+  "difficulty": "hard",
+  "repeat": 1,
+  "state": "submitted",
+  "submitted": 1,
+  "score": 0,
+  "category": "原始场景不符",
+  "artifact_sha256": "abe9a80d1edd9a6493c9974cc1af648d657c8c5bbe798ed7fcace2f8173bd4a1",
+  "task_hash": "ae6b703a6537e5856eb3a7b2991e3ac1dbbab3c4340c07655dc5511eaccd2e9a",
+  "plan_id": "f1faef04324ba91c3fc2b31bd9f3f0070bf164db741ff76dbfd9d09e4ce5ce80",
+  "trace_sha256": "5aa16f4f592ece61d17c149920ae47c0612b2328eb453a46ea7e9a8cde811fb4",
+  "metrics": {
+    "turns": 15,
+    "tools": 18,
+    "tools_failed": 4,
+    "elapsed_ms": 43676,
+    "http_requests": 15,
+    "input_tokens": 56899,
+    "output_tokens": 1989
+  },
+  "grading_detail": {
+    "score": 0,
+    "targets": 6,
+    "checkpoints": {
+      "preservation": "passed",
+      "scenarios": {
+        "base": {
+          "checked": 14,
+          "passed": 10,
+          "failures": [
+            {
+              "sheet": "Debt Schedule",
+              "cell": "E10",
+              "actual": 0,
+              "expected": 600
+            },
+            {
+              "sheet": "Debt Schedule",
+              "cell": "E13",
+              "actual": 142.5,
+              "expected": 114
+            },
+            {
+              "sheet": "Cash Forecast",
+              "cell": "E11",
+              "actual": 1600,
+              "expected": 1000
+            },
+            {
+              "sheet": "Balance Sheet",
+              "cell": "E6",
+              "actual": 1600,
+              "expected": 1000
+            }
+          ]
+        },
+        "change-1": {
+          "checked": 14,
+          "passed": 10,
+          "failures": [
+            {
+              "sheet": "Debt Schedule",
+              "cell": "E10",
+              "actual": 0,
+              "expected": 1900
+            },
+            {
+              "sheet": "Debt Schedule",
+              "cell": "E13",
+              "actual": 391,
+              "expected": 229.5
+            },
+            {
+              "sheet": "Cash Forecast",
+              "cell": "E11",
+              "actual": 2900,
+              "expected": 1000
+            },
+            {
+              "sheet": "Balance Sheet",
+              "cell": "E6",
+              "actual": 2900,
+              "expected": 1000
+            }
+          ]
+        },
+        "change-2": {
+          "checked": 14,
+          "passed": 14,
+          "failures": []
+        }
+      }
+    },
+    "rule": "dynamic_recalculation",
+    "scenario": "base",
+    "first_failure": {
+      "sheet": "Debt Schedule",
+      "cell": "E10",
+      "actual": 0,
+      "expected": 600
+    }
+  }
+}

@@ -1,0 +1,641 @@
+{
+  "id": "MB4-H10",
+  "model": "deepseek-v4.1-flash-1214",
+  "harness": "Pi",
+  "suite": "mb10-v4",
+  "difficulty": "hard",
+  "repeat": 2,
+  "state": "submitted",
+  "submitted": 1,
+  "score": 0,
+  "category": "原始场景不符",
+  "artifact_sha256": "e6c6fce92bc7bf7ae2c68e3d8bd535a05b902b937dae48ada4cfe99805428540",
+  "task_hash": "c89032943e5799c3a2bacb4493d66cfa4f5eaec2a930fa7f7bb0085772523e42",
+  "plan_id": "287a4efd2fb516618de0c487a3bb071330c6ba427e5549163282cbb3ee0f0cee",
+  "trace_sha256": "896392828a14d10a79bde5335d73f4b644bb0e876368d211786f4e7b8dc7d042",
+  "metrics": {
+    "turns": 32,
+    "tools": 33,
+    "tools_failed": 4,
+    "elapsed_ms": 97785,
+    "http_requests": 32,
+    "input_tokens": 426673,
+    "output_tokens": 6245
+  },
+  "grading_detail": {
+    "passed": false,
+    "structure": true,
+    "original": false,
+    "passed_cases": 0,
+    "cases": [
+      {
+        "case": "原始业务数据",
+        "passed": false,
+        "checks": 216,
+        "errors": 161,
+        "examples": [
+          {
+            "cell": "C6",
+            "metric": "计费（万份）",
+            "expected": 120.0,
+            "got": "150"
+          },
+          {
+            "cell": "D6",
+            "metric": "期初水位（元/份）",
+            "expected": 1.05,
+            "got": "1.4"
+          },
+          {
+            "cell": "E6",
+            "metric": "费前净值（元/份）",
+            "expected": 0.975,
+            "got": "0.78"
+          },
+          {
+            "cell": "G6",
+            "metric": "费后净值（元/份）",
+            "expected": 0.975,
+            "got": "0.78"
+          },
+          {
+            "cell": "H6",
+            "metric": "期末水位（元/份）",
+            "expected": 1.05,
+            "got": "1.4"
+          }
+        ]
+      },
+      {
+        "case": "产品费率表与申赎流水换序",
+        "passed": false,
+        "checks": 216,
+        "errors": 161,
+        "examples": [
+          {
+            "cell": "C6",
+            "metric": "计费（万份）",
+            "expected": 120.0,
+            "got": "150"
+          },
+          {
+            "cell": "D6",
+            "metric": "期初水位（元/份）",
+            "expected": 1.05,
+            "got": "1.4"
+          },
+          {
+            "cell": "E6",
+            "metric": "费前净值（元/份）",
+            "expected": 0.975,
+            "got": "0.78"
+          },
+          {
+            "cell": "G6",
+            "metric": "费后净值（元/份）",
+            "expected": 0.975,
+            "got": "0.78"
+          },
+          {
+            "cell": "H6",
+            "metric": "期末水位（元/份）",
+            "expected": 1.05,
+            "got": "1.4"
+          }
+        ]
+      },
+      {
+        "case": "首期回撤后创新高",
+        "passed": false,
+        "checks": 216,
+        "errors": 160,
+        "examples": [
+          {
+            "cell": "C6",
+            "metric": "计费（万份）",
+            "expected": 120.0,
+            "got": "163.636363636364"
+          },
+          {
+            "cell": "D6",
+            "metric": "期初水位（元/份）",
+            "expected": 1.05,
+            "got": "1.1"
+          },
+          {
+            "cell": "E6",
+            "metric": "费前净值（元/份）",
+            "expected": 0.975,
+            "got": "0.715"
+          },
+          {
+            "cell": "G6",
+            "metric": "费后净值（元/份）",
+            "expected": 0.975,
+            "got": "0.715"
+          },
+          {
+            "cell": "H6",
+            "metric": "期末水位（元/份）",
+            "expected": 1.05,
+            "got": "1.1"
+          }
+        ]
+      },
+      {
+        "case": "首期恰好到水位",
+        "passed": false,
+        "checks": 216,
+        "errors": 160,
+        "examples": [
+          {
+            "cell": "C6",
+            "metric": "计费（万份）",
+            "expected": 120.0,
+            "got": "158.333333333333"
+          },
+          {
+            "cell": "D6",
+            "metric": "期初水位（元/份）",
+            "expected": 1.05,
+            "got": "1.2"
+          },
+          {
+            "cell": "E6",
+            "metric": "费前净值（元/份）",
+            "expected": 0.975,
+            "got": "0.738947368421053"
+          },
+          {
+            "cell": "G6",
+            "metric": "费后净值（元/份）",
+            "expected": 0.975,
+            "got": "0.738947368421053"
+          },
+          {
+            "cell": "H6",
+            "metric": "期末水位（元/份）",
+            "expected": 1.05,
+            "got": "1.2"
+          }
+        ]
+      },
+      {
+        "case": "首期申购款减少并传导至后续净值",
+        "passed": false,
+        "checks": 216,
+        "errors": 162,
+        "examples": [
+          {
+            "cell": "C6",
+            "metric": "计费（万份）",
+            "expected": 120.0,
+            "got": "141.385714285714"
+          },
+          {
+            "cell": "D6",
+            "metric": "期初水位（元/份）",
+            "expected": 1.05,
+            "got": "1.4"
+          },
+          {
+            "cell": "E6",
+            "metric": "费前净值（元/份）",
+            "expected": 0.975,
+            "got": "0.827523491967263"
+          },
+          {
+            "cell": "G6",
+            "metric": "费后净值（元/份）",
+            "expected": 0.975,
+            "got": "0.827523491967263"
+          },
+          {
+            "cell": "H6",
+            "metric": "期末水位（元/份）",
+            "expected": 1.05,
+            "got": "1.4"
+          }
+        ]
+      },
+      {
+        "case": "次期赎回归属修订",
+        "passed": false,
+        "checks": 216,
+        "errors": 161,
+        "examples": [
+          {
+            "cell": "C6",
+            "metric": "计费（万份）",
+            "expected": 120.0,
+            "got": "150"
+          },
+          {
+            "cell": "D6",
+            "metric": "期初水位（元/份）",
+            "expected": 1.05,
+            "got": "1.4"
+          },
+          {
+            "cell": "E6",
+            "metric": "费前净值（元/份）",
+            "expected": 0.975,
+            "got": "0.78"
+          },
+          {
+            "cell": "G6",
+            "metric": "费后净值（元/份）",
+            "expected": 0.975,
+            "got": "0.78"
+          },
+          {
+            "cell": "H6",
+            "metric": "期末水位（元/份）",
+            "expected": 1.05,
+            "got": "1.4"
+          }
+        ]
+      },
+      {
+        "case": "末期赎回只影响当期收盘",
+        "passed": false,
+        "checks": 216,
+        "errors": 161,
+        "examples": [
+          {
+            "cell": "C6",
+            "metric": "计费（万份）",
+            "expected": 120.0,
+            "got": "150"
+          },
+          {
+            "cell": "D6",
+            "metric": "期初水位（元/份）",
+            "expected": 1.05,
+            "got": "1.4"
+          },
+          {
+            "cell": "E6",
+            "metric": "费前净值（元/份）",
+            "expected": 0.975,
+            "got": "0.78"
+          },
+          {
+            "cell": "G6",
+            "metric": "费后净值（元/份）",
+            "expected": 0.975,
+            "got": "0.78"
+          },
+          {
+            "cell": "H6",
+            "metric": "期末水位（元/份）",
+            "expected": 1.05,
+            "got": "1.4"
+          }
+        ]
+      },
+      {
+        "case": "下调费率且首期已发生报酬",
+        "passed": false,
+        "checks": 216,
+        "errors": 161,
+        "examples": [
+          {
+            "cell": "C6",
+            "metric": "计费（万份）",
+            "expected": 120.0,
+            "got": "149.122807017544"
+          },
+          {
+            "cell": "D6",
+            "metric": "期初水位（元/份）",
+            "expected": 1.05,
+            "got": "1.425"
+          },
+          {
+            "cell": "E6",
+            "metric": "费前净值（元/份）",
+            "expected": 0.975,
+            "got": "0.784588235294118"
+          },
+          {
+            "cell": "G6",
+            "metric": "费后净值（元/份）",
+            "expected": 0.975,
+            "got": "0.784588235294118"
+          },
+          {
+            "cell": "H6",
+            "metric": "期末水位（元/份）",
+            "expected": 1.05,
+            "got": "1.425"
+          }
+        ]
+      },
+      {
+        "case": "一只产品豁免报酬，水位继续滚动",
+        "passed": false,
+        "checks": 216,
+        "errors": 154,
+        "examples": [
+          {
+            "cell": "C6",
+            "metric": "计费（万份）",
+            "expected": 120.0,
+            "got": "150"
+          },
+          {
+            "cell": "D6",
+            "metric": "期初水位（元/份）",
+            "expected": 1.05,
+            "got": "1.4"
+          },
+          {
+            "cell": "E6",
+            "metric": "费前净值（元/份）",
+            "expected": 0.975,
+            "got": "0.78"
+          },
+          {
+            "cell": "G6",
+            "metric": "费后净值（元/份）",
+            "expected": 0.975,
+            "got": "0.78"
+          },
+          {
+            "cell": "H6",
+            "metric": "期末水位（元/份）",
+            "expected": 1.05,
+            "got": "1.4"
+          }
+        ]
+      },
+      {
+        "case": "初始份额与水位变动",
+        "passed": false,
+        "checks": 216,
+        "errors": 162,
+        "examples": [
+          {
+            "cell": "C6",
+            "metric": "计费（万份）",
+            "expected": 102.0,
+            "got": "150"
+          },
+          {
+            "cell": "D6",
+            "metric": "期初水位（元/份）",
+            "expected": 1.09,
+            "got": "1.4"
+          },
+          {
+            "cell": "E6",
+            "metric": "费前净值（元/份）",
+            "expected": 1.1470588235294117,
+            "got": "0.78"
+          },
+          {
+            "cell": "F6",
+            "metric": "报酬（万元）",
+            "expected": 0.873,
+            "got": "0"
+          },
+          {
+            "cell": "G6",
+            "metric": "费后净值（元/份）",
+            "expected": 1.1385,
+            "got": "0.78"
+          }
+        ]
+      },
+      {
+        "case": "末期总资产回落至水位以下",
+        "passed": false,
+        "checks": 216,
+        "errors": 160,
+        "examples": [
+          {
+            "cell": "C6",
+            "metric": "计费（万份）",
+            "expected": 120.0,
+            "got": "150"
+          },
+          {
+            "cell": "D6",
+            "metric": "期初水位（元/份）",
+            "expected": 1.05,
+            "got": "1.4"
+          },
+          {
+            "cell": "E6",
+            "metric": "费前净值（元/份）",
+            "expected": 0.975,
+            "got": "0.78"
+          },
+          {
+            "cell": "G6",
+            "metric": "费后净值（元/份）",
+            "expected": 0.975,
+            "got": "0.78"
+          },
+          {
+            "cell": "H6",
+            "metric": "期末水位（元/份）",
+            "expected": 1.05,
+            "got": "1.4"
+          }
+        ]
+      },
+      {
+        "case": "申购跨期重归属",
+        "passed": false,
+        "checks": 216,
+        "errors": 162,
+        "examples": [
+          {
+            "cell": "C6",
+            "metric": "计费（万份）",
+            "expected": 120.0,
+            "got": "150"
+          },
+          {
+            "cell": "D6",
+            "metric": "期初水位（元/份）",
+            "expected": 1.05,
+            "got": "1.4"
+          },
+          {
+            "cell": "E6",
+            "metric": "费前净值（元/份）",
+            "expected": 0.975,
+            "got": "0.78"
+          },
+          {
+            "cell": "G6",
+            "metric": "费后净值（元/份）",
+            "expected": 0.975,
+            "got": "0.78"
+          },
+          {
+            "cell": "H6",
+            "metric": "期末水位（元/份）",
+            "expected": 1.05,
+            "got": "1.4"
+          }
+        ]
+      },
+      {
+        "case": "一次回撤后仅恢复到旧高水位",
+        "passed": false,
+        "checks": 216,
+        "errors": 161,
+        "examples": [
+          {
+            "cell": "C6",
+            "metric": "计费（万份）",
+            "expected": 120.0,
+            "got": "150"
+          },
+          {
+            "cell": "D6",
+            "metric": "期初水位（元/份）",
+            "expected": 1.05,
+            "got": "1.4"
+          },
+          {
+            "cell": "E6",
+            "metric": "费前净值（元/份）",
+            "expected": 0.975,
+            "got": "0.78"
+          },
+          {
+            "cell": "G6",
+            "metric": "费后净值（元/份）",
+            "expected": 0.975,
+            "got": "0.78"
+          },
+          {
+            "cell": "H6",
+            "metric": "期末水位（元/份）",
+            "expected": 1.05,
+            "got": "1.4"
+          }
+        ]
+      },
+      {
+        "case": "申购登记簿末笔金额调整",
+        "passed": false,
+        "checks": 216,
+        "errors": 161,
+        "examples": [
+          {
+            "cell": "C6",
+            "metric": "计费（万份）",
+            "expected": 120.0,
+            "got": "150"
+          },
+          {
+            "cell": "D6",
+            "metric": "期初水位（元/份）",
+            "expected": 1.05,
+            "got": "1.4"
+          },
+          {
+            "cell": "E6",
+            "metric": "费前净值（元/份）",
+            "expected": 0.975,
+            "got": "0.78"
+          },
+          {
+            "cell": "G6",
+            "metric": "费后净值（元/份）",
+            "expected": 0.975,
+            "got": "0.78"
+          },
+          {
+            "cell": "H6",
+            "metric": "期末水位（元/份）",
+            "expected": 1.05,
+            "got": "1.4"
+          }
+        ]
+      },
+      {
+        "case": "赎回登记簿末笔份额调整",
+        "passed": false,
+        "checks": 216,
+        "errors": 161,
+        "examples": [
+          {
+            "cell": "C6",
+            "metric": "计费（万份）",
+            "expected": 120.0,
+            "got": "150"
+          },
+          {
+            "cell": "D6",
+            "metric": "期初水位（元/份）",
+            "expected": 1.05,
+            "got": "1.4"
+          },
+          {
+            "cell": "E6",
+            "metric": "费前净值（元/份）",
+            "expected": 0.975,
+            "got": "0.78"
+          },
+          {
+            "cell": "G6",
+            "metric": "费后净值（元/份）",
+            "expected": 0.975,
+            "got": "0.78"
+          },
+          {
+            "cell": "H6",
+            "metric": "期末水位（元/份）",
+            "expected": 1.05,
+            "got": "1.4"
+          }
+        ]
+      },
+      {
+        "case": "第三只产品首期份额调整，隔离不同产品的传导",
+        "passed": false,
+        "checks": 216,
+        "errors": 161,
+        "examples": [
+          {
+            "cell": "C6",
+            "metric": "计费（万份）",
+            "expected": 120.0,
+            "got": "150"
+          },
+          {
+            "cell": "D6",
+            "metric": "期初水位（元/份）",
+            "expected": 1.05,
+            "got": "1.4"
+          },
+          {
+            "cell": "E6",
+            "metric": "费前净值（元/份）",
+            "expected": 0.975,
+            "got": "0.78"
+          },
+          {
+            "cell": "G6",
+            "metric": "费后净值（元/份）",
+            "expected": 0.975,
+            "got": "0.78"
+          },
+          {
+            "cell": "H6",
+            "metric": "期末水位（元/份）",
+            "expected": 1.05,
+            "got": "1.4"
+          }
+        ]
+      }
+    ]
+  }
+}

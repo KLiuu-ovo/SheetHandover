@@ -1,0 +1,26 @@
+{
+  "id": "M15",
+  "model": "qwen4-max",
+  "harness": "claude-code",
+  "suite": "maintenance10",
+  "difficulty": "easy",
+  "repeat": 1,
+  "state": "turn_limit",
+  "submitted": 0,
+  "score": 0,
+  "category": "预算耗尽",
+  "artifact_sha256": "",
+  "task_hash": "cf144337c255a46a448713e8e93b3feda03963e9c0da71842e79e3918dcd734d",
+  "plan_id": "eab94773b89664d85a96c4dc6d3ae3685b8f5cc2244998a835f6cbb657e3ae8f",
+  "trace_sha256": "6e85fc8f8b5df0dfe6d68ca28454e3e199bb407c22f58a59e95568e28eabe499",
+  "metrics": {
+    "turns": 20,
+    "tools": 20,
+    "tools_failed": 0,
+    "elapsed_ms": 81881,
+    "http_requests": 20,
+    "input_tokens": 239804,
+    "output_tokens": 3598
+  },
+  "grading_detail": null
+}

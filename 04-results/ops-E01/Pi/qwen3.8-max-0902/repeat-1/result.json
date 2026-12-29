@@ -1,0 +1,34 @@
+{
+  "id": "ops-E01",
+  "model": "qwen3.8-max-0902",
+  "harness": "Pi",
+  "suite": "ops10",
+  "difficulty": "easy",
+  "repeat": 1,
+  "state": "submitted",
+  "submitted": 1,
+  "score": 0,
+  "category": "固定约束不符",
+  "artifact_sha256": "8d84452d9554f64f731f4bb80ca97826021e42ba4f8f52106df3ae92993b04f2",
+  "task_hash": "0aa2f7657f3c8830ae160c1f7103a417e7a75b0b890d1f6e8ffc87e2d8d2c05a",
+  "plan_id": "6cb2e56c37fabcd9ebd81682ca846284252db6da0d3f81aa25e93670c3d3bf5f",
+  "trace_sha256": "f47cdc617f6265a22684e500eb009aa1c36e7a99ba3f161229b04213463e178b",
+  "metrics": {
+    "turns": 19,
+    "tools": 19,
+    "tools_failed": 1,
+    "elapsed_ms": 86848,
+    "http_requests": 19,
+    "input_tokens": 95071,
+    "output_tokens": 5057
+  },
+  "grading_detail": {
+    "score": 0,
+    "rule": "template",
+    "detail": "Summary!B4 缺少公式",
+    "checkpoints": {
+      "template": "failed",
+      "scenarios": {}
+    }
+  }
+}

@@ -1,0 +1,5 @@
+﻿模型,框架,是否补充变更,公告E110,明细C99,审批E80参考,审批E80实际,文件
+kimi-k3.1-pro,Pi,0,446978000000,446978000000,release,release,04-results/SBD09/Pi/kimi-k3.1-pro/repeat-1/output.xlsx
+kimi-k3.1-pro,Pi,1,446978000000,451978000000,return,release,04-results/SBD09/Pi/kimi-k3.1-pro/repeat-1/output.xlsx
+qwen4-max,claude-code,0,446978000000,446978000000,release,release,04-results/SBD09/claude-code/qwen4-max/repeat-1/output.xlsx
+qwen4-max,claude-code,1,446978000000,451978000000,return,release,04-results/SBD09/claude-code/qwen4-max/repeat-1/output.xlsx

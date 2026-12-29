@@ -1,0 +1,110 @@
+{
+  "id": "M20",
+  "model": "deepseek-v4.1-flash-1017",
+  "harness": "opencode",
+  "suite": "maintenance10",
+  "difficulty": "medium",
+  "repeat": 1,
+  "state": "submitted",
+  "submitted": 1,
+  "score": 0,
+  "category": "原始场景不符",
+  "artifact_sha256": "c277f21786fbdc3e0b61d2c1cd5500f85e17358e2ae60cd5c8cf0410702ed24a",
+  "task_hash": "8b5fd58c626eec2a235a27575ad02ff142d1269030bf799e12fbe865f3e096f7",
+  "plan_id": "886c12ac84b0097ab3122372810fe16d2d93ea940bd3bc2f690447e58604c11f",
+  "trace_sha256": "e78d2692fce24571f99681f60053851c51af8a39624106293cddc2b4ace12f83",
+  "metrics": {
+    "turns": 19,
+    "tools": 18,
+    "tools_failed": 0,
+    "elapsed_ms": 75203,
+    "http_requests": 19,
+    "input_tokens": 237709,
+    "output_tokens": 3226
+  },
+  "grading_detail": {
+    "score": 0,
+    "checkpoints": {
+      "template": "passed",
+      "scenarios": {
+        "base": {
+          "checked": 582,
+          "passed": 578,
+          "failures": [
+            {
+              "cell": "分配!I49",
+              "expected": 15,
+              "actual": "0"
+            },
+            {
+              "cell": "分配!J49",
+              "expected": 3217,
+              "actual": "3202"
+            },
+            {
+              "cell": "总览!C2",
+              "expected": 65237,
+              "actual": "65222"
+            },
+            {
+              "cell": "总览!D2",
+              "expected": 0,
+              "actual": "15"
+            }
+          ]
+        },
+        "change1": {
+          "checked": 582,
+          "passed": 574,
+          "failures": [
+            {
+              "cell": "分配!I41",
+              "expected": 13,
+              "actual": "0"
+            },
+            {
+              "cell": "分配!J41",
+              "expected": 3726,
+              "actual": "3713"
+            },
+            {
+              "cell": "总览!C2",
+              "expected": 81323,
+              "actual": "81310"
+            },
+            {
+              "cell": "总览!D2",
+              "expected": 0,
+              "actual": "13"
+            },
+            {
+              "cell": "分配!I89",
+              "expected": 19,
+              "actual": "0"
+            },
+            {
+              "cell": "分配!J89",
+              "expected": 2987,
+              "actual": "2968"
+            },
+            {
+              "cell": "总览!C3",
+              "expected": 83129,
+              "actual": "83110"
+            },
+            {
+              "cell": "总览!D3",
+              "expected": 0,
+              "actual": "19"
+            }
+          ]
+        },
+        "change2": {
+          "checked": 582,
+          "passed": 582,
+          "failures": []
+        }
+      }
+    }
+  }
+}

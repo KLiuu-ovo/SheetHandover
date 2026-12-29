@@ -1,0 +1,103 @@
+{
+  "id": "MB4-E05",
+  "model": "qwen4-35b-a3b",
+  "harness": "Pi",
+  "suite": "mb10-v4",
+  "difficulty": "easy",
+  "repeat": 1,
+  "state": "submitted",
+  "submitted": 1,
+  "score": 1,
+  "category": "通过",
+  "artifact_sha256": "8fcedf56f1eb84d507a19728ebebe6ebfb08cc89f2b42eebf0d3dec7dc185771",
+  "task_hash": "f165ca0b2a8480a9ece05138b5c4b5f38f3cc58c2df74b4e766bdb665cf45649",
+  "plan_id": "e05ea63a9d978dab5adf06f34773cfaebd659b3a1e9f5c709bdd221da5e0cf16",
+  "trace_sha256": "c543266980a48110c13357a10ff09553e46cee33457d091406fdf7d4fc245017",
+  "metrics": {
+    "turns": 16,
+    "tools": 17,
+    "tools_failed": 3,
+    "elapsed_ms": 49969,
+    "http_requests": 16,
+    "input_tokens": 79924,
+    "output_tokens": 1911
+  },
+  "grading_detail": {
+    "passed": true,
+    "structure": true,
+    "original": true,
+    "passed_cases": 10,
+    "cases": [
+      {
+        "case": "原始业务数据",
+        "passed": true,
+        "checks": 155,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "场次顺序改变",
+        "passed": true,
+        "checks": 155,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "末场改价，保留原退款额",
+        "passed": true,
+        "checks": 155,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "原全退场次改为部分退款",
+        "passed": true,
+        "checks": 155,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "首场扩大售票规模",
+        "passed": true,
+        "checks": 155,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "同一票款改按免服务费结算",
+        "passed": true,
+        "checks": 155,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "末批退款更正为原零退款场次全额退票",
+        "passed": true,
+        "checks": 155,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "中段场次费率上调至百分之一",
+        "passed": true,
+        "checks": 155,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "相同总退款在异费率场次间重新分配",
+        "passed": true,
+        "checks": 155,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "主档轮换，按标识和当前行序重建报表",
+        "passed": true,
+        "checks": 155,
+        "errors": 0,
+        "examples": []
+      }
+    ]
+  }
+}

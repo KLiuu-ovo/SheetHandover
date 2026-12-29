@@ -1,0 +1,26 @@
+{
+  "id": "SBD08",
+  "model": "deepseek-v4.1-flash-1214",
+  "harness": "Pi",
+  "suite": "v5-r1",
+  "difficulty": "hard",
+  "repeat": 3,
+  "state": "turn_limit",
+  "submitted": 0,
+  "score": 0,
+  "category": "预算耗尽",
+  "artifact_sha256": "",
+  "task_hash": "a7245283395c87610af1f67873e88e91cfafce01b568aed77dc9631ffcd4f5b9",
+  "plan_id": "d53bead3c1a1adc49d25c74e8f7464feef5f6d58339fb6b174e780b4348ce341",
+  "trace_sha256": "ac8227c9918a8b7cc30d566f74555961e8868cbbf47a8d2d0a1a2c1d2c8c79cd",
+  "metrics": {
+    "turns": 120,
+    "tools": 121,
+    "tools_failed": 1,
+    "elapsed_ms": 375358,
+    "http_requests": 120,
+    "input_tokens": 2793824,
+    "output_tokens": 25157
+  },
+  "grading_detail": null
+}

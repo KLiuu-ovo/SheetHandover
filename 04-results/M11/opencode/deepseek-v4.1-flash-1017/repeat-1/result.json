@@ -1,0 +1,171 @@
+{
+  "id": "M11",
+  "model": "deepseek-v4.1-flash-1017",
+  "harness": "opencode",
+  "suite": "maintenance10",
+  "difficulty": "hard",
+  "repeat": 1,
+  "state": "submitted",
+  "submitted": 1,
+  "score": 0,
+  "category": "原始场景不符",
+  "artifact_sha256": "2b86220cff89f906298e582bc9ee40612bc63a4be7fcf6d667fd6750d2e76c0f",
+  "task_hash": "c79f00b79d9d86c4f864c451cf6119c708644cb7a9076a96871201c726cdc32a",
+  "plan_id": "08cc15e0bc25c23e5cbb6492ff6fbe6d8390c23120c04a067ff110d62e026389",
+  "trace_sha256": "adf2d8a55c0d0a82c99a3e83c77a5c58cba453ed72fba91f8d524c2e0455a543",
+  "metrics": {
+    "turns": 19,
+    "tools": 18,
+    "tools_failed": 0,
+    "elapsed_ms": 101105,
+    "http_requests": 19,
+    "input_tokens": 271047,
+    "output_tokens": 3128
+  },
+  "grading_detail": {
+    "score": 0,
+    "checkpoints": {
+      "template": "passed",
+      "scenarios": {
+        "base": {
+          "checked": 100,
+          "passed": 92,
+          "failures": [
+            {
+              "cell": "季报!B2",
+              "expected": 554.8,
+              "actual": "0"
+            },
+            {
+              "cell": "季报!C2",
+              "expected": 16.1,
+              "actual": "0"
+            },
+            {
+              "cell": "季报!B3",
+              "expected": 177.9,
+              "actual": "0"
+            },
+            {
+              "cell": "季报!C3",
+              "expected": 15,
+              "actual": "0"
+            },
+            {
+              "cell": "季报!B4",
+              "expected": 416.4,
+              "actual": "0"
+            },
+            {
+              "cell": "季报!C4",
+              "expected": 13.3,
+              "actual": "0"
+            },
+            {
+              "cell": "季报!B5",
+              "expected": 619.5,
+              "actual": "0"
+            },
+            {
+              "cell": "季报!C5",
+              "expected": 13.9,
+              "actual": "0"
+            }
+          ]
+        },
+        "change1": {
+          "checked": 100,
+          "passed": 92,
+          "failures": [
+            {
+              "cell": "季报!B2",
+              "expected": 554.8,
+              "actual": "0"
+            },
+            {
+              "cell": "季报!C2",
+              "expected": 16.1,
+              "actual": "0"
+            },
+            {
+              "cell": "季报!B3",
+              "expected": 177.9,
+              "actual": "0"
+            },
+            {
+              "cell": "季报!C3",
+              "expected": 15,
+              "actual": "0"
+            },
+            {
+              "cell": "季报!B4",
+              "expected": 416.4,
+              "actual": "0"
+            },
+            {
+              "cell": "季报!C4",
+              "expected": 13.3,
+              "actual": "0"
+            },
+            {
+              "cell": "季报!B5",
+              "expected": 716.7,
+              "actual": "0"
+            },
+            {
+              "cell": "季报!C5",
+              "expected": 49.8,
+              "actual": "0"
+            }
+          ]
+        },
+        "change2": {
+          "checked": 100,
+          "passed": 92,
+          "failures": [
+            {
+              "cell": "季报!B2",
+              "expected": 554.8,
+              "actual": "0"
+            },
+            {
+              "cell": "季报!C2",
+              "expected": 16.1,
+              "actual": "0"
+            },
+            {
+              "cell": "季报!B3",
+              "expected": 177.9,
+              "actual": "0"
+            },
+            {
+              "cell": "季报!C3",
+              "expected": 15,
+              "actual": "0"
+            },
+            {
+              "cell": "季报!B4",
+              "expected": 416.4,
+              "actual": "0"
+            },
+            {
+              "cell": "季报!C4",
+              "expected": 13.3,
+              "actual": "0"
+            },
+            {
+              "cell": "季报!B5",
+              "expected": 694.8,
+              "actual": "0"
+            },
+            {
+              "cell": "季报!C5",
+              "expected": 42.6,
+              "actual": "0"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "SBD06",
+  "model": "qwen4-max",
+  "harness": "opencode",
+  "suite": "v5-r1",
+  "difficulty": "medium",
+  "repeat": 1,
+  "state": "turn_limit",
+  "submitted": 0,
+  "score": 0,
+  "category": "预算耗尽",
+  "artifact_sha256": "",
+  "task_hash": "23698d2a23fa38d48c5428a14eaf0e78beee5b28502b412b5e8b98a5a6df6638",
+  "plan_id": "487648398cdf8436f71425ac415cb19dae432c8339b7386d84ef0489328e251f",
+  "trace_sha256": "8a1f3dc0258edd11b29e8114bf87335a669eb9da4e3518f13b4831619943203b",
+  "metrics": {
+    "turns": 44,
+    "tools": 45,
+    "tools_failed": 1,
+    "elapsed_ms": 238443,
+    "http_requests": 44,
+    "input_tokens": 1044856,
+    "output_tokens": 12771
+  },
+  "grading_detail": null
+}

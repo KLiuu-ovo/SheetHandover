@@ -1,0 +1,36 @@
+{
+  "id": "AUD-PIDS-007",
+  "model": "deepseek-v4.1-flash-1017",
+  "harness": "claude-code",
+  "suite": "audit10",
+  "difficulty": "hard",
+  "repeat": 1,
+  "state": "submitted",
+  "submitted": 1,
+  "score": 0,
+  "category": "固定约束不符",
+  "artifact_sha256": "d8f00b4d7f060f4cb4384adba99c49c69c8befe7df36ba7c55fddd20c548b80f",
+  "task_hash": "7f01818669ea33293b63cd756888bf3324366fa1010aa86de544646592d40a17",
+  "plan_id": "18faecadaf9d69ab6870e91fd00a77955a04fcf1318a86d99a23a1782cd00e7e",
+  "trace_sha256": "828be160a6a3f33c4d0bf2bf1c1cd814ca4d3e556abcb8e29eae9e0f31eaee6a",
+  "metrics": {
+    "turns": 7,
+    "tools": 6,
+    "tools_failed": 0,
+    "elapsed_ms": 22869,
+    "http_requests": 7,
+    "input_tokens": 45619,
+    "output_tokens": 1231
+  },
+  "grading_detail": {
+    "score": 0,
+    "rule": "preservation",
+    "errors": [
+      "unsupported_workbook_extension"
+    ],
+    "checkpoints": {
+      "preservation": "failed",
+      "scenarios": {}
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "MB4-E06",
+  "model": "qwen4-max",
+  "harness": "opencode",
+  "suite": "mb10-v4",
+  "difficulty": "easy",
+  "repeat": 1,
+  "state": "turn_limit",
+  "submitted": 0,
+  "score": 0,
+  "category": "预算耗尽",
+  "artifact_sha256": "",
+  "task_hash": "e15dcc3c823af4e29852e458ee9437ad2be0291665d1eef79faf3bed8bad8834",
+  "plan_id": "6921bae3d6544320b9e88737fd815c9dd92a2d29749301d9909a271e631dd9d3",
+  "trace_sha256": "14c2ab7167c70b9182bf4a3c6c65c8297c9c873c5aafb2c85fa882664b3e0c8a",
+  "metrics": {
+    "turns": 20,
+    "tools": 20,
+    "tools_failed": 0,
+    "elapsed_ms": 142399,
+    "http_requests": 20,
+    "input_tokens": 220591,
+    "output_tokens": 5324
+  },
+  "grading_detail": null
+}

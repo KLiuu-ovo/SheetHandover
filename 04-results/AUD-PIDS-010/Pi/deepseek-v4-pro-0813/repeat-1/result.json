@@ -1,0 +1,49 @@
+{
+  "id": "AUD-PIDS-010",
+  "model": "deepseek-v4-pro-0813",
+  "harness": "Pi",
+  "suite": "audit10",
+  "difficulty": "hard",
+  "repeat": 1,
+  "state": "submitted",
+  "submitted": 1,
+  "score": 1,
+  "category": "通过",
+  "artifact_sha256": "fcef151f5d45926d9df5ae4d5c0d6cb8a777ca7091a1ef3e2fff78df89e38463",
+  "task_hash": "ae6b703a6537e5856eb3a7b2991e3ac1dbbab3c4340c07655dc5511eaccd2e9a",
+  "plan_id": "2d9da7ec36fa2a80079ada6c94879831f482513d47351865eb78359a5e6e2bf3",
+  "trace_sha256": "20cae4e7ce84ef6dacf73e2ad889bc5f03cf4c0c012277e1c3a74969f6cfa72f",
+  "metrics": {
+    "turns": 12,
+    "tools": 19,
+    "tools_failed": 3,
+    "elapsed_ms": 56066,
+    "http_requests": 12,
+    "input_tokens": 52233,
+    "output_tokens": 2899
+  },
+  "grading_detail": {
+    "score": 1,
+    "targets": 6,
+    "checkpoints": {
+      "preservation": "passed",
+      "scenarios": {
+        "base": {
+          "checked": 14,
+          "passed": 14,
+          "failures": []
+        },
+        "change-1": {
+          "checked": 14,
+          "passed": 14,
+          "failures": []
+        },
+        "change-2": {
+          "checked": 14,
+          "passed": 14,
+          "failures": []
+        }
+      }
+    }
+  }
+}

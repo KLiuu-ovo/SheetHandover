@@ -1,0 +1,161 @@
+{
+  "id": "M11",
+  "model": "deepseek-v4.1-flash-1214",
+  "harness": "Pi",
+  "suite": "maintenance10",
+  "difficulty": "hard",
+  "repeat": 2,
+  "state": "submitted",
+  "submitted": 1,
+  "score": 0,
+  "category": "原始场景不符",
+  "artifact_sha256": "db280a8e1be585d7a648209a89a7573c147b4f174fe65b249fc097cb3206b503",
+  "task_hash": "c79f00b79d9d86c4f864c451cf6119c708644cb7a9076a96871201c726cdc32a",
+  "plan_id": "495407bbec5ebfc2d83ae9c4e7147f2125d13ba3f717b80d61c5f7cda0ec59c9",
+  "trace_sha256": "31dcb6c2ff649cc1884fed7bd1bd7337dae34a1e8f3e453e84885944a263fe0b",
+  "metrics": {
+    "turns": 27,
+    "tools": 29,
+    "tools_failed": 0,
+    "elapsed_ms": 81809,
+    "http_requests": 27,
+    "input_tokens": 281922,
+    "output_tokens": 4548
+  },
+  "grading_detail": {
+    "score": 0,
+    "checkpoints": {
+      "template": "passed",
+      "scenarios": {
+        "base": {
+          "checked": 100,
+          "passed": 92,
+          "failures": [
+            {
+              "cell": "季报!B2",
+              "expected": 554.8,
+              "actual": "0"
+            },
+            {
+              "cell": "季报!C2",
+              "expected": 16.1,
+              "actual": "18.9"
+            },
+            {
+              "cell": "季报!B3",
+              "expected": 177.9,
+              "actual": "0"
+            },
+            {
+              "cell": "季报!C3",
+              "expected": 15,
+              "actual": "18.4"
+            },
+            {
+              "cell": "季报!B4",
+              "expected": 416.4,
+              "actual": "0"
+            },
+            {
+              "cell": "季报!C4",
+              "expected": 13.3,
+              "actual": "18.8"
+            },
+            {
+              "cell": "季报!B5",
+              "expected": 619.5,
+              "actual": "0"
+            },
+            {
+              "cell": "季报!C5",
+              "expected": 13.9,
+              "actual": "18.3"
+            }
+          ]
+        },
+        "change1": {
+          "checked": 100,
+          "passed": 93,
+          "failures": [
+            {
+              "cell": "季报!B2",
+              "expected": 554.8,
+              "actual": "0"
+            },
+            {
+              "cell": "季报!C2",
+              "expected": 16.1,
+              "actual": "18.9"
+            },
+            {
+              "cell": "季报!B3",
+              "expected": 177.9,
+              "actual": "0"
+            },
+            {
+              "cell": "季报!C3",
+              "expected": 15,
+              "actual": "18.4"
+            },
+            {
+              "cell": "季报!B4",
+              "expected": 416.4,
+              "actual": "0"
+            },
+            {
+              "cell": "季报!C4",
+              "expected": 13.3,
+              "actual": "18.8"
+            },
+            {
+              "cell": "季报!B5",
+              "expected": 716.7,
+              "actual": "0"
+            }
+          ]
+        },
+        "change2": {
+          "checked": 100,
+          "passed": 93,
+          "failures": [
+            {
+              "cell": "季报!B2",
+              "expected": 554.8,
+              "actual": "0"
+            },
+            {
+              "cell": "季报!C2",
+              "expected": 16.1,
+              "actual": "18.9"
+            },
+            {
+              "cell": "季报!B3",
+              "expected": 177.9,
+              "actual": "0"
+            },
+            {
+              "cell": "季报!C3",
+              "expected": 15,
+              "actual": "18.4"
+            },
+            {
+              "cell": "季报!B4",
+              "expected": 416.4,
+              "actual": "0"
+            },
+            {
+              "cell": "季报!C4",
+              "expected": 13.3,
+              "actual": "18.8"
+            },
+            {
+              "cell": "季报!B5",
+              "expected": 694.8,
+              "actual": "0"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

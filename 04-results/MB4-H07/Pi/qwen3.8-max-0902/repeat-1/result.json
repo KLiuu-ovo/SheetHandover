@@ -1,0 +1,717 @@
+{
+  "id": "MB4-H07",
+  "model": "qwen3.8-max-0902",
+  "harness": "Pi",
+  "suite": "mb10-v4",
+  "difficulty": "hard",
+  "repeat": 1,
+  "state": "submitted",
+  "submitted": 1,
+  "score": 0,
+  "category": "原始场景不符",
+  "artifact_sha256": "bf0733491b0f2357b93a40b03e02f2ade53f96d972f8c9ab9c385cd133f46b09",
+  "task_hash": "0f19735b577d0f0408d9f038ba9fa873d02b298cbb006aa181a7915e795fa17c",
+  "plan_id": "a8ff177c4f0a84c1a627f13a240b1b18baac5eccba128b417aaf22567896123b",
+  "trace_sha256": "7a47d1b6b80e35dc3ac726a6a39083ac9bf4e0e9a59f8616589e992da47cda02",
+  "metrics": {
+    "turns": 20,
+    "tools": 20,
+    "tools_failed": 1,
+    "elapsed_ms": 162905,
+    "http_requests": 20,
+    "input_tokens": 211292,
+    "output_tokens": 12837
+  },
+  "grading_detail": {
+    "passed": false,
+    "structure": true,
+    "original": false,
+    "passed_cases": 0,
+    "cases": [
+      {
+        "case": "原始业务数据",
+        "passed": false,
+        "checks": 144,
+        "errors": 10,
+        "examples": [
+          {
+            "cell": "L5",
+            "metric": "出资人实收（万元）",
+            "expected": 350.0,
+            "got": "0"
+          },
+          {
+            "cell": "L6",
+            "metric": "出资人实收（万元）",
+            "expected": 751.461,
+            "got": "94.156"
+          },
+          {
+            "cell": "L7",
+            "metric": "出资人实收（万元）",
+            "expected": 80.0,
+            "got": "0"
+          },
+          {
+            "cell": "L8",
+            "metric": "出资人实收（万元）",
+            "expected": 40.0,
+            "got": "0"
+          },
+          {
+            "cell": "L9",
+            "metric": "出资人实收（万元）",
+            "expected": 793.083232,
+            "got": "327.620832"
+          }
+        ]
+      },
+      {
+        "case": "异期回款行对换",
+        "passed": false,
+        "checks": 144,
+        "errors": 10,
+        "examples": [
+          {
+            "cell": "L5",
+            "metric": "出资人实收（万元）",
+            "expected": 350.0,
+            "got": "0"
+          },
+          {
+            "cell": "L6",
+            "metric": "出资人实收（万元）",
+            "expected": 751.461,
+            "got": "94.156"
+          },
+          {
+            "cell": "L7",
+            "metric": "出资人实收（万元）",
+            "expected": 80.0,
+            "got": "0"
+          },
+          {
+            "cell": "L8",
+            "metric": "出资人实收（万元）",
+            "expected": 40.0,
+            "got": "0"
+          },
+          {
+            "cell": "L9",
+            "metric": "出资人实收（万元）",
+            "expected": 793.083232,
+            "got": "327.620832"
+          }
+        ]
+      },
+      {
+        "case": "首期仅分五十，次期足额清欠",
+        "passed": false,
+        "checks": 144,
+        "errors": 10,
+        "examples": [
+          {
+            "cell": "L5",
+            "metric": "出资人实收（万元）",
+            "expected": 50.0,
+            "got": "0"
+          },
+          {
+            "cell": "L6",
+            "metric": "出资人实收（万元）",
+            "expected": 775.0,
+            "got": "0"
+          },
+          {
+            "cell": "L7",
+            "metric": "出资人实收（万元）",
+            "expected": 80.0,
+            "got": "0"
+          },
+          {
+            "cell": "L8",
+            "metric": "出资人实收（万元）",
+            "expected": 40.0,
+            "got": "0"
+          },
+          {
+            "cell": "L9",
+            "metric": "出资人实收（万元）",
+            "expected": 830.96461216,
+            "got": "155.05010016"
+          }
+        ]
+      },
+      {
+        "case": "首期分成并保留后续分成",
+        "passed": false,
+        "checks": 144,
+        "errors": 9,
+        "examples": [
+          {
+            "cell": "L5",
+            "metric": "出资人实收（万元）",
+            "expected": 1208.5,
+            "got": "229.5"
+          },
+          {
+            "cell": "L7",
+            "metric": "出资人实收（万元）",
+            "expected": 80.0,
+            "got": "0"
+          },
+          {
+            "cell": "L8",
+            "metric": "出资人实收（万元）",
+            "expected": 40.0,
+            "got": "0"
+          },
+          {
+            "cell": "L9",
+            "metric": "出资人实收（万元）",
+            "expected": 793.083232,
+            "got": "327.620832"
+          },
+          {
+            "cell": "L11",
+            "metric": "出资人实收（万元）",
+            "expected": 11.0,
+            "got": "0"
+          }
+        ]
+      },
+      {
+        "case": "第二期延长至九个月",
+        "passed": false,
+        "checks": 144,
+        "errors": 10,
+        "examples": [
+          {
+            "cell": "L5",
+            "metric": "出资人实收（万元）",
+            "expected": 350.0,
+            "got": "0"
+          },
+          {
+            "cell": "L6",
+            "metric": "出资人实收（万元）",
+            "expected": 754.2915,
+            "got": "82.834"
+          },
+          {
+            "cell": "L7",
+            "metric": "出资人实收（万元）",
+            "expected": 80.0,
+            "got": "0"
+          },
+          {
+            "cell": "L8",
+            "metric": "出资人实收（万元）",
+            "expected": 40.0,
+            "got": "0"
+          },
+          {
+            "cell": "L9",
+            "metric": "出资人实收（万元）",
+            "expected": 793.083232,
+            "got": "327.620832"
+          }
+        ]
+      },
+      {
+        "case": "新增冻结次期释放",
+        "passed": false,
+        "checks": 144,
+        "errors": 10,
+        "examples": [
+          {
+            "cell": "L5",
+            "metric": "出资人实收（万元）",
+            "expected": 350.0,
+            "got": "0"
+          },
+          {
+            "cell": "L6",
+            "metric": "出资人实收（万元）",
+            "expected": 624.27,
+            "got": "0"
+          },
+          {
+            "cell": "L7",
+            "metric": "出资人实收（万元）",
+            "expected": 230.73,
+            "got": "0"
+          },
+          {
+            "cell": "L8",
+            "metric": "出资人实收（万元）",
+            "expected": 40.0,
+            "got": "0"
+          },
+          {
+            "cell": "L9",
+            "metric": "出资人实收（万元）",
+            "expected": 770.7362346208,
+            "got": "429.4238200608"
+          }
+        ]
+      },
+      {
+        "case": "首期历史冻结释放与补缴本金",
+        "passed": false,
+        "checks": 144,
+        "errors": 10,
+        "examples": [
+          {
+            "cell": "L5",
+            "metric": "出资人实收（万元）",
+            "expected": 415.0,
+            "got": "0"
+          },
+          {
+            "cell": "L6",
+            "metric": "出资人实收（万元）",
+            "expected": 775.0,
+            "got": "0"
+          },
+          {
+            "cell": "L7",
+            "metric": "出资人实收（万元）",
+            "expected": 80.0,
+            "got": "0"
+          },
+          {
+            "cell": "L8",
+            "metric": "出资人实收（万元）",
+            "expected": 40.0,
+            "got": "0"
+          },
+          {
+            "cell": "L9",
+            "metric": "出资人实收（万元）",
+            "expected": 806.55127991488,
+            "got": "266.26639149888"
+          }
+        ]
+      },
+      {
+        "case": "全额返还首期本金后追加",
+        "passed": false,
+        "checks": 144,
+        "errors": 9,
+        "examples": [
+          {
+            "cell": "L5",
+            "metric": "出资人实收（万元）",
+            "expected": 350.0,
+            "got": "0"
+          },
+          {
+            "cell": "L7",
+            "metric": "出资人实收（万元）",
+            "expected": 80.0,
+            "got": "0"
+          },
+          {
+            "cell": "L8",
+            "metric": "出资人实收（万元）",
+            "expected": 40.0,
+            "got": "0"
+          },
+          {
+            "cell": "L9",
+            "metric": "出资人实收（万元）",
+            "expected": 793.083232,
+            "got": "327.620832"
+          },
+          {
+            "cell": "L11",
+            "metric": "出资人实收（万元）",
+            "expected": 11.0,
+            "got": "0"
+          }
+        ]
+      },
+      {
+        "case": "费用重估压缩可用现金",
+        "passed": false,
+        "checks": 144,
+        "errors": 10,
+        "examples": [
+          {
+            "cell": "L5",
+            "metric": "出资人实收（万元）",
+            "expected": 350.0,
+            "got": "0"
+          },
+          {
+            "cell": "L6",
+            "metric": "出资人实收（万元）",
+            "expected": 751.461,
+            "got": "94.156"
+          },
+          {
+            "cell": "L7",
+            "metric": "出资人实收（万元）",
+            "expected": 80.0,
+            "got": "0"
+          },
+          {
+            "cell": "L8",
+            "metric": "出资人实收（万元）",
+            "expected": 40.0,
+            "got": "0"
+          },
+          {
+            "cell": "L9",
+            "metric": "出资人实收（万元）",
+            "expected": 667.582232,
+            "got": "202.119832"
+          }
+        ]
+      },
+      {
+        "case": "优先回报年率为零仍清偿旧欠",
+        "passed": false,
+        "checks": 144,
+        "errors": 10,
+        "examples": [
+          {
+            "cell": "L5",
+            "metric": "出资人实收（万元）",
+            "expected": 350.0,
+            "got": "0"
+          },
+          {
+            "cell": "L6",
+            "metric": "出资人实收（万元）",
+            "expected": 751.461,
+            "got": "94.156"
+          },
+          {
+            "cell": "L7",
+            "metric": "出资人实收（万元）",
+            "expected": 80.0,
+            "got": "0"
+          },
+          {
+            "cell": "L8",
+            "metric": "出资人实收（万元）",
+            "expected": 40.0,
+            "got": "0"
+          },
+          {
+            "cell": "L9",
+            "metric": "出资人实收（万元）",
+            "expected": 793.083232,
+            "got": "327.620832"
+          }
+        ]
+      },
+      {
+        "case": "首期恰好付清优先回报",
+        "passed": false,
+        "checks": 144,
+        "errors": 10,
+        "examples": [
+          {
+            "cell": "L5",
+            "metric": "出资人实收（万元）",
+            "expected": 350.0,
+            "got": "0"
+          },
+          {
+            "cell": "L6",
+            "metric": "出资人实收（万元）",
+            "expected": 775.0,
+            "got": "0"
+          },
+          {
+            "cell": "L7",
+            "metric": "出资人实收（万元）",
+            "expected": 80.0,
+            "got": "0"
+          },
+          {
+            "cell": "L8",
+            "metric": "出资人实收（万元）",
+            "expected": 40.0,
+            "got": "0"
+          },
+          {
+            "cell": "L9",
+            "metric": "出资人实收（万元）",
+            "expected": 825.31648864,
+            "got": "180.78044064"
+          }
+        ]
+      },
+      {
+        "case": "末期回款跨期归属改正",
+        "passed": false,
+        "checks": 144,
+        "errors": 10,
+        "examples": [
+          {
+            "cell": "L5",
+            "metric": "出资人实收（万元）",
+            "expected": 350.0,
+            "got": "0"
+          },
+          {
+            "cell": "L6",
+            "metric": "出资人实收（万元）",
+            "expected": 751.461,
+            "got": "94.156"
+          },
+          {
+            "cell": "L7",
+            "metric": "出资人实收（万元）",
+            "expected": 80.0,
+            "got": "0"
+          },
+          {
+            "cell": "L8",
+            "metric": "出资人实收（万元）",
+            "expected": 40.0,
+            "got": "0"
+          },
+          {
+            "cell": "L9",
+            "metric": "出资人实收（万元）",
+            "expected": 793.083232,
+            "got": "327.620832"
+          }
+        ]
+      },
+      {
+        "case": "追加出资延后且分成率调整",
+        "passed": false,
+        "checks": 144,
+        "errors": 9,
+        "examples": [
+          {
+            "cell": "L5",
+            "metric": "出资人实收（万元）",
+            "expected": 350.0,
+            "got": "0"
+          },
+          {
+            "cell": "L6",
+            "metric": "出资人实收（万元）",
+            "expected": 751.461,
+            "got": "94.156"
+          },
+          {
+            "cell": "L7",
+            "metric": "出资人实收（万元）",
+            "expected": 80.0,
+            "got": "0"
+          },
+          {
+            "cell": "L8",
+            "metric": "出资人实收（万元）",
+            "expected": 40.0,
+            "got": "0"
+          },
+          {
+            "cell": "L9",
+            "metric": "出资人实收（万元）",
+            "expected": 793.083232,
+            "got": "327.620832"
+          }
+        ]
+      },
+      {
+        "case": "末行回款补录金额",
+        "passed": false,
+        "checks": 144,
+        "errors": 10,
+        "examples": [
+          {
+            "cell": "L5",
+            "metric": "出资人实收（万元）",
+            "expected": 350.0,
+            "got": "0"
+          },
+          {
+            "cell": "L6",
+            "metric": "出资人实收（万元）",
+            "expected": 751.461,
+            "got": "94.156"
+          },
+          {
+            "cell": "L7",
+            "metric": "出资人实收（万元）",
+            "expected": 80.0,
+            "got": "0"
+          },
+          {
+            "cell": "L8",
+            "metric": "出资人实收（万元）",
+            "expected": 40.0,
+            "got": "0"
+          },
+          {
+            "cell": "L9",
+            "metric": "出资人实收（万元）",
+            "expected": 793.083232,
+            "got": "327.620832"
+          }
+        ]
+      },
+      {
+        "case": "末行费用调整",
+        "passed": false,
+        "checks": 144,
+        "errors": 10,
+        "examples": [
+          {
+            "cell": "L5",
+            "metric": "出资人实收（万元）",
+            "expected": 350.0,
+            "got": "0"
+          },
+          {
+            "cell": "L6",
+            "metric": "出资人实收（万元）",
+            "expected": 751.461,
+            "got": "94.156"
+          },
+          {
+            "cell": "L7",
+            "metric": "出资人实收（万元）",
+            "expected": 80.0,
+            "got": "0"
+          },
+          {
+            "cell": "L8",
+            "metric": "出资人实收（万元）",
+            "expected": 40.0,
+            "got": "0"
+          },
+          {
+            "cell": "L9",
+            "metric": "出资人实收（万元）",
+            "expected": 793.083232,
+            "got": "327.620832"
+          }
+        ]
+      },
+      {
+        "case": "末行冻结款调整",
+        "passed": false,
+        "checks": 144,
+        "errors": 10,
+        "examples": [
+          {
+            "cell": "L5",
+            "metric": "出资人实收（万元）",
+            "expected": 350.0,
+            "got": "0"
+          },
+          {
+            "cell": "L6",
+            "metric": "出资人实收（万元）",
+            "expected": 751.325,
+            "got": "94.0200000000001"
+          },
+          {
+            "cell": "L7",
+            "metric": "出资人实收（万元）",
+            "expected": 80.17,
+            "got": "0"
+          },
+          {
+            "cell": "L8",
+            "metric": "出资人实收（万元）",
+            "expected": 40.0,
+            "got": "0"
+          },
+          {
+            "cell": "L9",
+            "metric": "出资人实收（万元）",
+            "expected": 793.05077152,
+            "got": "327.76870752"
+          }
+        ]
+      },
+      {
+        "case": "末期冻结款不提前释放",
+        "passed": false,
+        "checks": 144,
+        "errors": 10,
+        "examples": [
+          {
+            "cell": "L5",
+            "metric": "出资人实收（万元）",
+            "expected": 350.0,
+            "got": "0"
+          },
+          {
+            "cell": "L6",
+            "metric": "出资人实收（万元）",
+            "expected": 751.461,
+            "got": "94.156"
+          },
+          {
+            "cell": "L7",
+            "metric": "出资人实收（万元）",
+            "expected": 80.0,
+            "got": "0"
+          },
+          {
+            "cell": "L8",
+            "metric": "出资人实收（万元）",
+            "expected": 40.0,
+            "got": "0"
+          },
+          {
+            "cell": "L9",
+            "metric": "出资人实收（万元）",
+            "expected": 793.083232,
+            "got": "327.620832"
+          }
+        ]
+      },
+      {
+        "case": "费用的实际支付期向后更正",
+        "passed": false,
+        "checks": 144,
+        "errors": 10,
+        "examples": [
+          {
+            "cell": "L5",
+            "metric": "出资人实收（万元）",
+            "expected": 350.0,
+            "got": "0"
+          },
+          {
+            "cell": "L6",
+            "metric": "出资人实收（万元）",
+            "expected": 751.461,
+            "got": "94.156"
+          },
+          {
+            "cell": "L7",
+            "metric": "出资人实收（万元）",
+            "expected": 80.28,
+            "got": "0"
+          },
+          {
+            "cell": "L8",
+            "metric": "出资人实收（万元）",
+            "expected": 39.72,
+            "got": "0"
+          },
+          {
+            "cell": "L9",
+            "metric": "出资人实收（万元）",
+            "expected": 793.08218368,
+            "got": "327.62560768"
+          }
+        ]
+      }
+    ]
+  }
+}

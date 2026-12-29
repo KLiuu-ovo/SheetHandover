@@ -1,0 +1,26 @@
+{
+  "id": "M19",
+  "model": "qwen4-max",
+  "harness": "Pi",
+  "suite": "maintenance10",
+  "difficulty": "medium",
+  "repeat": 1,
+  "state": "turn_limit",
+  "submitted": 0,
+  "score": 0,
+  "category": "预算耗尽",
+  "artifact_sha256": "",
+  "task_hash": "5ee8cafa62497c7ac2e92d02657bb845063ef4de1803e74dde28c7e23f11cdfc",
+  "plan_id": "c87698f4952746061b35a4415457f465342841481d2e05ce880a2eca13a6b4ad",
+  "trace_sha256": "964498f9d57de0c821d451c085e6a92d159c59b520045ee8519cfe97603bc550",
+  "metrics": {
+    "turns": 44,
+    "tools": 61,
+    "tools_failed": 9,
+    "elapsed_ms": 264851,
+    "http_requests": 44,
+    "input_tokens": 764737,
+    "output_tokens": 11766
+  },
+  "grading_detail": null
+}

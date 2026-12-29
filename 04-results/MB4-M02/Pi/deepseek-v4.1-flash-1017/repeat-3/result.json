@@ -1,0 +1,31 @@
+{
+  "id": "MB4-M02",
+  "model": "deepseek-v4.1-flash-1017",
+  "harness": "Pi",
+  "suite": "mb10-v4",
+  "difficulty": "medium",
+  "repeat": 3,
+  "state": "submitted",
+  "submitted": 1,
+  "score": 0,
+  "category": "固定约束不符",
+  "artifact_sha256": "2c02ddc75bf95b2b653f8da973460bfbd53b751d2034493677d4172faaf3a336",
+  "task_hash": "baac4a135293ed06fa895fef2f1fa321b66a4be6a6ca598bb36cced10dd95303",
+  "plan_id": "9850e887b1aa6f2b53ea64a41bd3464c8b00739180f48f999c3a26dfe3838a42",
+  "trace_sha256": "0f1900299d76a69875ca90d10b6fd59d5fa9818bdf3d88ab58ef6a30d63abb11",
+  "metrics": {
+    "turns": 20,
+    "tools": 27,
+    "tools_failed": 7,
+    "elapsed_ms": 48945,
+    "http_requests": 20,
+    "input_tokens": 119913,
+    "output_tokens": 3614
+  },
+  "grading_detail": {
+    "passed": false,
+    "structure": false,
+    "issue": "表头不匹配 E4",
+    "cases": []
+  }
+}

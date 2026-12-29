@@ -1,0 +1,30 @@
+{
+  "id": "M14",
+  "model": "qwen3.8-flash",
+  "harness": "Pi",
+  "suite": "maintenance10",
+  "difficulty": "hard",
+  "repeat": 1,
+  "state": "submitted",
+  "submitted": 1,
+  "score": 0,
+  "category": "固定约束不符",
+  "artifact_sha256": "fda1197bfce9037821da9bd893e9e536e5db59af1bddfa4da1c3b59aeb0e33a1",
+  "task_hash": "219b0bcb56223056028ab147f16c788de20a1ea66fffc40decf23d9419311a3a",
+  "plan_id": "7025d64962af8a520145b776845d660d6e7d4684caf563ca85dc745e4ce3f936",
+  "trace_sha256": "082de0d0609a327256d8a78f5846c59b4966242117d49d75d3fe79c6f4737086",
+  "metrics": {
+    "turns": 31,
+    "tools": 31,
+    "tools_failed": 0,
+    "elapsed_ms": 278963,
+    "http_requests": 31,
+    "input_tokens": 524392,
+    "output_tokens": 8972
+  },
+  "grading_detail": {
+    "score": 0,
+    "rule": "template_or_values",
+    "detail": "航段!J32 交接或补录值不符"
+  }
+}

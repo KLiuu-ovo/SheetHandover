@@ -1,0 +1,26 @@
+{
+  "id": "SBD01",
+  "model": "qwen4-35b-a3b",
+  "harness": "Pi",
+  "suite": "v5-r1",
+  "difficulty": "easy",
+  "repeat": 1,
+  "state": "turn_limit",
+  "submitted": 0,
+  "score": 0,
+  "category": "预算耗尽",
+  "artifact_sha256": "",
+  "task_hash": "a4f18cdf978a5dd1ecaae9cdf9fb2a289d0e188a2473ba8414ec1a5388ff6aeb",
+  "plan_id": "ef36c3f2c5b07833ab5d3325e28ce0605f55a8f84167ebb6cc8b66f71d8171d2",
+  "trace_sha256": "f7baf5ff6f46aa4be3c6e667ca15e248bd704d7c34189aae5a9c15eff6f0a48c",
+  "metrics": {
+    "turns": 20,
+    "tools": 20,
+    "tools_failed": 5,
+    "elapsed_ms": 55234,
+    "http_requests": 20,
+    "input_tokens": 201932,
+    "output_tokens": 2212
+  },
+  "grading_detail": null
+}

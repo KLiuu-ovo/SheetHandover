@@ -1,0 +1,124 @@
+{
+  "id": "MB4-M02",
+  "model": "qwen3.8-max-0902",
+  "harness": "Pi",
+  "suite": "mb10-v4",
+  "difficulty": "medium",
+  "repeat": 1,
+  "state": "submitted",
+  "submitted": 1,
+  "score": 1,
+  "category": "通过",
+  "artifact_sha256": "6b25953682b9e0625fd1d0795429e5f6080dacaf312b77dfafb80ea4468213dd",
+  "task_hash": "baac4a135293ed06fa895fef2f1fa321b66a4be6a6ca598bb36cced10dd95303",
+  "plan_id": "6cb2e56c37fabcd9ebd81682ca846284252db6da0d3f81aa25e93670c3d3bf5f",
+  "trace_sha256": "399ef9c026da57894f9d2372c4713abd37927090698cb5d27bf0a4dc884fdd54",
+  "metrics": {
+    "turns": 19,
+    "tools": 19,
+    "tools_failed": 3,
+    "elapsed_ms": 94690,
+    "http_requests": 19,
+    "input_tokens": 103173,
+    "output_tokens": 7176
+  },
+  "grading_detail": {
+    "passed": true,
+    "structure": true,
+    "original": true,
+    "passed_cases": 13,
+    "cases": [
+      {
+        "case": "原始业务数据",
+        "passed": true,
+        "checks": 36,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "只变截止日，原期后冲正转为期内",
+        "passed": true,
+        "checks": 36,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "冲正恰在截止日生效",
+        "passed": true,
+        "checks": 36,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "同单部分冲正改额",
+        "passed": true,
+        "checks": 36,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "另一店承接一笔冲正",
+        "passed": true,
+        "checks": 36,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "预授权转为扣款，新增补贴",
+        "passed": true,
+        "checks": 36,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "多次冲正的原单换店并调价",
+        "passed": true,
+        "checks": 36,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "协议汇价调整，平台改列在途",
+        "passed": true,
+        "checks": 36,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "平台净额与手续费独立调整",
+        "passed": true,
+        "checks": 36,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "末行订单补贴与末笔冲正分别调整",
+        "passed": true,
+        "checks": 36,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "两店订单换号，冲正随订单号归属",
+        "passed": true,
+        "checks": 36,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "双流水异序，未冲正店调到首行",
+        "passed": true,
+        "checks": 36,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "主档轮换，按标识和当前行序重建报表",
+        "passed": true,
+        "checks": 36,
+        "errors": 0,
+        "examples": []
+      }
+    ]
+  }
+}

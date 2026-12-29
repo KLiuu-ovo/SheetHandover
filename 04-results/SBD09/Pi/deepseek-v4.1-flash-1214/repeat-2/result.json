@@ -1,0 +1,1033 @@
+{
+  "id": "SBD09",
+  "model": "deepseek-v4.1-flash-1214",
+  "harness": "Pi",
+  "suite": "v5-r1",
+  "difficulty": "hard",
+  "repeat": 2,
+  "state": "submitted",
+  "submitted": 1,
+  "score": 0,
+  "category": "原始场景不符",
+  "artifact_sha256": "3a78621dc3a1c253caa7175cf9eb2cfb3e751f729d6a5913d2562396f4e7ad8b",
+  "task_hash": "9757d730c80b4cc5751b09d059d21af26e42363b7b6105b57138f519b58256f6",
+  "plan_id": "d53bead3c1a1adc49d25c74e8f7464feef5f6d58339fb6b174e780b4348ce341",
+  "trace_sha256": "1ec2947e157d78f5701f1e9a429d33a4ab5437d19248e1aa54cfa954ada4475e",
+  "metrics": {
+    "turns": 30,
+    "tools": 30,
+    "tools_failed": 0,
+    "elapsed_ms": 83446,
+    "http_requests": 30,
+    "input_tokens": 264168,
+    "output_tokens": 9564
+  },
+  "grading_detail": {
+    "artifact_sha256": "3a78621dc3a1c253caa7175cf9eb2cfb3e751f729d6a5913d2562396f4e7ad8b",
+    "scope_errors": [],
+    "worlds": {
+      "0": {
+        "checked": 1905,
+        "failures": [
+          {
+            "rule": "result",
+            "sheet": "每日审批",
+            "row": 53,
+            "column": 4,
+            "expected": 0,
+            "actual": 1
+          },
+          {
+            "rule": "result",
+            "sheet": "每日审批",
+            "row": 54,
+            "column": 4,
+            "expected": 0,
+            "actual": 3
+          },
+          {
+            "rule": "result",
+            "sheet": "每日审批",
+            "row": 110,
+            "column": 4,
+            "expected": 0,
+            "actual": 2
+          },
+          {
+            "rule": "result",
+            "sheet": "每日审批",
+            "row": 110,
+            "column": 5,
+            "expected": "release",
+            "actual": "return"
+          },
+          {
+            "rule": "result",
+            "sheet": "每日审批",
+            "row": 355,
+            "column": 4,
+            "expected": 0,
+            "actual": 1
+          },
+          {
+            "rule": "result",
+            "sheet": "每日审批",
+            "row": 355,
+            "column": 5,
+            "expected": "release",
+            "actual": "return"
+          },
+          {
+            "rule": "result",
+            "sheet": "每日审批",
+            "row": 364,
+            "column": 4,
+            "expected": 1,
+            "actual": 0
+          },
+          {
+            "rule": "result",
+            "sheet": "每日审批",
+            "row": 364,
+            "column": 5,
+            "expected": "return",
+            "actual": "release"
+          },
+          {
+            "rule": "result",
+            "sheet": "每日审批",
+            "row": 365,
+            "column": 4,
+            "expected": 1,
+            "actual": 0
+          },
+          {
+            "rule": "result",
+            "sheet": "每日审批",
+            "row": 365,
+            "column": 5,
+            "expected": "return",
+            "actual": "release"
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 2,
+            "column": 5,
+            "expected": 2929359519.44,
+            "actual": 0
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 2,
+            "column": 6,
+            "expected": "return",
+            "actual": "release"
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 3,
+            "column": 4,
+            "expected": 0,
+            "actual": 4
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 3,
+            "column": 5,
+            "expected": 2295603730.56,
+            "actual": 0
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 4,
+            "column": 5,
+            "expected": 2176592525.56,
+            "actual": 0
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 4,
+            "column": 6,
+            "expected": "return",
+            "actual": "release"
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 5,
+            "column": 4,
+            "expected": 0,
+            "actual": 2
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 5,
+            "column": 5,
+            "expected": 1917311508.33,
+            "actual": 0
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 6,
+            "column": 5,
+            "expected": 2086769294.44,
+            "actual": 0
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 6,
+            "column": 6,
+            "expected": "return",
+            "actual": "release"
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 7,
+            "column": 5,
+            "expected": 1928590325.0,
+            "actual": 0
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 7,
+            "column": 6,
+            "expected": "return",
+            "actual": "release"
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 8,
+            "column": 5,
+            "expected": 1829615147.22,
+            "actual": 0
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 8,
+            "column": 6,
+            "expected": "return",
+            "actual": "release"
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 9,
+            "column": 5,
+            "expected": 1521671766.67,
+            "actual": 0
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 10,
+            "column": 5,
+            "expected": 1444789126.39,
+            "actual": 0
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 10,
+            "column": 6,
+            "expected": "return",
+            "actual": "release"
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 11,
+            "column": 5,
+            "expected": 1188116944.44,
+            "actual": 0
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 12,
+            "column": 5,
+            "expected": 691873977.78,
+            "actual": 0
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 13,
+            "column": 1,
+            "expected": 3599302000000,
+            "actual": 4617785000000
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 13,
+            "column": 2,
+            "expected": 3599302000000,
+            "actual": 4617785000000
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 13,
+            "column": 4,
+            "expected": 3,
+            "actual": 4
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 13,
+            "column": 5,
+            "expected": 640832323.61,
+            "actual": 0
+          }
+        ],
+        "decisions": 378,
+        "decision_errors": 10,
+        "checkpoints": {
+          "values": {
+            "checked": 1527,
+            "passed": 1504
+          },
+          "actions": {
+            "checked": 378,
+            "passed": 368
+          },
+          "identifiers": {
+            "checked": 12,
+            "passed": 12
+          },
+          "headers": {
+            "checked": 0,
+            "passed": 0
+          }
+        }
+      },
+      "1": {
+        "checked": 1905,
+        "failures": [
+          {
+            "rule": "result",
+            "sheet": "每日审批",
+            "row": 3,
+            "column": 3,
+            "expected": 705864000000,
+            "actual": 704864000000
+          },
+          {
+            "rule": "result",
+            "sheet": "每日审批",
+            "row": 53,
+            "column": 4,
+            "expected": 0,
+            "actual": 1
+          },
+          {
+            "rule": "result",
+            "sheet": "每日审批",
+            "row": 54,
+            "column": 4,
+            "expected": 0,
+            "actual": 3
+          },
+          {
+            "rule": "result",
+            "sheet": "每日审批",
+            "row": 62,
+            "column": 4,
+            "expected": 1,
+            "actual": 0
+          },
+          {
+            "rule": "result",
+            "sheet": "每日审批",
+            "row": 62,
+            "column": 5,
+            "expected": "return",
+            "actual": "release"
+          },
+          {
+            "rule": "result",
+            "sheet": "每日审批",
+            "row": 63,
+            "column": 4,
+            "expected": 1,
+            "actual": 0
+          },
+          {
+            "rule": "result",
+            "sheet": "每日审批",
+            "row": 63,
+            "column": 5,
+            "expected": "return",
+            "actual": "release"
+          },
+          {
+            "rule": "result",
+            "sheet": "每日审批",
+            "row": 64,
+            "column": 4,
+            "expected": 1,
+            "actual": 0
+          },
+          {
+            "rule": "result",
+            "sheet": "每日审批",
+            "row": 64,
+            "column": 5,
+            "expected": "return",
+            "actual": "release"
+          },
+          {
+            "rule": "result",
+            "sheet": "每日审批",
+            "row": 110,
+            "column": 4,
+            "expected": 0,
+            "actual": 2
+          },
+          {
+            "rule": "result",
+            "sheet": "每日审批",
+            "row": 110,
+            "column": 5,
+            "expected": "release",
+            "actual": "return"
+          },
+          {
+            "rule": "result",
+            "sheet": "每日审批",
+            "row": 355,
+            "column": 4,
+            "expected": 0,
+            "actual": 1
+          },
+          {
+            "rule": "result",
+            "sheet": "每日审批",
+            "row": 355,
+            "column": 5,
+            "expected": "release",
+            "actual": "return"
+          },
+          {
+            "rule": "result",
+            "sheet": "每日审批",
+            "row": 364,
+            "column": 4,
+            "expected": 1,
+            "actual": 0
+          },
+          {
+            "rule": "result",
+            "sheet": "每日审批",
+            "row": 364,
+            "column": 5,
+            "expected": "return",
+            "actual": "release"
+          },
+          {
+            "rule": "result",
+            "sheet": "每日审批",
+            "row": 365,
+            "column": 4,
+            "expected": 1,
+            "actual": 0
+          },
+          {
+            "rule": "result",
+            "sheet": "每日审批",
+            "row": 365,
+            "column": 5,
+            "expected": "return",
+            "actual": "release"
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 2,
+            "column": 1,
+            "expected": 13289761000000,
+            "actual": 13288761000000
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 2,
+            "column": 2,
+            "expected": 13289761000000,
+            "actual": 13288761000000
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 2,
+            "column": 5,
+            "expected": 2929506741.67,
+            "actual": 0
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 2,
+            "column": 6,
+            "expected": "return",
+            "actual": "release"
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 3,
+            "column": 4,
+            "expected": 0,
+            "actual": 4
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 3,
+            "column": 5,
+            "expected": 2295603730.56,
+            "actual": 0
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 4,
+            "column": 4,
+            "expected": 1,
+            "actual": 0
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 4,
+            "column": 5,
+            "expected": 2331035275.56,
+            "actual": 0
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 4,
+            "column": 6,
+            "expected": "return",
+            "actual": "release"
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 5,
+            "column": 4,
+            "expected": 0,
+            "actual": 2
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 5,
+            "column": 5,
+            "expected": 1917311508.33,
+            "actual": 0
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 6,
+            "column": 5,
+            "expected": 2086769294.44,
+            "actual": 0
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 6,
+            "column": 6,
+            "expected": "return",
+            "actual": "release"
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 7,
+            "column": 5,
+            "expected": 1928590325.0,
+            "actual": 0
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 7,
+            "column": 6,
+            "expected": "return",
+            "actual": "release"
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 8,
+            "column": 5,
+            "expected": 1829615147.22,
+            "actual": 0
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 8,
+            "column": 6,
+            "expected": "return",
+            "actual": "release"
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 9,
+            "column": 5,
+            "expected": 1521671766.67,
+            "actual": 0
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 10,
+            "column": 5,
+            "expected": 1444789126.39,
+            "actual": 0
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 10,
+            "column": 6,
+            "expected": "return",
+            "actual": "release"
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 11,
+            "column": 5,
+            "expected": 1188116944.44,
+            "actual": 0
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 12,
+            "column": 5,
+            "expected": 691873977.78,
+            "actual": 0
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 13,
+            "column": 1,
+            "expected": 3599302000000,
+            "actual": 4617785000000
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 13,
+            "column": 2,
+            "expected": 3599302000000,
+            "actual": 4617785000000
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 13,
+            "column": 4,
+            "expected": 3,
+            "actual": 4
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 13,
+            "column": 5,
+            "expected": 640832323.61,
+            "actual": 0
+          },
+          {
+            "rule": "result",
+            "sheet": "全年结论",
+            "row": 2,
+            "column": 3,
+            "expected": 118,
+            "actual": 115
+          }
+        ],
+        "decisions": 378,
+        "decision_errors": 13,
+        "checkpoints": {
+          "values": {
+            "checked": 1527,
+            "passed": 1496
+          },
+          "actions": {
+            "checked": 378,
+            "passed": 365
+          },
+          "identifiers": {
+            "checked": 12,
+            "passed": 12
+          },
+          "headers": {
+            "checked": 0,
+            "passed": 0
+          }
+        }
+      },
+      "2": {
+        "checked": 1905,
+        "failures": [
+          {
+            "rule": "result",
+            "sheet": "每日审批",
+            "row": 3,
+            "column": 3,
+            "expected": 1723347000000,
+            "actual": 704864000000
+          },
+          {
+            "rule": "result",
+            "sheet": "每日审批",
+            "row": 53,
+            "column": 4,
+            "expected": 0,
+            "actual": 1
+          },
+          {
+            "rule": "result",
+            "sheet": "每日审批",
+            "row": 54,
+            "column": 4,
+            "expected": 0,
+            "actual": 3
+          },
+          {
+            "rule": "result",
+            "sheet": "每日审批",
+            "row": 110,
+            "column": 4,
+            "expected": 0,
+            "actual": 2
+          },
+          {
+            "rule": "result",
+            "sheet": "每日审批",
+            "row": 110,
+            "column": 5,
+            "expected": "release",
+            "actual": "return"
+          },
+          {
+            "rule": "result",
+            "sheet": "每日审批",
+            "row": 355,
+            "column": 4,
+            "expected": 0,
+            "actual": 1
+          },
+          {
+            "rule": "result",
+            "sheet": "每日审批",
+            "row": 355,
+            "column": 5,
+            "expected": "release",
+            "actual": "return"
+          },
+          {
+            "rule": "result",
+            "sheet": "每日审批",
+            "row": 364,
+            "column": 4,
+            "expected": 1,
+            "actual": 0
+          },
+          {
+            "rule": "result",
+            "sheet": "每日审批",
+            "row": 364,
+            "column": 5,
+            "expected": "return",
+            "actual": "release"
+          },
+          {
+            "rule": "result",
+            "sheet": "每日审批",
+            "row": 365,
+            "column": 4,
+            "expected": 1,
+            "actual": 0
+          },
+          {
+            "rule": "result",
+            "sheet": "每日审批",
+            "row": 365,
+            "column": 5,
+            "expected": "return",
+            "actual": "release"
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 2,
+            "column": 5,
+            "expected": 3079302850.0,
+            "actual": 0
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 2,
+            "column": 6,
+            "expected": "return",
+            "actual": "release"
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 3,
+            "column": 4,
+            "expected": 0,
+            "actual": 4
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 3,
+            "column": 5,
+            "expected": 2295603730.56,
+            "actual": 0
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 4,
+            "column": 5,
+            "expected": 2176592525.56,
+            "actual": 0
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 4,
+            "column": 6,
+            "expected": "return",
+            "actual": "release"
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 5,
+            "column": 4,
+            "expected": 0,
+            "actual": 2
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 5,
+            "column": 5,
+            "expected": 1917311508.33,
+            "actual": 0
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 6,
+            "column": 5,
+            "expected": 2086769294.44,
+            "actual": 0
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 6,
+            "column": 6,
+            "expected": "return",
+            "actual": "release"
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 7,
+            "column": 5,
+            "expected": 1928590325.0,
+            "actual": 0
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 7,
+            "column": 6,
+            "expected": "return",
+            "actual": "release"
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 8,
+            "column": 5,
+            "expected": 1829615147.22,
+            "actual": 0
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 8,
+            "column": 6,
+            "expected": "return",
+            "actual": "release"
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 9,
+            "column": 5,
+            "expected": 1521671766.67,
+            "actual": 0
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 10,
+            "column": 5,
+            "expected": 1444789126.39,
+            "actual": 0
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 10,
+            "column": 6,
+            "expected": "return",
+            "actual": "release"
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 11,
+            "column": 5,
+            "expected": 1188116944.44,
+            "actual": 0
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 12,
+            "column": 5,
+            "expected": 691873977.78,
+            "actual": 0
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 13,
+            "column": 1,
+            "expected": 3599302000000,
+            "actual": 4617785000000
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 13,
+            "column": 2,
+            "expected": 3599302000000,
+            "actual": 4617785000000
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 13,
+            "column": 4,
+            "expected": 3,
+            "actual": 4
+          },
+          {
+            "rule": "result",
+            "sheet": "月度交接",
+            "row": 13,
+            "column": 5,
+            "expected": 640832323.61,
+            "actual": 0
+          },
+          {
+            "rule": "result",
+            "sheet": "全年结论",
+            "row": 2,
+            "column": 2,
+            "expected": 1723347000000,
+            "actual": 1018483000000
+          }
+        ],
+        "decisions": 378,
+        "decision_errors": 10,
+        "checkpoints": {
+          "values": {
+            "checked": 1527,
+            "passed": 1502
+          },
+          "actions": {
+            "checked": 378,
+            "passed": 368
+          },
+          "identifiers": {
+            "checked": 12,
+            "passed": 12
+          },
+          "headers": {
+            "checked": 0,
+            "passed": 0
+          }
+        }
+      }
+    },
+    "semantic": {
+      "layout": {
+        "月度交接": {
+          "row_offset": 0,
+          "column_offset": 1,
+          "identified_by_headers": 6
+        }
+      },
+      "equivalent_source_diffs": {},
+      "normalized_formula_functions": 0
+    },
+    "scenario_operations": {
+      "0": {
+        "input_cells": 0,
+        "input_sheets": []
+      },
+      "1": {
+        "input_cells": 3,
+        "input_sheets": [
+          "抵押券成交",
+          "操作公告"
+        ]
+      },
+      "2": {
+        "input_cells": 1,
+        "input_sheets": [
+          "操作公告"
+        ]
+      }
+    },
+    "passed": false
+  }
+}

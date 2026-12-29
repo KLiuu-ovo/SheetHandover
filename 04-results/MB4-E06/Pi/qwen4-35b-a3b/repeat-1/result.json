@@ -1,0 +1,103 @@
+{
+  "id": "MB4-E06",
+  "model": "qwen4-35b-a3b",
+  "harness": "Pi",
+  "suite": "mb10-v4",
+  "difficulty": "easy",
+  "repeat": 1,
+  "state": "submitted",
+  "submitted": 1,
+  "score": 1,
+  "category": "通过",
+  "artifact_sha256": "825e4d3d4f962b60b429216860fb870916de4d8ae752d18af96196a5f24b88c3",
+  "task_hash": "e15dcc3c823af4e29852e458ee9437ad2be0291665d1eef79faf3bed8bad8834",
+  "plan_id": "6103824040661f396d8562c7a409f57c467134dc76bce4078bb4e937656cecb9",
+  "trace_sha256": "6fa16015b005055d6bce461a1211a7c4e6b4b8b1699e7232dd077c26a6d7095c",
+  "metrics": {
+    "turns": 10,
+    "tools": 12,
+    "tools_failed": 0,
+    "elapsed_ms": 32811,
+    "http_requests": 10,
+    "input_tokens": 49653,
+    "output_tokens": 1403
+  },
+  "grading_detail": {
+    "passed": true,
+    "structure": true,
+    "original": true,
+    "passed_cases": 10,
+    "cases": [
+      {
+        "case": "原始业务数据",
+        "passed": true,
+        "checks": 144,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "未触及限额时下调赔付比例",
+        "passed": true,
+        "checks": 144,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "逐案顺序变化",
+        "passed": true,
+        "checks": 144,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "取消免赔额",
+        "passed": true,
+        "checks": 144,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "限额降至首案恰好封顶",
+        "passed": true,
+        "checks": 144,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "末案损失降至免赔额",
+        "passed": true,
+        "checks": 144,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "两案总额不变但拆分不同",
+        "passed": true,
+        "checks": 144,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "两案分别落在封顶点两侧",
+        "passed": true,
+        "checks": 144,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "全赔比例仍受逐案限额约束",
+        "passed": true,
+        "checks": 144,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "主档轮换，按标识和当前行序重建报表",
+        "passed": true,
+        "checks": 144,
+        "errors": 0,
+        "examples": []
+      }
+    ]
+  }
+}

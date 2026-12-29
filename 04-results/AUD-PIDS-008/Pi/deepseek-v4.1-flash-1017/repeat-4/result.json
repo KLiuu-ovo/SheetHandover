@@ -1,0 +1,36 @@
+{
+  "id": "AUD-PIDS-008",
+  "model": "deepseek-v4.1-flash-1017",
+  "harness": "Pi",
+  "suite": "audit10",
+  "difficulty": "hard",
+  "repeat": 4,
+  "state": "submitted",
+  "submitted": 1,
+  "score": 0,
+  "category": "固定约束不符",
+  "artifact_sha256": "d2dbfd232c14167a8380d6a5c0a9b6f85de5662695b8ec70dfc7f386dcfda202",
+  "task_hash": "b064b44deac5b18cfe7a5b060fb701ba306313b50fc09a8845c65b27ea2b6634",
+  "plan_id": "b8df79718f04cfbd804e5e47e898fe28f1fec065bf2f460f41a043bdce5be6e0",
+  "trace_sha256": "98dd9a94e8f8ecc7a0cab770c3b6899917dfa7a4b96ccb9860aa9785ca5b1a58",
+  "metrics": {
+    "turns": 19,
+    "tools": 24,
+    "tools_failed": 1,
+    "elapsed_ms": 41446,
+    "http_requests": 19,
+    "input_tokens": 141430,
+    "output_tokens": 2534
+  },
+  "grading_detail": {
+    "score": 0,
+    "rule": "preservation",
+    "errors": [
+      "Credit Metrics!D9: 格式变化"
+    ],
+    "checkpoints": {
+      "preservation": "failed",
+      "scenarios": {}
+    }
+  }
+}

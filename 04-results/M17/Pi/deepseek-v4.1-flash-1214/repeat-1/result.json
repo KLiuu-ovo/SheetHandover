@@ -1,0 +1,30 @@
+{
+  "id": "M17",
+  "model": "deepseek-v4.1-flash-1214",
+  "harness": "Pi",
+  "suite": "maintenance10",
+  "difficulty": "medium",
+  "repeat": 1,
+  "state": "submitted",
+  "submitted": 1,
+  "score": 0,
+  "category": "固定约束不符",
+  "artifact_sha256": "5fb2a15b37c5cec881ad7a43eff93d716fe81ed39343b27c0201edc21110f18e",
+  "task_hash": "9a7537ed4e1ca67e7a2685d62c5fe3e04f68858e6d34b53440d75416a5b73d89",
+  "plan_id": "495407bbec5ebfc2d83ae9c4e7147f2125d13ba3f717b80d61c5f7cda0ec59c9",
+  "trace_sha256": "8efd44d5b705e14d0bdca154d95098bea792ef74228faa3ea116ca01a83df685",
+  "metrics": {
+    "turns": 37,
+    "tools": 40,
+    "tools_failed": 1,
+    "elapsed_ms": 127087,
+    "http_requests": 37,
+    "input_tokens": 522846,
+    "output_tokens": 7828
+  },
+  "grading_detail": {
+    "score": 0,
+    "rule": "template_or_values",
+    "detail": "结算!E2 应填写公式"
+  }
+}

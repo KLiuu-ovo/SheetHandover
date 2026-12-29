@@ -1,0 +1,110 @@
+{
+  "id": "MB4-E08",
+  "model": "qwen4-max",
+  "harness": "Pi",
+  "suite": "mb10-v4",
+  "difficulty": "easy",
+  "repeat": 1,
+  "state": "submitted",
+  "submitted": 1,
+  "score": 1,
+  "category": "通过",
+  "artifact_sha256": "83bbd759d972298a9a34dd88aeca1b07385d0c0ed4316415e1b8be8282ca357e",
+  "task_hash": "16c3c7f2817ad7871b5c78f77fd0ec38d5f62104760606396d427356163b5551",
+  "plan_id": "3dec6cb0fba51889b9507e0d92179205ec60bc9166f82c39f94869a3fc0f5eea",
+  "trace_sha256": "31c43bd945407e08a3dfec3d97cff3fe1fa4043ac2f3ad922902202af0d1b0ca",
+  "metrics": {
+    "turns": 12,
+    "tools": 15,
+    "tools_failed": 6,
+    "elapsed_ms": 49620,
+    "http_requests": 12,
+    "input_tokens": 48156,
+    "output_tokens": 3003
+  },
+  "grading_detail": {
+    "passed": true,
+    "structure": true,
+    "original": true,
+    "passed_cases": 11,
+    "cases": [
+      {
+        "case": "原始业务数据",
+        "passed": true,
+        "checks": 180,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "月度验收表首尾记录换序，合同结果不变",
+        "passed": true,
+        "checks": 180,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "首份合同追溯下调，补扣转退还",
+        "passed": true,
+        "checks": 180,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "原零进度合同增加一月工程量",
+        "passed": true,
+        "checks": 180,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "年初累计验收漏记，实留暂不变",
+        "passed": true,
+        "checks": 180,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "原补扣合同实际留存恰等于应留",
+        "passed": true,
+        "checks": 180,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "原退还合同调低期初留存",
+        "passed": true,
+        "checks": 180,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "新签合同二月进度推迟至下季",
+        "passed": true,
+        "checks": 180,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "末份合同三月追加验收",
+        "passed": true,
+        "checks": 180,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "零进度合同质保全部释放",
+        "passed": true,
+        "checks": 180,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "主档轮换，按标识和当前行序重建报表",
+        "passed": true,
+        "checks": 180,
+        "errors": 0,
+        "examples": []
+      }
+    ]
+  }
+}

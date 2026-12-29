@@ -1,0 +1,30 @@
+{
+  "id": "M13",
+  "model": "deepseek-v4.1-flash-1017",
+  "harness": "claude-code",
+  "suite": "maintenance10",
+  "difficulty": "hard",
+  "repeat": 1,
+  "state": "submitted",
+  "submitted": 1,
+  "score": 0,
+  "category": "固定约束不符",
+  "artifact_sha256": "6407fe10c2e115929f19f1064774249da842f0ac55d9a7c0a272db04da80bed0",
+  "task_hash": "8f1c09b8148b93d3be298052ad8106f31e6ebf5e9550b8cf05dc8b1d33fa2dbe",
+  "plan_id": "18faecadaf9d69ab6870e91fd00a77955a04fcf1318a86d99a23a1782cd00e7e",
+  "trace_sha256": "06fde0bd6c560e10b19419179f3d9652c70e3838534ca00bed1864897f9da0aa",
+  "metrics": {
+    "turns": 13,
+    "tools": 12,
+    "tools_failed": 0,
+    "elapsed_ms": 33428,
+    "http_requests": 13,
+    "input_tokens": 156071,
+    "output_tokens": 2451
+  },
+  "grading_detail": {
+    "score": 0,
+    "rule": "template_or_values",
+    "detail": "交接!C3 交接或补录值不符"
+  }
+}

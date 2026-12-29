@@ -1,0 +1,152 @@
+{
+  "id": "MB4-H09",
+  "model": "qwen4-max",
+  "harness": "claude-code",
+  "suite": "mb10-v4",
+  "difficulty": "hard",
+  "repeat": 1,
+  "state": "submitted",
+  "submitted": 1,
+  "score": 1,
+  "category": "通过",
+  "artifact_sha256": "e27ca260976daae292a3c8e972361ca0925096d1c84341e1a9a39cc53cd8ad37",
+  "task_hash": "388922db3dedc3c0208653af4b43dc4b4538e2107086a149ef46276153bd2abd",
+  "plan_id": "8d0e1462abecff06391ff592453ef1ea2ae6c1ee3076a2116af4274a2b9038af",
+  "trace_sha256": "19f7557a6d06584d58424ce31cff38379e48e409a722d662a2766a983d9fd87d",
+  "metrics": {
+    "turns": 26,
+    "tools": 25,
+    "tools_failed": 0,
+    "elapsed_ms": 258914,
+    "http_requests": 26,
+    "input_tokens": 548968,
+    "output_tokens": 16572
+  },
+  "grading_detail": {
+    "passed": true,
+    "structure": true,
+    "original": true,
+    "passed_cases": 17,
+    "cases": [
+      {
+        "case": "原始业务数据",
+        "passed": true,
+        "checks": 144,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "首月仅能归还十三万元",
+        "passed": true,
+        "checks": 144,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "首月足额清偿后再借",
+        "passed": true,
+        "checks": 144,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "首月恰为现金下限",
+        "passed": true,
+        "checks": 144,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "二季度首月免收承诺费",
+        "passed": true,
+        "checks": 144,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "降额强制还款",
+        "passed": true,
+        "checks": 144,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "初始本金和现金变化",
+        "passed": true,
+        "checks": 144,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "首月免息与现金底线上调",
+        "passed": true,
+        "checks": 144,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "年中货款冲击与后续集中回款",
+        "passed": true,
+        "checks": 144,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "年末补记",
+        "passed": true,
+        "checks": 144,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "延至下月到账",
+        "passed": true,
+        "checks": 144,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "凭证换序",
+        "passed": true,
+        "checks": 144,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "次月停止授信",
+        "passed": true,
+        "checks": 144,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "单独调整首月现金底线",
+        "passed": true,
+        "checks": 144,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "末月利率上调且支付额外货款",
+        "passed": true,
+        "checks": 144,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "年末奖金实际发放",
+        "passed": true,
+        "checks": 144,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "首月一批薪酬改为次月支付",
+        "passed": true,
+        "checks": 144,
+        "errors": 0,
+        "examples": []
+      }
+    ]
+  }
+}

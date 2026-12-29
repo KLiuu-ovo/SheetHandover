@@ -1,0 +1,641 @@
+{
+  "id": "MB4-H05",
+  "model": "qwen4-max",
+  "harness": "Pi",
+  "suite": "mb10-v4",
+  "difficulty": "hard",
+  "repeat": 1,
+  "state": "submitted",
+  "submitted": 1,
+  "score": 0,
+  "category": "原始场景不符",
+  "artifact_sha256": "9210a19e4b8619f003d64961128d5b45049ce750000a0653d6e5a865020ef26d",
+  "task_hash": "368e676a5e83ba5923643212c00a7e542649b4ce4e5ae0ea6fb7a53080a6b955",
+  "plan_id": "3dec6cb0fba51889b9507e0d92179205ec60bc9166f82c39f94869a3fc0f5eea",
+  "trace_sha256": "7d1b3b0521f51a19b7a33ef56ee976333068b0c6af6fa8a227a5e8b753494965",
+  "metrics": {
+    "turns": 119,
+    "tools": 151,
+    "tools_failed": 1,
+    "elapsed_ms": 503544,
+    "http_requests": 119,
+    "input_tokens": 2655201,
+    "output_tokens": 11039
+  },
+  "grading_detail": {
+    "passed": false,
+    "structure": true,
+    "original": false,
+    "passed_cases": 0,
+    "cases": [
+      {
+        "case": "原始业务数据",
+        "passed": false,
+        "checks": 132,
+        "errors": 46,
+        "examples": [
+          {
+            "cell": "H5",
+            "metric": "挤占甲（小时）",
+            "expected": 500.0,
+            "got": "100"
+          },
+          {
+            "cell": "I5",
+            "metric": "挤占乙（小时）",
+            "expected": 100.0,
+            "got": "0"
+          },
+          {
+            "cell": "J5",
+            "metric": "额外工时代价（元）",
+            "expected": 36300.0,
+            "got": "11900"
+          },
+          {
+            "cell": "K5",
+            "metric": "增量总成本（元）",
+            "expected": 94900.0,
+            "got": "70500"
+          },
+          {
+            "cell": "L5",
+            "metric": "保本单价（元/件）",
+            "expected": 110.99415204678363,
+            "got": "82.4561403508772"
+          }
+        ]
+      },
+      {
+        "case": "产能卡重新排序",
+        "passed": false,
+        "checks": 132,
+        "errors": 46,
+        "examples": [
+          {
+            "cell": "H5",
+            "metric": "挤占甲（小时）",
+            "expected": 500.0,
+            "got": "100"
+          },
+          {
+            "cell": "I5",
+            "metric": "挤占乙（小时）",
+            "expected": 100.0,
+            "got": "0"
+          },
+          {
+            "cell": "J5",
+            "metric": "额外工时代价（元）",
+            "expected": 36300.0,
+            "got": "11900"
+          },
+          {
+            "cell": "K5",
+            "metric": "增量总成本（元）",
+            "expected": 94900.0,
+            "got": "70500"
+          },
+          {
+            "cell": "L5",
+            "metric": "保本单价（元/件）",
+            "expected": 110.99415204678363,
+            "got": "82.4561403508772"
+          }
+        ]
+      },
+      {
+        "case": "乙先于加班，甲退出",
+        "passed": false,
+        "checks": 132,
+        "errors": 46,
+        "examples": [
+          {
+            "cell": "H5",
+            "metric": "挤占甲（小时）",
+            "expected": 0.0,
+            "got": "100"
+          },
+          {
+            "cell": "I5",
+            "metric": "挤占乙（小时）",
+            "expected": 600.0,
+            "got": "0"
+          },
+          {
+            "cell": "J5",
+            "metric": "额外工时代价（元）",
+            "expected": 18300.0,
+            "got": "11900"
+          },
+          {
+            "cell": "K5",
+            "metric": "增量总成本（元）",
+            "expected": 76900.0,
+            "got": "70500"
+          },
+          {
+            "cell": "L5",
+            "metric": "保本单价（元/件）",
+            "expected": 89.94152046783626,
+            "got": "82.4561403508772"
+          }
+        ]
+      },
+      {
+        "case": "甲可用工时收缩",
+        "passed": false,
+        "checks": 132,
+        "errors": 46,
+        "examples": [
+          {
+            "cell": "H5",
+            "metric": "挤占甲（小时）",
+            "expected": 350.0,
+            "got": "250"
+          },
+          {
+            "cell": "I5",
+            "metric": "挤占乙（小时）",
+            "expected": 250.0,
+            "got": "0"
+          },
+          {
+            "cell": "J5",
+            "metric": "额外工时代价（元）",
+            "expected": 39900.0,
+            "got": "18500"
+          },
+          {
+            "cell": "K5",
+            "metric": "增量总成本（元）",
+            "expected": 98500.0,
+            "got": "77100"
+          },
+          {
+            "cell": "L5",
+            "metric": "保本单价（元/件）",
+            "expected": 115.2046783625731,
+            "got": "90.1754385964912"
+          }
+        ]
+      },
+      {
+        "case": "三路同价且需求只覆盖部分甲",
+        "passed": false,
+        "checks": 132,
+        "errors": 45,
+        "examples": [
+          {
+            "cell": "H5",
+            "metric": "挤占甲（小时）",
+            "expected": 300.0,
+            "got": "0"
+          },
+          {
+            "cell": "J5",
+            "metric": "额外工时代价（元）",
+            "expected": 27500.0,
+            "got": "12500"
+          },
+          {
+            "cell": "K5",
+            "metric": "增量总成本（元）",
+            "expected": 86100.0,
+            "got": "71100"
+          },
+          {
+            "cell": "L5",
+            "metric": "保本单价（元/件）",
+            "expected": 100.70175438596492,
+            "got": "83.1578947368421"
+          },
+          {
+            "cell": "H6",
+            "metric": "挤占甲（小时）",
+            "expected": 0.0,
+            "got": "57.5"
+          }
+        ]
+      },
+      {
+        "case": "闲置恰好满足投产",
+        "passed": false,
+        "checks": 132,
+        "errors": 41,
+        "examples": [
+          {
+            "cell": "H6",
+            "metric": "挤占甲（小时）",
+            "expected": 0.0,
+            "got": "57.5"
+          },
+          {
+            "cell": "I6",
+            "metric": "挤占乙（小时）",
+            "expected": 287.5,
+            "got": "0"
+          },
+          {
+            "cell": "J6",
+            "metric": "额外工时代价（元）",
+            "expected": 18812.5,
+            "got": "11855"
+          },
+          {
+            "cell": "K6",
+            "metric": "增量总成本（元）",
+            "expected": 78462.5,
+            "got": "71505"
+          },
+          {
+            "cell": "L6",
+            "metric": "保本单价（元/件）",
+            "expected": 95.31401846452867,
+            "got": "86.8622448979592"
+          }
+        ]
+      },
+      {
+        "case": "零次品且部分交货改归其他询价单",
+        "passed": false,
+        "checks": 132,
+        "errors": 49,
+        "examples": [
+          {
+            "cell": "H5",
+            "metric": "挤占甲（小时）",
+            "expected": 454.8,
+            "got": "0"
+          },
+          {
+            "cell": "J5",
+            "metric": "额外工时代价（元）",
+            "expected": 27511.2,
+            "got": "7500"
+          },
+          {
+            "cell": "K5",
+            "metric": "增量总成本（元）",
+            "expected": 79456.2,
+            "got": "59445"
+          },
+          {
+            "cell": "L5",
+            "metric": "保本单价（元/件）",
+            "expected": 95.15142805820011,
+            "got": "71.1873540506557"
+          },
+          {
+            "cell": "H6",
+            "metric": "挤占甲（小时）",
+            "expected": 0.0,
+            "got": "57.5"
+          }
+        ]
+      },
+      {
+        "case": "工时单耗上升且加班无额度",
+        "passed": false,
+        "checks": 132,
+        "errors": 45,
+        "examples": [
+          {
+            "cell": "I5",
+            "metric": "挤占乙（小时）",
+            "expected": 500.0,
+            "got": "0"
+          },
+          {
+            "cell": "J5",
+            "metric": "额外工时代价（元）",
+            "expected": 56000.0,
+            "got": "22000"
+          },
+          {
+            "cell": "K5",
+            "metric": "增量总成本（元）",
+            "expected": 114600.0,
+            "got": "80600"
+          },
+          {
+            "cell": "L5",
+            "metric": "保本单价（元/件）",
+            "expected": 134.03508771929825,
+            "got": "94.2690058479532"
+          },
+          {
+            "cell": "H6",
+            "metric": "挤占甲（小时）",
+            "expected": 0.0,
+            "got": "57.5"
+          }
+        ]
+      },
+      {
+        "case": "末单交货扩大并调整报价条款",
+        "passed": false,
+        "checks": 132,
+        "errors": 47,
+        "examples": [
+          {
+            "cell": "H5",
+            "metric": "挤占甲（小时）",
+            "expected": 500.0,
+            "got": "100"
+          },
+          {
+            "cell": "I5",
+            "metric": "挤占乙（小时）",
+            "expected": 100.0,
+            "got": "0"
+          },
+          {
+            "cell": "J5",
+            "metric": "额外工时代价（元）",
+            "expected": 36300.0,
+            "got": "11900"
+          },
+          {
+            "cell": "K5",
+            "metric": "增量总成本（元）",
+            "expected": 94900.0,
+            "got": "70500"
+          },
+          {
+            "cell": "L5",
+            "metric": "保本单价（元/件）",
+            "expected": 110.99415204678363,
+            "got": "82.4561403508772"
+          }
+        ]
+      },
+      {
+        "case": "乙限额收紧且甲先于乙",
+        "passed": false,
+        "checks": 132,
+        "errors": 47,
+        "examples": [
+          {
+            "cell": "G5",
+            "metric": "用加班（小时）",
+            "expected": 170.0,
+            "got": "250"
+          },
+          {
+            "cell": "H5",
+            "metric": "挤占甲（小时）",
+            "expected": 500.0,
+            "got": "100"
+          },
+          {
+            "cell": "I5",
+            "metric": "挤占乙（小时）",
+            "expected": 180.0,
+            "got": "0"
+          },
+          {
+            "cell": "J5",
+            "metric": "额外工时代价（元）",
+            "expected": 15420.0,
+            "got": "8700"
+          },
+          {
+            "cell": "K5",
+            "metric": "增量总成本（元）",
+            "expected": 74020.0,
+            "got": "67300"
+          }
+        ]
+      },
+      {
+        "case": "加班溢价提高且两条挤占渠道同价",
+        "passed": false,
+        "checks": 132,
+        "errors": 47,
+        "examples": [
+          {
+            "cell": "G5",
+            "metric": "用加班（小时）",
+            "expected": 0.0,
+            "got": "250"
+          },
+          {
+            "cell": "H5",
+            "metric": "挤占甲（小时）",
+            "expected": 500.0,
+            "got": "100"
+          },
+          {
+            "cell": "I5",
+            "metric": "挤占乙（小时）",
+            "expected": 350.0,
+            "got": "0"
+          },
+          {
+            "cell": "J5",
+            "metric": "额外工时代价（元）",
+            "expected": 29750.0,
+            "got": "25500"
+          },
+          {
+            "cell": "K5",
+            "metric": "增量总成本（元）",
+            "expected": 88350.0,
+            "got": "84100"
+          }
+        ]
+      },
+      {
+        "case": "订单重排且末批数量变化",
+        "passed": false,
+        "checks": 132,
+        "errors": 46,
+        "examples": [
+          {
+            "cell": "H5",
+            "metric": "挤占甲（小时）",
+            "expected": 500.0,
+            "got": "100"
+          },
+          {
+            "cell": "I5",
+            "metric": "挤占乙（小时）",
+            "expected": 100.0,
+            "got": "0"
+          },
+          {
+            "cell": "J5",
+            "metric": "额外工时代价（元）",
+            "expected": 36300.0,
+            "got": "11900"
+          },
+          {
+            "cell": "K5",
+            "metric": "增量总成本（元）",
+            "expected": 94900.0,
+            "got": "70500"
+          },
+          {
+            "cell": "L5",
+            "metric": "保本单价（元/件）",
+            "expected": 110.99415204678363,
+            "got": "82.4561403508772"
+          }
+        ]
+      },
+      {
+        "case": "变更台账末笔数量更正",
+        "passed": false,
+        "checks": 132,
+        "errors": 46,
+        "examples": [
+          {
+            "cell": "H5",
+            "metric": "挤占甲（小时）",
+            "expected": 500.0,
+            "got": "100"
+          },
+          {
+            "cell": "I5",
+            "metric": "挤占乙（小时）",
+            "expected": 100.0,
+            "got": "0"
+          },
+          {
+            "cell": "J5",
+            "metric": "额外工时代价（元）",
+            "expected": 36300.0,
+            "got": "11900"
+          },
+          {
+            "cell": "K5",
+            "metric": "增量总成本（元）",
+            "expected": 94900.0,
+            "got": "70500"
+          },
+          {
+            "cell": "L5",
+            "metric": "保本单价（元/件）",
+            "expected": 110.99415204678363,
+            "got": "82.4561403508772"
+          }
+        ]
+      },
+      {
+        "case": "取消量改归另一询价单",
+        "passed": false,
+        "checks": 132,
+        "errors": 46,
+        "examples": [
+          {
+            "cell": "H5",
+            "metric": "挤占甲（小时）",
+            "expected": 500.0,
+            "got": "100"
+          },
+          {
+            "cell": "I5",
+            "metric": "挤占乙（小时）",
+            "expected": 100.0,
+            "got": "0"
+          },
+          {
+            "cell": "J5",
+            "metric": "额外工时代价（元）",
+            "expected": 36300.0,
+            "got": "11900"
+          },
+          {
+            "cell": "K5",
+            "metric": "增量总成本（元）",
+            "expected": 94900.0,
+            "got": "70500"
+          },
+          {
+            "cell": "L5",
+            "metric": "保本单价（元/件）",
+            "expected": 110.99415204678363,
+            "got": "82.4561403508772"
+          }
+        ]
+      },
+      {
+        "case": "批次明细末行单独增量",
+        "passed": false,
+        "checks": 132,
+        "errors": 46,
+        "examples": [
+          {
+            "cell": "H5",
+            "metric": "挤占甲（小时）",
+            "expected": 500.0,
+            "got": "100"
+          },
+          {
+            "cell": "I5",
+            "metric": "挤占乙（小时）",
+            "expected": 100.0,
+            "got": "0"
+          },
+          {
+            "cell": "J5",
+            "metric": "额外工时代价（元）",
+            "expected": 36300.0,
+            "got": "11900"
+          },
+          {
+            "cell": "K5",
+            "metric": "增量总成本（元）",
+            "expected": 94900.0,
+            "got": "70500"
+          },
+          {
+            "cell": "L5",
+            "metric": "保本单价（元/件）",
+            "expected": 110.99415204678363,
+            "got": "82.4561403508772"
+          }
+        ]
+      },
+      {
+        "case": "主档轮换，按标识和当前行序重建报表",
+        "passed": false,
+        "checks": 132,
+        "errors": 46,
+        "examples": [
+          {
+            "cell": "H5",
+            "metric": "挤占甲（小时）",
+            "expected": 0.0,
+            "got": "57.5"
+          },
+          {
+            "cell": "I5",
+            "metric": "挤占乙（小时）",
+            "expected": 287.5,
+            "got": "0"
+          },
+          {
+            "cell": "J5",
+            "metric": "额外工时代价（元）",
+            "expected": 18812.5,
+            "got": "11855"
+          },
+          {
+            "cell": "K5",
+            "metric": "增量总成本（元）",
+            "expected": 78462.5,
+            "got": "71505"
+          },
+          {
+            "cell": "L5",
+            "metric": "保本单价（元/件）",
+            "expected": 95.31401846452867,
+            "got": "86.8622448979592"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "M18",
+  "model": "qwen4-max",
+  "harness": "claude-code",
+  "suite": "maintenance10",
+  "difficulty": "easy",
+  "repeat": 1,
+  "state": "submitted",
+  "submitted": 1,
+  "score": 1,
+  "category": "通过",
+  "artifact_sha256": "be51817813f72ec2833a1d62decd5ffe8ac636b6a74f4d3c488b4c9f3a6737a1",
+  "task_hash": "2f72924db6450a5f0e556a5bf0edec874a358b7ada4861887deb8f69a6e56c43",
+  "plan_id": "51b5d6113bfed9ff03c5e32e467de832b25bf19aa7d78330bfa796ad88aee0a5",
+  "trace_sha256": "9774b2f42408fb2ebc33fb5fd224c7b4f4865353d58841ef95d274bdd204f12d",
+  "metrics": {
+    "turns": 9,
+    "tools": 8,
+    "tools_failed": 0,
+    "elapsed_ms": 77002,
+    "http_requests": 9,
+    "input_tokens": 104577,
+    "output_tokens": 3268
+  },
+  "grading_detail": {
+    "score": 1,
+    "checkpoints": {
+      "template": "passed",
+      "scenarios": {
+        "base": {
+          "checked": 530,
+          "passed": 530,
+          "failures": []
+        },
+        "change1": {
+          "checked": 530,
+          "passed": 530,
+          "failures": []
+        },
+        "change2": {
+          "checked": 530,
+          "passed": 530,
+          "failures": []
+        }
+      }
+    }
+  }
+}

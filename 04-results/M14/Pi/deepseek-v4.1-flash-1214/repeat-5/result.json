@@ -1,0 +1,26 @@
+{
+  "id": "M14",
+  "model": "deepseek-v4.1-flash-1214",
+  "harness": "Pi",
+  "suite": "maintenance10",
+  "difficulty": "hard",
+  "repeat": 5,
+  "state": "output_limit",
+  "submitted": 0,
+  "score": 0,
+  "category": "预算耗尽",
+  "artifact_sha256": "",
+  "task_hash": "219b0bcb56223056028ab147f16c788de20a1ea66fffc40decf23d9419311a3a",
+  "plan_id": "495407bbec5ebfc2d83ae9c4e7147f2125d13ba3f717b80d61c5f7cda0ec59c9",
+  "trace_sha256": "52983b6032441d154b619bb99fac41269263635eac6d2884d627ace8b3103374",
+  "metrics": {
+    "turns": 15,
+    "tools": 14,
+    "tools_failed": 0,
+    "elapsed_ms": 92929,
+    "http_requests": 15,
+    "input_tokens": 163031,
+    "output_tokens": 10785
+  },
+  "grading_detail": null
+}

@@ -1,0 +1,1428 @@
+{
+  "id": "ops-E03",
+  "model": "qwen3.8-max-0902",
+  "harness": "Pi",
+  "suite": "ops10",
+  "difficulty": "easy",
+  "repeat": 1,
+  "state": "submitted",
+  "submitted": 1,
+  "score": 0,
+  "category": "变更场景失效",
+  "artifact_sha256": "a990488be548be0c4c4e3a586200255ad67ea33ebae4884f16fb36709663ce02",
+  "task_hash": "006beee8ddcbd40ca46f0297e57fafcfb0c6922e3710917a7412563a069fb7db",
+  "plan_id": "6cb2e56c37fabcd9ebd81682ca846284252db6da0d3f81aa25e93670c3d3bf5f",
+  "trace_sha256": "278d47b0c0c4053a192d588124dbf2ae61569aada17ad2231d2cead1f53221bd",
+  "metrics": {
+    "turns": 19,
+    "tools": 19,
+    "tools_failed": 2,
+    "elapsed_ms": 64390,
+    "http_requests": 19,
+    "input_tokens": 80995,
+    "output_tokens": 3314
+  },
+  "grading_detail": {
+    "score": 0,
+    "cases": 3,
+    "targets": 420,
+    "checkpoints": {
+      "template": "passed",
+      "scenarios": {
+        "base": {
+          "checked": 420,
+          "passed": 420,
+          "failures": []
+        },
+        "observations": {
+          "checked": 420,
+          "passed": 420,
+          "failures": []
+        },
+        "parameters": {
+          "checked": 420,
+          "passed": 224,
+          "failures": [
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "B4",
+              "actual": 1,
+              "expected": 0
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "D4",
+              "actual": 36,
+              "expected": 22
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "B5",
+              "actual": 1,
+              "expected": 0
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "D5",
+              "actual": 36,
+              "expected": 22
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "B6",
+              "actual": 1,
+              "expected": 0
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "D6",
+              "actual": 36,
+              "expected": 22
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "D7",
+              "actual": 20,
+              "expected": 22
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "B8",
+              "actual": 1,
+              "expected": 0
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "D8",
+              "actual": 36,
+              "expected": 22
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "B9",
+              "actual": 1,
+              "expected": 0
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "D9",
+              "actual": 36,
+              "expected": 22
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "B10",
+              "actual": 1,
+              "expected": 0
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "D10",
+              "actual": 36,
+              "expected": 22
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "D11",
+              "actual": 20,
+              "expected": 22
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "D12",
+              "actual": 20,
+              "expected": 22
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "B13",
+              "actual": 1,
+              "expected": 0
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "C13",
+              "actual": 0,
+              "expected": 1
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "D13",
+              "actual": 36,
+              "expected": 32
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "B14",
+              "actual": 1,
+              "expected": 0
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "D14",
+              "actual": 36,
+              "expected": 22
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "B15",
+              "actual": 1,
+              "expected": 0
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "C15",
+              "actual": 0,
+              "expected": 1
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "D15",
+              "actual": 36,
+              "expected": 32
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "B16",
+              "actual": 1,
+              "expected": 0
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "D16",
+              "actual": 36,
+              "expected": 22
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "B17",
+              "actual": 1,
+              "expected": 0
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "D17",
+              "actual": 36,
+              "expected": 22
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "B18",
+              "actual": 1,
+              "expected": 0
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "D18",
+              "actual": 36,
+              "expected": 22
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "B19",
+              "actual": 1,
+              "expected": 0
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "D19",
+              "actual": 36,
+              "expected": 22
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "C20",
+              "actual": 0,
+              "expected": 1
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "D20",
+              "actual": 20,
+              "expected": 32
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "B21",
+              "actual": 1,
+              "expected": 0
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "D21",
+              "actual": 36,
+              "expected": 22
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "D22",
+              "actual": 36,
+              "expected": 32
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "D23",
+              "actual": 20,
+              "expected": 22
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "D24",
+              "actual": 20,
+              "expected": 22
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "B25",
+              "actual": 1,
+              "expected": 0
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "D25",
+              "actual": 36,
+              "expected": 22
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "B26",
+              "actual": 1,
+              "expected": 0
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "D26",
+              "actual": 36,
+              "expected": 22
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "B27",
+              "actual": 1,
+              "expected": 0
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "D27",
+              "actual": 36,
+              "expected": 22
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "D28",
+              "actual": 20,
+              "expected": 22
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "B29",
+              "actual": 1,
+              "expected": 0
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "D29",
+              "actual": 36,
+              "expected": 22
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "B30",
+              "actual": 1,
+              "expected": 0
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "D30",
+              "actual": 36,
+              "expected": 22
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "B31",
+              "actual": 1,
+              "expected": 0
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "D31",
+              "actual": 36,
+              "expected": 22
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "B32",
+              "actual": 1,
+              "expected": 0
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "D32",
+              "actual": 36,
+              "expected": 22
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "D33",
+              "actual": 20,
+              "expected": 22
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "B34",
+              "actual": 1,
+              "expected": 0
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "C34",
+              "actual": 0,
+              "expected": 1
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "D34",
+              "actual": 36,
+              "expected": 32
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "C35",
+              "actual": 0,
+              "expected": 1
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "D35",
+              "actual": 20,
+              "expected": 32
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "B36",
+              "actual": 1,
+              "expected": 0
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "D36",
+              "actual": 36,
+              "expected": 22
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "D37",
+              "actual": 20,
+              "expected": 22
+            },
+            {
+              "case": "parameters",
+              "sheet": "Summary",
+              "cell": "B4",
+              "actual": 24,
+              "expected": 1
+            },
+            {
+              "case": "parameters",
+              "sheet": "Summary",
+              "cell": "C4",
+              "actual": 0,
+              "expected": 5
+            },
+            {
+              "case": "parameters",
+              "sheet": "Summary",
+              "cell": "D4",
+              "actual": 1064,
+              "expected": 808
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D4",
+              "actual": 36,
+              "expected": 35
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D5",
+              "actual": 20,
+              "expected": 23
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D6",
+              "actual": 20,
+              "expected": 23
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D7",
+              "actual": 20,
+              "expected": 23
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D8",
+              "actual": 36,
+              "expected": 35
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D9",
+              "actual": 36,
+              "expected": 35
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D10",
+              "actual": 36,
+              "expected": 35
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D11",
+              "actual": 36,
+              "expected": 35
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D12",
+              "actual": 20,
+              "expected": 23
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D13",
+              "actual": 36,
+              "expected": 35
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D14",
+              "actual": 36,
+              "expected": 35
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D15",
+              "actual": 36,
+              "expected": 35
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D16",
+              "actual": 36,
+              "expected": 35
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D17",
+              "actual": 36,
+              "expected": 35
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D18",
+              "actual": 36,
+              "expected": 35
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D19",
+              "actual": 36,
+              "expected": 35
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D20",
+              "actual": 36,
+              "expected": 35
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D21",
+              "actual": 20,
+              "expected": 23
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D22",
+              "actual": 20,
+              "expected": 23
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D23",
+              "actual": 36,
+              "expected": 35
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D24",
+              "actual": 20,
+              "expected": 23
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D25",
+              "actual": 36,
+              "expected": 35
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D26",
+              "actual": 36,
+              "expected": 35
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D27",
+              "actual": 36,
+              "expected": 35
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D28",
+              "actual": 36,
+              "expected": 35
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D29",
+              "actual": 20,
+              "expected": 23
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D30",
+              "actual": 36,
+              "expected": 35
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D31",
+              "actual": 36,
+              "expected": 35
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D32",
+              "actual": 20,
+              "expected": 23
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D33",
+              "actual": 36,
+              "expected": 35
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D34",
+              "actual": 36,
+              "expected": 35
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D35",
+              "actual": 36,
+              "expected": 35
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D36",
+              "actual": 36,
+              "expected": 35
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D37",
+              "actual": 36,
+              "expected": 35
+            },
+            {
+              "case": "parameters",
+              "sheet": "Summary",
+              "cell": "D5",
+              "actual": 1080,
+              "expected": 1082
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "D4",
+              "actual": 36,
+              "expected": 38
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "B5",
+              "actual": 0,
+              "expected": 1
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "D5",
+              "actual": 20,
+              "expected": 38
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "B6",
+              "actual": 0,
+              "expected": 1
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "D6",
+              "actual": 20,
+              "expected": 38
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "D7",
+              "actual": 36,
+              "expected": 38
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "D8",
+              "actual": 36,
+              "expected": 38
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "D9",
+              "actual": 36,
+              "expected": 38
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "D10",
+              "actual": 36,
+              "expected": 38
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "D11",
+              "actual": 36,
+              "expected": 38
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "D12",
+              "actual": 36,
+              "expected": 38
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "B13",
+              "actual": 0,
+              "expected": 1
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "D13",
+              "actual": 20,
+              "expected": 38
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "D14",
+              "actual": 36,
+              "expected": 38
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "D15",
+              "actual": 36,
+              "expected": 38
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "D16",
+              "actual": 36,
+              "expected": 38
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "D17",
+              "actual": 36,
+              "expected": 38
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "D18",
+              "actual": 36,
+              "expected": 38
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "D19",
+              "actual": 36,
+              "expected": 38
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "B20",
+              "actual": 0,
+              "expected": 1
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "D20",
+              "actual": 20,
+              "expected": 38
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "D21",
+              "actual": 36,
+              "expected": 38
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "B22",
+              "actual": 0,
+              "expected": 1
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "D22",
+              "actual": 20,
+              "expected": 38
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "D23",
+              "actual": 36,
+              "expected": 38
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "D24",
+              "actual": 36,
+              "expected": 38
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "D25",
+              "actual": 36,
+              "expected": 38
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "D26",
+              "actual": 36,
+              "expected": 38
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "B27",
+              "actual": 0,
+              "expected": 1
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "D27",
+              "actual": 20,
+              "expected": 38
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "D28",
+              "actual": 36,
+              "expected": 38
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "D29",
+              "actual": 36,
+              "expected": 38
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "D30",
+              "actual": 36,
+              "expected": 38
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "B31",
+              "actual": 0,
+              "expected": 1
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "C31",
+              "actual": 0,
+              "expected": 1
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "D31",
+              "actual": 20,
+              "expected": 38
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "D32",
+              "actual": 36,
+              "expected": 38
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "D33",
+              "actual": 36,
+              "expected": 38
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "D34",
+              "actual": 36,
+              "expected": 38
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "B35",
+              "actual": 0,
+              "expected": 1
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "D35",
+              "actual": 20,
+              "expected": 38
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "B36",
+              "actual": 0,
+              "expected": 1
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "D36",
+              "actual": 20,
+              "expected": 38
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "B37",
+              "actual": 0,
+              "expected": 1
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "D37",
+              "actual": 20,
+              "expected": 38
+            },
+            {
+              "case": "parameters",
+              "sheet": "Summary",
+              "cell": "B6",
+              "actual": 24,
+              "expected": 34
+            },
+            {
+              "case": "parameters",
+              "sheet": "Summary",
+              "cell": "C6",
+              "actual": 0,
+              "expected": 1
+            },
+            {
+              "case": "parameters",
+              "sheet": "Summary",
+              "cell": "D6",
+              "actual": 1064,
+              "expected": 1292
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "B4",
+              "actual": 0,
+              "expected": 1
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "D4",
+              "actual": 20,
+              "expected": 41
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "D5",
+              "actual": 36,
+              "expected": 41
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "D6",
+              "actual": 36,
+              "expected": 41
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "D7",
+              "actual": 36,
+              "expected": 41
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "D8",
+              "actual": 36,
+              "expected": 41
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "D9",
+              "actual": 36,
+              "expected": 41
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "B10",
+              "actual": 0,
+              "expected": 1
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "D10",
+              "actual": 20,
+              "expected": 41
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "D11",
+              "actual": 36,
+              "expected": 41
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "D12",
+              "actual": 36,
+              "expected": 41
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "D13",
+              "actual": 36,
+              "expected": 41
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "D14",
+              "actual": 36,
+              "expected": 41
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "B15",
+              "actual": 0,
+              "expected": 1
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "D15",
+              "actual": 20,
+              "expected": 41
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "D16",
+              "actual": 36,
+              "expected": 41
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "B17",
+              "actual": 0,
+              "expected": 1
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "D17",
+              "actual": 20,
+              "expected": 41
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "B18",
+              "actual": 0,
+              "expected": 1
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "D18",
+              "actual": 20,
+              "expected": 41
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "B19",
+              "actual": 0,
+              "expected": 1
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "D19",
+              "actual": 20,
+              "expected": 41
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "B20",
+              "actual": 0,
+              "expected": 1
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "D20",
+              "actual": 20,
+              "expected": 41
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "B21",
+              "actual": 0,
+              "expected": 1
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "D21",
+              "actual": 20,
+              "expected": 41
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "D22",
+              "actual": 36,
+              "expected": 41
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "B23",
+              "actual": 0,
+              "expected": 1
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "D23",
+              "actual": 20,
+              "expected": 41
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "D24",
+              "actual": 36,
+              "expected": 41
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "D25",
+              "actual": 36,
+              "expected": 41
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "D26",
+              "actual": 36,
+              "expected": 41
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "D27",
+              "actual": 36,
+              "expected": 41
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "D28",
+              "actual": 36,
+              "expected": 41
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "D29",
+              "actual": 36,
+              "expected": 41
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "B30",
+              "actual": 0,
+              "expected": 1
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "D30",
+              "actual": 20,
+              "expected": 41
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "D31",
+              "actual": 36,
+              "expected": 41
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "D32",
+              "actual": 36,
+              "expected": 41
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "D33",
+              "actual": 36,
+              "expected": 41
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "D34",
+              "actual": 36,
+              "expected": 41
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "B35",
+              "actual": 0,
+              "expected": 1
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "D35",
+              "actual": 20,
+              "expected": 41
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "B36",
+              "actual": 0,
+              "expected": 1
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "D36",
+              "actual": 20,
+              "expected": 41
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "D37",
+              "actual": 36,
+              "expected": 41
+            },
+            {
+              "case": "parameters",
+              "sheet": "Summary",
+              "cell": "B7",
+              "actual": 22,
+              "expected": 34
+            },
+            {
+              "case": "parameters",
+              "sheet": "Summary",
+              "cell": "D7",
+              "actual": 1032,
+              "expected": 1394
+            }
+          ]
+        }
+      }
+    },
+    "case": "parameters",
+    "sheet": "CalcA",
+    "cell": "B4",
+    "actual": 1,
+    "expected": 0
+  }
+}

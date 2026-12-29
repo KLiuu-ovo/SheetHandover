@@ -1,0 +1,34 @@
+{
+  "id": "ops-M03",
+  "model": "qwen4-max",
+  "harness": "opencode",
+  "suite": "ops10",
+  "difficulty": "medium",
+  "repeat": 1,
+  "state": "submitted",
+  "submitted": 1,
+  "score": 0,
+  "category": "固定约束不符",
+  "artifact_sha256": "a3353532813df3b2d80e63d437d1b1422fedbba3a964b323d96f22ddb5f3be85",
+  "task_hash": "e8316e0b7dd0c76d3cb33e133cacf4739b25b937e7762fb5d6b2d6fa97a0b8c2",
+  "plan_id": "db1c4299ba629e6b5a0eec8e9dd74f2c427fde42d6fcdfd84514567e63af2323",
+  "trace_sha256": "00751c4d9e9b2324639593246748fe87dd978e83a05722ca77454e2ccdf4df9a",
+  "metrics": {
+    "turns": 11,
+    "tools": 10,
+    "tools_failed": 0,
+    "elapsed_ms": 88550,
+    "http_requests": 11,
+    "input_tokens": 125820,
+    "output_tokens": 2328
+  },
+  "grading_detail": {
+    "score": 0,
+    "rule": "template",
+    "detail": "Summary!B4 格式变化 number_format",
+    "checkpoints": {
+      "template": "failed",
+      "scenarios": {}
+    }
+  }
+}

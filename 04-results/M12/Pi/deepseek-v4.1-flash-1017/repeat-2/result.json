@@ -1,0 +1,291 @@
+{
+  "id": "M12",
+  "model": "deepseek-v4.1-flash-1017",
+  "harness": "Pi",
+  "suite": "maintenance10",
+  "difficulty": "easy",
+  "repeat": 2,
+  "state": "submitted",
+  "submitted": 1,
+  "score": 0,
+  "category": "原始场景不符",
+  "artifact_sha256": "4f3b0a55915d2b07dcf872766bcb363c5f7f6d811a615629dd556cf8a3fc8306",
+  "task_hash": "d976bc80939c42b50760c70d476597da24e43a773290a73c08065dc686118ca9",
+  "plan_id": "1823a97f331883e5623696530888941de9ea626edb6a7be06f883c8d9521af0c",
+  "trace_sha256": "863f07c5498dbe237e779a86952c4a3f47625cd6199542a84543ced950f3ea3f",
+  "metrics": {
+    "turns": 19,
+    "tools": 22,
+    "tools_failed": 4,
+    "elapsed_ms": 58919,
+    "http_requests": 19,
+    "input_tokens": 295597,
+    "output_tokens": 2833
+  },
+  "grading_detail": {
+    "score": 0,
+    "checkpoints": {
+      "template": "passed",
+      "scenarios": {
+        "base": {
+          "checked": 192,
+          "passed": 176,
+          "failures": [
+            {
+              "cell": "年报!B4",
+              "expected": 164875,
+              "actual": "164763"
+            },
+            {
+              "cell": "年报!E4",
+              "expected": 364756,
+              "actual": "364644"
+            },
+            {
+              "cell": "年报!E5",
+              "expected": 538980,
+              "actual": "538868"
+            },
+            {
+              "cell": "年报!B6",
+              "expected": 195865,
+              "actual": "195461"
+            },
+            {
+              "cell": "年报!D6",
+              "expected": 0.7742,
+              "actual": "0.774"
+            },
+            {
+              "cell": "年报!E6",
+              "expected": 734845,
+              "actual": "734329"
+            },
+            {
+              "cell": "年报!E7",
+              "expected": 937675,
+              "actual": "937159"
+            },
+            {
+              "cell": "年报!B8",
+              "expected": 203607,
+              "actual": "203203"
+            },
+            {
+              "cell": "年报!D8",
+              "expected": 0.7952,
+              "actual": "0.795"
+            },
+            {
+              "cell": "年报!E8",
+              "expected": 1141282,
+              "actual": "1140362"
+            },
+            {
+              "cell": "年报!B9",
+              "expected": 214503,
+              "actual": "214052"
+            },
+            {
+              "cell": "年报!E9",
+              "expected": 1355785,
+              "actual": "1354414"
+            },
+            {
+              "cell": "年报!E10",
+              "expected": 1574358,
+              "actual": "1572987"
+            },
+            {
+              "cell": "年报!E11",
+              "expected": 1773199,
+              "actual": "1771828"
+            },
+            {
+              "cell": "年报!E12",
+              "expected": 1925863,
+              "actual": "1924492"
+            },
+            {
+              "cell": "年报!E13",
+              "expected": 2049576,
+              "actual": "2048205"
+            }
+          ]
+        },
+        "change1": {
+          "checked": 192,
+          "passed": 176,
+          "failures": [
+            {
+              "cell": "年报!B4",
+              "expected": 164875,
+              "actual": "164763"
+            },
+            {
+              "cell": "年报!E4",
+              "expected": 364756,
+              "actual": "364644"
+            },
+            {
+              "cell": "年报!E5",
+              "expected": 538980,
+              "actual": "538868"
+            },
+            {
+              "cell": "年报!B6",
+              "expected": 195865,
+              "actual": "195461"
+            },
+            {
+              "cell": "年报!D6",
+              "expected": 0.7742,
+              "actual": "0.774"
+            },
+            {
+              "cell": "年报!E6",
+              "expected": 734845,
+              "actual": "734329"
+            },
+            {
+              "cell": "年报!E7",
+              "expected": 937675,
+              "actual": "937159"
+            },
+            {
+              "cell": "年报!B8",
+              "expected": 203607,
+              "actual": "203203"
+            },
+            {
+              "cell": "年报!D8",
+              "expected": 0.7952,
+              "actual": "0.795"
+            },
+            {
+              "cell": "年报!E8",
+              "expected": 1141282,
+              "actual": "1140362"
+            },
+            {
+              "cell": "年报!B9",
+              "expected": 214503,
+              "actual": "214052"
+            },
+            {
+              "cell": "年报!E9",
+              "expected": 1355785,
+              "actual": "1354414"
+            },
+            {
+              "cell": "年报!E10",
+              "expected": 1574358,
+              "actual": "1572987"
+            },
+            {
+              "cell": "年报!E11",
+              "expected": 1773199,
+              "actual": "1771828"
+            },
+            {
+              "cell": "年报!E12",
+              "expected": 1925863,
+              "actual": "1924492"
+            },
+            {
+              "cell": "年报!E13",
+              "expected": 2050180,
+              "actual": "2048809"
+            }
+          ]
+        },
+        "change2": {
+          "checked": 192,
+          "passed": 176,
+          "failures": [
+            {
+              "cell": "年报!B4",
+              "expected": 164875,
+              "actual": "164763"
+            },
+            {
+              "cell": "年报!E4",
+              "expected": 364756,
+              "actual": "364644"
+            },
+            {
+              "cell": "年报!E5",
+              "expected": 538980,
+              "actual": "538868"
+            },
+            {
+              "cell": "年报!B6",
+              "expected": 195865,
+              "actual": "195461"
+            },
+            {
+              "cell": "年报!D6",
+              "expected": 0.7742,
+              "actual": "0.774"
+            },
+            {
+              "cell": "年报!E6",
+              "expected": 734845,
+              "actual": "734329"
+            },
+            {
+              "cell": "年报!E7",
+              "expected": 937675,
+              "actual": "937159"
+            },
+            {
+              "cell": "年报!B8",
+              "expected": 203607,
+              "actual": "203203"
+            },
+            {
+              "cell": "年报!D8",
+              "expected": 0.7952,
+              "actual": "0.795"
+            },
+            {
+              "cell": "年报!E8",
+              "expected": 1141282,
+              "actual": "1140362"
+            },
+            {
+              "cell": "年报!B9",
+              "expected": 214503,
+              "actual": "214052"
+            },
+            {
+              "cell": "年报!E9",
+              "expected": 1355785,
+              "actual": "1354414"
+            },
+            {
+              "cell": "年报!E10",
+              "expected": 1574358,
+              "actual": "1572987"
+            },
+            {
+              "cell": "年报!E11",
+              "expected": 1773199,
+              "actual": "1771828"
+            },
+            {
+              "cell": "年报!E12",
+              "expected": 1925863,
+              "actual": "1924492"
+            },
+            {
+              "cell": "年报!E13",
+              "expected": 2050186,
+              "actual": "2048815"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

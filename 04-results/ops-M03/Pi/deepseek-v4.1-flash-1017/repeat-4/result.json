@@ -1,0 +1,34 @@
+{
+  "id": "ops-M03",
+  "model": "deepseek-v4.1-flash-1017",
+  "harness": "Pi",
+  "suite": "ops10",
+  "difficulty": "medium",
+  "repeat": 4,
+  "state": "submitted",
+  "submitted": 1,
+  "score": 0,
+  "category": "固定约束不符",
+  "artifact_sha256": "551d4c926d8a0708e9d00a72d0268492adb90ceac4ce0d27cdc932067432883e",
+  "task_hash": "e8316e0b7dd0c76d3cb33e133cacf4739b25b937e7762fb5d6b2d6fa97a0b8c2",
+  "plan_id": "482ee627987a0188202ecb5011eca685b812fc7a1c077edc50ea4a98ac091eea",
+  "trace_sha256": "1e07a77ba2960a405ba611bc89ac5315362cd73cba188df635c72e2c1c3680e9",
+  "metrics": {
+    "turns": 12,
+    "tools": 18,
+    "tools_failed": 0,
+    "elapsed_ms": 32094,
+    "http_requests": 12,
+    "input_tokens": 83340,
+    "output_tokens": 2041
+  },
+  "grading_detail": {
+    "score": 0,
+    "rule": "template",
+    "detail": "Summary!B4 格式变化 number_format",
+    "checkpoints": {
+      "template": "failed",
+      "scenarios": {}
+    }
+  }
+}

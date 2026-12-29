@@ -1,0 +1,36 @@
+{
+  "id": "AUD-PIDS-009",
+  "model": "deepseek-v4.1-flash-1214",
+  "harness": "Pi",
+  "suite": "audit10",
+  "difficulty": "hard",
+  "repeat": 5,
+  "state": "submitted",
+  "submitted": 1,
+  "score": 0,
+  "category": "固定约束不符",
+  "artifact_sha256": "69deca6556ace4f716d3bb846206b8b7cd6ecf5d0106491686a2ce16e8028842",
+  "task_hash": "9175c31b6b4152a26693e3a4ed37ce70c63c2a793ef05d5f74a29da686ab50a8",
+  "plan_id": "99a7fbe1429a6b912872f6e0988a4ab51d293b4269eebf7c30b6e2747ce7f315",
+  "trace_sha256": "4e649b1bcbd1057fc8d60eb7f985f2f0e55163cbd93848ee7f30ba1cb5ed7ed6",
+  "metrics": {
+    "turns": 15,
+    "tools": 18,
+    "tools_failed": 1,
+    "elapsed_ms": 35498,
+    "http_requests": 15,
+    "input_tokens": 120861,
+    "output_tokens": 1940
+  },
+  "grading_detail": {
+    "score": 0,
+    "rule": "preservation",
+    "errors": [
+      "Fixed Asset Elimination!D11: 非目标值、公式或类型变化"
+    ],
+    "checkpoints": {
+      "preservation": "failed",
+      "scenarios": {}
+    }
+  }
+}

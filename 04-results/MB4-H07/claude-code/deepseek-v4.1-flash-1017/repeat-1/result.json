@@ -1,0 +1,26 @@
+{
+  "id": "MB4-H07",
+  "model": "deepseek-v4.1-flash-1017",
+  "harness": "claude-code",
+  "suite": "mb10-v4",
+  "difficulty": "hard",
+  "repeat": 1,
+  "state": "invalid_artifact",
+  "submitted": 0,
+  "score": 0,
+  "category": "交付校验失败",
+  "artifact_sha256": "",
+  "task_hash": "0f19735b577d0f0408d9f038ba9fa873d02b298cbb006aa181a7915e795fa17c",
+  "plan_id": "6499fdffcf821325565813e446f7e96776d135873ca1368d026094a08539666c",
+  "trace_sha256": "dc7613b3931e33ce9705e033adf8b9540461ece1075609e131f8e6257b5aad93",
+  "metrics": {
+    "turns": 10,
+    "tools": 9,
+    "tools_failed": 0,
+    "elapsed_ms": 34161,
+    "http_requests": 10,
+    "input_tokens": 90572,
+    "output_tokens": 3266
+  },
+  "grading_detail": null
+}

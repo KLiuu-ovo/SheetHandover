@@ -1,0 +1,26 @@
+{
+  "id": "M14",
+  "model": "qwen4-35b-a3b",
+  "harness": "Pi",
+  "suite": "maintenance10",
+  "difficulty": "hard",
+  "repeat": 1,
+  "state": "no_submission",
+  "submitted": 0,
+  "score": 0,
+  "category": "未提交",
+  "artifact_sha256": "",
+  "task_hash": "219b0bcb56223056028ab147f16c788de20a1ea66fffc40decf23d9419311a3a",
+  "plan_id": "0f29c863a21ae0398bc6d97c4c4867748ec8779d33b2481677192e169fc6436c",
+  "trace_sha256": "f01c584316c6fbb0781ce2c4d03ec6b17df7d38a1432b1a317c0395e78fab93d",
+  "metrics": {
+    "turns": 80,
+    "tools": 89,
+    "tools_failed": 5,
+    "elapsed_ms": 681870,
+    "http_requests": 80,
+    "input_tokens": 2087164,
+    "output_tokens": 11115
+  },
+  "grading_detail": null
+}

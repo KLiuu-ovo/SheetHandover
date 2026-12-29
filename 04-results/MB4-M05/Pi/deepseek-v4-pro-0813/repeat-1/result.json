@@ -1,0 +1,145 @@
+{
+  "id": "MB4-M05",
+  "model": "deepseek-v4-pro-0813",
+  "harness": "Pi",
+  "suite": "mb10-v4",
+  "difficulty": "medium",
+  "repeat": 1,
+  "state": "submitted",
+  "submitted": 1,
+  "score": 1,
+  "category": "通过",
+  "artifact_sha256": "22fdb6a17917d6d08665a678ed1dff17b68b4644dcc4fe50db38ac699044bca5",
+  "task_hash": "a64d3f6971c4327c4a9996778e9560716330db2ca294821aa8fe2e4d0508e72e",
+  "plan_id": "661e6fc73cca36e51b7064859e548fd1af601c70249756fa8c610f5d9e37b08f",
+  "trace_sha256": "dcf48b2a5a484fd85ba41765a1d9bc09312390adfeaefe132dabde92ae0ffade",
+  "metrics": {
+    "turns": 12,
+    "tools": 24,
+    "tools_failed": 7,
+    "elapsed_ms": 108642,
+    "http_requests": 12,
+    "input_tokens": 85864,
+    "output_tokens": 6659
+  },
+  "grading_detail": {
+    "passed": true,
+    "structure": true,
+    "original": true,
+    "passed_cases": 16,
+    "cases": [
+      {
+        "case": "原始业务数据",
+        "passed": true,
+        "checks": 48,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "同一周的第二张修正单改为补录",
+        "passed": true,
+        "checks": 48,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "修正单改归其他产线与周次",
+        "passed": true,
+        "checks": 48,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "移动缺周，样本数保持不变",
+        "passed": true,
+        "checks": 48,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "停产周改为有效正读数",
+        "passed": true,
+        "checks": 48,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "排产不再增长，单独检验校正均量",
+        "passed": true,
+        "checks": 48,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "试验计划顺延且取消节电",
+        "passed": true,
+        "checks": 48,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "调价与免收固定费用",
+        "passed": true,
+        "checks": 48,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "整条观测改归另一条线，原周次在该线缺失",
+        "passed": true,
+        "checks": 48,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "基期缩短，排除有两张修正单的周",
+        "passed": true,
+        "checks": 48,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "基期延长，纳入原始记录及带负号修正单",
+        "passed": true,
+        "checks": 48,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "修正单移到起算周之前",
+        "passed": true,
+        "checks": 48,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "末周读数更正",
+        "passed": true,
+        "checks": 48,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "末张修正单由扣减改为补计",
+        "passed": true,
+        "checks": 48,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "三张表独立换序",
+        "passed": true,
+        "checks": 48,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "主档轮换，按标识和当前行序重建报表",
+        "passed": true,
+        "checks": 48,
+        "errors": 0,
+        "examples": []
+      }
+    ]
+  }
+}

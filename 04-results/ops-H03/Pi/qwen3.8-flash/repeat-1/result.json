@@ -1,0 +1,5783 @@
+{
+  "id": "ops-H03",
+  "model": "qwen3.8-flash",
+  "harness": "Pi",
+  "suite": "ops10",
+  "difficulty": "hard",
+  "repeat": 1,
+  "state": "submitted",
+  "submitted": 1,
+  "score": 0,
+  "category": "原始场景不符",
+  "artifact_sha256": "00fa2d4f5bd60f57a536d6786034d3c97e2e769ba927b8c70b981e32ff2b4ab5",
+  "task_hash": "dc1f94fa5b3e2265c4d93dba4501bb39d629607909318c81f5bd53e43dec22d5",
+  "plan_id": "81473f7853438a93f7c7c39ab9c0b382d104ae21594eb475d03bd0a3ce9b93c4",
+  "trace_sha256": "78eb8c269196c14da3c4ce6bf1cb9a0feae4898e29271dba0e767fa87dc08ed9",
+  "metrics": {
+    "turns": 31,
+    "tools": 42,
+    "tools_failed": 2,
+    "elapsed_ms": 102402,
+    "http_requests": 31,
+    "input_tokens": 284050,
+    "output_tokens": 3650
+  },
+  "grading_detail": {
+    "score": 0,
+    "cases": 4,
+    "targets": 865,
+    "checkpoints": {
+      "template": "passed",
+      "scenarios": {
+        "base": {
+          "checked": 865,
+          "passed": 833,
+          "failures": [
+            {
+              "case": "base",
+              "sheet": "CalcA",
+              "cell": "D6",
+              "actual": 11.35,
+              "expected": 2.2699999999999996
+            },
+            {
+              "case": "base",
+              "sheet": "CalcA",
+              "cell": "D7",
+              "actual": 7.4,
+              "expected": 1.4800000000000004
+            },
+            {
+              "case": "base",
+              "sheet": "CalcA",
+              "cell": "D10",
+              "actual": 38.85,
+              "expected": 7.769999999999996
+            },
+            {
+              "case": "base",
+              "sheet": "CalcA",
+              "cell": "D11",
+              "actual": 43.75,
+              "expected": 8.75
+            },
+            {
+              "case": "base",
+              "sheet": "CalcA",
+              "cell": "D12",
+              "actual": 30.45,
+              "expected": 6.09
+            },
+            {
+              "case": "base",
+              "sheet": "CalcA",
+              "cell": "D13",
+              "actual": 31.85,
+              "expected": 6.3700000000000045
+            },
+            {
+              "case": "base",
+              "sheet": "CalcA",
+              "cell": "D22",
+              "actual": 167,
+              "expected": 33.400000000000006
+            },
+            {
+              "case": "base",
+              "sheet": "CalcA",
+              "cell": "D23",
+              "actual": 168.75,
+              "expected": 33.75
+            },
+            {
+              "case": "base",
+              "sheet": "CalcA",
+              "cell": "D24",
+              "actual": 167.75,
+              "expected": 33.55000000000001
+            },
+            {
+              "case": "base",
+              "sheet": "CalcA",
+              "cell": "D25",
+              "actual": 169.75,
+              "expected": 33.94999999999999
+            },
+            {
+              "case": "base",
+              "sheet": "CalcA",
+              "cell": "D26",
+              "actual": 162.3,
+              "expected": 32.46000000000001
+            },
+            {
+              "case": "base",
+              "sheet": "CalcA",
+              "cell": "D27",
+              "actual": 165.5,
+              "expected": 33.099999999999994
+            },
+            {
+              "case": "base",
+              "sheet": "CalcA",
+              "cell": "D28",
+              "actual": 162.6,
+              "expected": 32.51999999999998
+            },
+            {
+              "case": "base",
+              "sheet": "CalcA",
+              "cell": "D29",
+              "actual": 163.8,
+              "expected": 32.75999999999999
+            },
+            {
+              "case": "base",
+              "sheet": "CalcA",
+              "cell": "D30",
+              "actual": 161.95,
+              "expected": 32.389999999999986
+            },
+            {
+              "case": "base",
+              "sheet": "CalcA",
+              "cell": "D31",
+              "actual": 164.55,
+              "expected": 32.91
+            },
+            {
+              "case": "base",
+              "sheet": "CalcA",
+              "cell": "D32",
+              "actual": 163,
+              "expected": 32.599999999999994
+            },
+            {
+              "case": "base",
+              "sheet": "CalcA",
+              "cell": "D33",
+              "actual": 164.65,
+              "expected": 32.93000000000001
+            },
+            {
+              "case": "base",
+              "sheet": "CalcA",
+              "cell": "D34",
+              "actual": 156.2,
+              "expected": 31.24000000000001
+            },
+            {
+              "case": "base",
+              "sheet": "CalcA",
+              "cell": "D35",
+              "actual": 155.75,
+              "expected": 31.150000000000006
+            },
+            {
+              "case": "base",
+              "sheet": "CalcA",
+              "cell": "D36",
+              "actual": 157.1,
+              "expected": 31.42
+            },
+            {
+              "case": "base",
+              "sheet": "CalcA",
+              "cell": "D37",
+              "actual": 154.6,
+              "expected": 30.92
+            },
+            {
+              "case": "base",
+              "sheet": "CalcA",
+              "cell": "D38",
+              "actual": 115.7,
+              "expected": 23.14
+            },
+            {
+              "case": "base",
+              "sheet": "CalcA",
+              "cell": "D39",
+              "actual": 115.65,
+              "expected": 23.129999999999995
+            },
+            {
+              "case": "base",
+              "sheet": "CalcA",
+              "cell": "D40",
+              "actual": 115.25,
+              "expected": 23.049999999999997
+            },
+            {
+              "case": "base",
+              "sheet": "CalcA",
+              "cell": "D41",
+              "actual": 113.95,
+              "expected": 22.789999999999992
+            },
+            {
+              "case": "base",
+              "sheet": "CalcA",
+              "cell": "D42",
+              "actual": 155.65,
+              "expected": 31.129999999999995
+            },
+            {
+              "case": "base",
+              "sheet": "CalcA",
+              "cell": "D43",
+              "actual": 157,
+              "expected": 31.400000000000006
+            },
+            {
+              "case": "base",
+              "sheet": "CalcA",
+              "cell": "D44",
+              "actual": 156.15,
+              "expected": 31.230000000000018
+            },
+            {
+              "case": "base",
+              "sheet": "CalcA",
+              "cell": "D45",
+              "actual": 156.95,
+              "expected": 31.389999999999986
+            },
+            {
+              "case": "base",
+              "sheet": "Summary",
+              "cell": "D4",
+              "actual": 3855.2,
+              "expected": 771.04
+            },
+            {
+              "case": "base",
+              "sheet": "Summary",
+              "cell": "D11",
+              "actual": -18713.11,
+              "expected": -21797.27
+            }
+          ]
+        },
+        "observations": {
+          "checked": 865,
+          "passed": 576,
+          "failures": [
+            {
+              "case": "observations",
+              "sheet": "CalcA",
+              "cell": "D4",
+              "actual": 175,
+              "expected": 35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcA",
+              "cell": "D5",
+              "actual": 175,
+              "expected": 35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcA",
+              "cell": "D6",
+              "actual": 175,
+              "expected": 35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcA",
+              "cell": "D7",
+              "actual": 175,
+              "expected": 35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcA",
+              "cell": "D8",
+              "actual": 175,
+              "expected": 35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcA",
+              "cell": "D9",
+              "actual": 175,
+              "expected": 35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcA",
+              "cell": "D10",
+              "actual": 175,
+              "expected": 35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcA",
+              "cell": "D11",
+              "actual": 175,
+              "expected": 35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcA",
+              "cell": "D12",
+              "actual": 175,
+              "expected": 35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcA",
+              "cell": "D13",
+              "actual": 175,
+              "expected": 35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcA",
+              "cell": "D14",
+              "actual": 175,
+              "expected": 35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcA",
+              "cell": "D15",
+              "actual": 175,
+              "expected": 35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcA",
+              "cell": "D16",
+              "actual": 175,
+              "expected": 35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcA",
+              "cell": "D17",
+              "actual": 175,
+              "expected": 35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcA",
+              "cell": "D18",
+              "actual": 175,
+              "expected": 35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcA",
+              "cell": "D19",
+              "actual": 175,
+              "expected": 35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcA",
+              "cell": "D20",
+              "actual": 175,
+              "expected": 35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcA",
+              "cell": "D21",
+              "actual": 175,
+              "expected": 35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcA",
+              "cell": "D22",
+              "actual": 175,
+              "expected": 35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcA",
+              "cell": "D23",
+              "actual": 175,
+              "expected": 35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcA",
+              "cell": "D24",
+              "actual": 175,
+              "expected": 35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcA",
+              "cell": "D25",
+              "actual": 175,
+              "expected": 35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcA",
+              "cell": "D26",
+              "actual": 175,
+              "expected": 35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcA",
+              "cell": "D27",
+              "actual": 175,
+              "expected": 35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcA",
+              "cell": "D28",
+              "actual": 175,
+              "expected": 35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcA",
+              "cell": "D29",
+              "actual": 175,
+              "expected": 35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcA",
+              "cell": "D30",
+              "actual": 175,
+              "expected": 35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcA",
+              "cell": "D31",
+              "actual": 175,
+              "expected": 35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcA",
+              "cell": "D32",
+              "actual": 175,
+              "expected": 35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcA",
+              "cell": "D33",
+              "actual": 175,
+              "expected": 35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcA",
+              "cell": "D34",
+              "actual": 175,
+              "expected": 35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcA",
+              "cell": "D35",
+              "actual": 175,
+              "expected": 35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcA",
+              "cell": "D36",
+              "actual": 175,
+              "expected": 35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcA",
+              "cell": "D37",
+              "actual": 175,
+              "expected": 35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcA",
+              "cell": "D38",
+              "actual": 175,
+              "expected": 35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcA",
+              "cell": "D39",
+              "actual": 175,
+              "expected": 35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcA",
+              "cell": "D40",
+              "actual": 175,
+              "expected": 35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcA",
+              "cell": "D41",
+              "actual": 175,
+              "expected": 35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcA",
+              "cell": "D42",
+              "actual": 175,
+              "expected": 35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcA",
+              "cell": "D43",
+              "actual": 175,
+              "expected": 35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcA",
+              "cell": "D44",
+              "actual": 175,
+              "expected": 35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcA",
+              "cell": "D45",
+              "actual": 175,
+              "expected": 35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcA",
+              "cell": "D46",
+              "actual": 175,
+              "expected": 35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcA",
+              "cell": "D47",
+              "actual": 175,
+              "expected": 35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcA",
+              "cell": "D48",
+              "actual": 175,
+              "expected": 35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcA",
+              "cell": "D49",
+              "actual": 175,
+              "expected": 35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcA",
+              "cell": "D50",
+              "actual": 175,
+              "expected": 35
+            },
+            {
+              "case": "observations",
+              "sheet": "Summary",
+              "cell": "D4",
+              "actual": 8225,
+              "expected": 1645
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcB",
+              "cell": "D4",
+              "actual": 175,
+              "expected": 0
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcB",
+              "cell": "D5",
+              "actual": 175,
+              "expected": 0
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcB",
+              "cell": "D6",
+              "actual": 175,
+              "expected": 0
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcB",
+              "cell": "D7",
+              "actual": 175,
+              "expected": 0
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcB",
+              "cell": "D8",
+              "actual": 175,
+              "expected": 0
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcB",
+              "cell": "D9",
+              "actual": 175,
+              "expected": 0
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcB",
+              "cell": "D10",
+              "actual": 175,
+              "expected": 0
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcB",
+              "cell": "D11",
+              "actual": 175,
+              "expected": 0
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcB",
+              "cell": "D12",
+              "actual": 175,
+              "expected": 0
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcB",
+              "cell": "D13",
+              "actual": 175,
+              "expected": 0
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcB",
+              "cell": "D14",
+              "actual": 175,
+              "expected": 0
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcB",
+              "cell": "D15",
+              "actual": 175,
+              "expected": 0
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcB",
+              "cell": "D16",
+              "actual": 175,
+              "expected": 0
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcB",
+              "cell": "D17",
+              "actual": 175,
+              "expected": 0
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcB",
+              "cell": "D18",
+              "actual": 175,
+              "expected": 0
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcB",
+              "cell": "D19",
+              "actual": 175,
+              "expected": 0
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcB",
+              "cell": "D20",
+              "actual": 175,
+              "expected": 0
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcB",
+              "cell": "D21",
+              "actual": 175,
+              "expected": 0
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcB",
+              "cell": "D22",
+              "actual": 175,
+              "expected": 0
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcB",
+              "cell": "D23",
+              "actual": 175,
+              "expected": 0
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcB",
+              "cell": "D24",
+              "actual": 175,
+              "expected": 0
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcB",
+              "cell": "D25",
+              "actual": 175,
+              "expected": 0
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcB",
+              "cell": "D26",
+              "actual": 175,
+              "expected": 0
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcB",
+              "cell": "D27",
+              "actual": 175,
+              "expected": 0
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcB",
+              "cell": "D28",
+              "actual": 175,
+              "expected": 0
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcB",
+              "cell": "D29",
+              "actual": 175,
+              "expected": 0
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcB",
+              "cell": "D30",
+              "actual": 175,
+              "expected": 0
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcB",
+              "cell": "D31",
+              "actual": 175,
+              "expected": 0
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcB",
+              "cell": "D32",
+              "actual": 175,
+              "expected": 0
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcB",
+              "cell": "D33",
+              "actual": 175,
+              "expected": 0
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcB",
+              "cell": "D34",
+              "actual": 175,
+              "expected": 0
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcB",
+              "cell": "D35",
+              "actual": 175,
+              "expected": 0
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcB",
+              "cell": "D36",
+              "actual": 175,
+              "expected": 0
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcB",
+              "cell": "D37",
+              "actual": 175,
+              "expected": 0
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcB",
+              "cell": "D38",
+              "actual": 175,
+              "expected": 0
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcB",
+              "cell": "D39",
+              "actual": 175,
+              "expected": 0
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcB",
+              "cell": "D40",
+              "actual": 175,
+              "expected": 0
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcB",
+              "cell": "D41",
+              "actual": 175,
+              "expected": 0
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcB",
+              "cell": "D42",
+              "actual": 175,
+              "expected": 0
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcB",
+              "cell": "D43",
+              "actual": 175,
+              "expected": 0
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcB",
+              "cell": "D44",
+              "actual": 175,
+              "expected": 0
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcB",
+              "cell": "D45",
+              "actual": 175,
+              "expected": 0
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcB",
+              "cell": "D46",
+              "actual": 175,
+              "expected": 0
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcB",
+              "cell": "D47",
+              "actual": 175,
+              "expected": 0
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcB",
+              "cell": "D48",
+              "actual": 175,
+              "expected": 0
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcB",
+              "cell": "D49",
+              "actual": 175,
+              "expected": 0
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcB",
+              "cell": "D50",
+              "actual": 175,
+              "expected": 0
+            },
+            {
+              "case": "observations",
+              "sheet": "Summary",
+              "cell": "D5",
+              "actual": 8225,
+              "expected": 0
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcC",
+              "cell": "D4",
+              "actual": 175,
+              "expected": -35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcC",
+              "cell": "D5",
+              "actual": 175,
+              "expected": -35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcC",
+              "cell": "D6",
+              "actual": 175,
+              "expected": -35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcC",
+              "cell": "D7",
+              "actual": 175,
+              "expected": -35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcC",
+              "cell": "D8",
+              "actual": 175,
+              "expected": -35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcC",
+              "cell": "D9",
+              "actual": 175,
+              "expected": -35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcC",
+              "cell": "D10",
+              "actual": 175,
+              "expected": -35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcC",
+              "cell": "D11",
+              "actual": 175,
+              "expected": -35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcC",
+              "cell": "D12",
+              "actual": 175,
+              "expected": -35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcC",
+              "cell": "D13",
+              "actual": 175,
+              "expected": -35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcC",
+              "cell": "D14",
+              "actual": 175,
+              "expected": -35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcC",
+              "cell": "D15",
+              "actual": 175,
+              "expected": -35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcC",
+              "cell": "D16",
+              "actual": 175,
+              "expected": -35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcC",
+              "cell": "D17",
+              "actual": 175,
+              "expected": -35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcC",
+              "cell": "D18",
+              "actual": 175,
+              "expected": -35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcC",
+              "cell": "D19",
+              "actual": 175,
+              "expected": -35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcC",
+              "cell": "D20",
+              "actual": 175,
+              "expected": -35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcC",
+              "cell": "D21",
+              "actual": 175,
+              "expected": -35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcC",
+              "cell": "D22",
+              "actual": 175,
+              "expected": -35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcC",
+              "cell": "D23",
+              "actual": 175,
+              "expected": -35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcC",
+              "cell": "D24",
+              "actual": 175,
+              "expected": -35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcC",
+              "cell": "D25",
+              "actual": 175,
+              "expected": -35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcC",
+              "cell": "D26",
+              "actual": 175,
+              "expected": -35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcC",
+              "cell": "D27",
+              "actual": 175,
+              "expected": -35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcC",
+              "cell": "D28",
+              "actual": 175,
+              "expected": -35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcC",
+              "cell": "D29",
+              "actual": 175,
+              "expected": -35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcC",
+              "cell": "D30",
+              "actual": 175,
+              "expected": -35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcC",
+              "cell": "D31",
+              "actual": 175,
+              "expected": -35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcC",
+              "cell": "D32",
+              "actual": 175,
+              "expected": -35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcC",
+              "cell": "D33",
+              "actual": 175,
+              "expected": -35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcC",
+              "cell": "D34",
+              "actual": 175,
+              "expected": -35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcC",
+              "cell": "D35",
+              "actual": 175,
+              "expected": -35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcC",
+              "cell": "D36",
+              "actual": 175,
+              "expected": -35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcC",
+              "cell": "D37",
+              "actual": 175,
+              "expected": -35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcC",
+              "cell": "D38",
+              "actual": 175,
+              "expected": -35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcC",
+              "cell": "D39",
+              "actual": 175,
+              "expected": -35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcC",
+              "cell": "D40",
+              "actual": 175,
+              "expected": -35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcC",
+              "cell": "D41",
+              "actual": 175,
+              "expected": -35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcC",
+              "cell": "D42",
+              "actual": 175,
+              "expected": -35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcC",
+              "cell": "D43",
+              "actual": 175,
+              "expected": -35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcC",
+              "cell": "D44",
+              "actual": 175,
+              "expected": -35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcC",
+              "cell": "D45",
+              "actual": 175,
+              "expected": -35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcC",
+              "cell": "D46",
+              "actual": 175,
+              "expected": -35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcC",
+              "cell": "D47",
+              "actual": 175,
+              "expected": -35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcC",
+              "cell": "D48",
+              "actual": 175,
+              "expected": -35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcC",
+              "cell": "D49",
+              "actual": 175,
+              "expected": -35
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcC",
+              "cell": "D50",
+              "actual": 175,
+              "expected": -35
+            },
+            {
+              "case": "observations",
+              "sheet": "Summary",
+              "cell": "D6",
+              "actual": 8225,
+              "expected": -1645
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcD",
+              "cell": "D4",
+              "actual": 175,
+              "expected": -70
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcD",
+              "cell": "D5",
+              "actual": 175,
+              "expected": -70
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcD",
+              "cell": "D6",
+              "actual": 175,
+              "expected": -70
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcD",
+              "cell": "D7",
+              "actual": 175,
+              "expected": -70
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcD",
+              "cell": "D8",
+              "actual": 175,
+              "expected": -70
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcD",
+              "cell": "D9",
+              "actual": 175,
+              "expected": -70
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcD",
+              "cell": "D10",
+              "actual": 175,
+              "expected": -70
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcD",
+              "cell": "D11",
+              "actual": 175,
+              "expected": -70
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcD",
+              "cell": "D12",
+              "actual": 175,
+              "expected": -70
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcD",
+              "cell": "D13",
+              "actual": 175,
+              "expected": -70
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcD",
+              "cell": "D14",
+              "actual": 175,
+              "expected": -70
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcD",
+              "cell": "D15",
+              "actual": 175,
+              "expected": -70
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcD",
+              "cell": "D16",
+              "actual": 175,
+              "expected": -70
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcD",
+              "cell": "D17",
+              "actual": 175,
+              "expected": -70
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcD",
+              "cell": "D18",
+              "actual": 175,
+              "expected": -70
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcD",
+              "cell": "D19",
+              "actual": 175,
+              "expected": -70
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcD",
+              "cell": "D20",
+              "actual": 175,
+              "expected": -70
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcD",
+              "cell": "D21",
+              "actual": 175,
+              "expected": -70
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcD",
+              "cell": "D22",
+              "actual": 175,
+              "expected": -70
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcD",
+              "cell": "D23",
+              "actual": 175,
+              "expected": -70
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcD",
+              "cell": "D24",
+              "actual": 175,
+              "expected": -70
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcD",
+              "cell": "D25",
+              "actual": 175,
+              "expected": -70
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcD",
+              "cell": "D26",
+              "actual": 175,
+              "expected": -70
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcD",
+              "cell": "D27",
+              "actual": 175,
+              "expected": -70
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcD",
+              "cell": "D28",
+              "actual": 175,
+              "expected": -70
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcD",
+              "cell": "D29",
+              "actual": 175,
+              "expected": -70
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcD",
+              "cell": "D30",
+              "actual": 175,
+              "expected": -70
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcD",
+              "cell": "D31",
+              "actual": 175,
+              "expected": -70
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcD",
+              "cell": "D32",
+              "actual": 175,
+              "expected": -70
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcD",
+              "cell": "D33",
+              "actual": 175,
+              "expected": -70
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcD",
+              "cell": "D34",
+              "actual": 175,
+              "expected": -70
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcD",
+              "cell": "D35",
+              "actual": 175,
+              "expected": -70
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcD",
+              "cell": "D36",
+              "actual": 175,
+              "expected": -70
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcD",
+              "cell": "D37",
+              "actual": 175,
+              "expected": -70
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcD",
+              "cell": "D38",
+              "actual": 175,
+              "expected": -70
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcD",
+              "cell": "D39",
+              "actual": 175,
+              "expected": -70
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcD",
+              "cell": "D40",
+              "actual": 175,
+              "expected": -70
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcD",
+              "cell": "D41",
+              "actual": 175,
+              "expected": -70
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcD",
+              "cell": "D42",
+              "actual": 175,
+              "expected": -70
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcD",
+              "cell": "D43",
+              "actual": 175,
+              "expected": -70
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcD",
+              "cell": "D44",
+              "actual": 175,
+              "expected": -70
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcD",
+              "cell": "D45",
+              "actual": 175,
+              "expected": -70
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcD",
+              "cell": "D46",
+              "actual": 175,
+              "expected": -70
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcD",
+              "cell": "D47",
+              "actual": 175,
+              "expected": -70
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcD",
+              "cell": "D48",
+              "actual": 175,
+              "expected": -70
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcD",
+              "cell": "D49",
+              "actual": 175,
+              "expected": -70
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcD",
+              "cell": "D50",
+              "actual": 175,
+              "expected": -70
+            },
+            {
+              "case": "observations",
+              "sheet": "Summary",
+              "cell": "D7",
+              "actual": 8225,
+              "expected": -3290
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcE",
+              "cell": "D4",
+              "actual": 175,
+              "expected": -105
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcE",
+              "cell": "D5",
+              "actual": 175,
+              "expected": -105
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcE",
+              "cell": "D6",
+              "actual": 175,
+              "expected": -105
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcE",
+              "cell": "D7",
+              "actual": 175,
+              "expected": -105
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcE",
+              "cell": "D8",
+              "actual": 175,
+              "expected": -105
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcE",
+              "cell": "D9",
+              "actual": 175,
+              "expected": -105
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcE",
+              "cell": "D10",
+              "actual": 175,
+              "expected": -105
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcE",
+              "cell": "D11",
+              "actual": 175,
+              "expected": -105
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcE",
+              "cell": "D12",
+              "actual": 175,
+              "expected": -105
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcE",
+              "cell": "D13",
+              "actual": 175,
+              "expected": -105
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcE",
+              "cell": "D14",
+              "actual": 175,
+              "expected": -105
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcE",
+              "cell": "D15",
+              "actual": 175,
+              "expected": -105
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcE",
+              "cell": "D16",
+              "actual": 175,
+              "expected": -105
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcE",
+              "cell": "D17",
+              "actual": 175,
+              "expected": -105
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcE",
+              "cell": "D18",
+              "actual": 175,
+              "expected": -105
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcE",
+              "cell": "D19",
+              "actual": 175,
+              "expected": -105
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcE",
+              "cell": "D20",
+              "actual": 175,
+              "expected": -105
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcE",
+              "cell": "D21",
+              "actual": 175,
+              "expected": -105
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcE",
+              "cell": "D22",
+              "actual": 175,
+              "expected": -105
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcE",
+              "cell": "D23",
+              "actual": 175,
+              "expected": -105
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcE",
+              "cell": "D24",
+              "actual": 175,
+              "expected": -105
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcE",
+              "cell": "D25",
+              "actual": 175,
+              "expected": -105
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcE",
+              "cell": "D26",
+              "actual": 175,
+              "expected": -105
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcE",
+              "cell": "D27",
+              "actual": 175,
+              "expected": -105
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcE",
+              "cell": "D28",
+              "actual": 175,
+              "expected": -105
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcE",
+              "cell": "D29",
+              "actual": 175,
+              "expected": -105
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcE",
+              "cell": "D30",
+              "actual": 175,
+              "expected": -105
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcE",
+              "cell": "D31",
+              "actual": 175,
+              "expected": -105
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcE",
+              "cell": "D32",
+              "actual": 175,
+              "expected": -105
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcE",
+              "cell": "D33",
+              "actual": 175,
+              "expected": -105
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcE",
+              "cell": "D34",
+              "actual": 175,
+              "expected": -105
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcE",
+              "cell": "D35",
+              "actual": 175,
+              "expected": -105
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcE",
+              "cell": "D36",
+              "actual": 175,
+              "expected": -105
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcE",
+              "cell": "D37",
+              "actual": 175,
+              "expected": -105
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcE",
+              "cell": "D38",
+              "actual": 175,
+              "expected": -105
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcE",
+              "cell": "D39",
+              "actual": 175,
+              "expected": -105
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcE",
+              "cell": "D40",
+              "actual": 175,
+              "expected": -105
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcE",
+              "cell": "D41",
+              "actual": 175,
+              "expected": -105
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcE",
+              "cell": "D42",
+              "actual": 175,
+              "expected": -105
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcE",
+              "cell": "D43",
+              "actual": 175,
+              "expected": -105
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcE",
+              "cell": "D44",
+              "actual": 175,
+              "expected": -105
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcE",
+              "cell": "D45",
+              "actual": 175,
+              "expected": -105
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcE",
+              "cell": "D46",
+              "actual": 175,
+              "expected": -105
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcE",
+              "cell": "D47",
+              "actual": 175,
+              "expected": -105
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcE",
+              "cell": "D48",
+              "actual": 175,
+              "expected": -105
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcE",
+              "cell": "D49",
+              "actual": 175,
+              "expected": -105
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcE",
+              "cell": "D50",
+              "actual": 175,
+              "expected": -105
+            },
+            {
+              "case": "observations",
+              "sheet": "Summary",
+              "cell": "D8",
+              "actual": 8225,
+              "expected": -4935
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcF",
+              "cell": "D4",
+              "actual": 175,
+              "expected": -140
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcF",
+              "cell": "D5",
+              "actual": 175,
+              "expected": -140
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcF",
+              "cell": "D6",
+              "actual": 175,
+              "expected": -140
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcF",
+              "cell": "D7",
+              "actual": 175,
+              "expected": -140
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcF",
+              "cell": "D8",
+              "actual": 175,
+              "expected": -140
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcF",
+              "cell": "D9",
+              "actual": 175,
+              "expected": -140
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcF",
+              "cell": "D10",
+              "actual": 175,
+              "expected": -140
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcF",
+              "cell": "D11",
+              "actual": 175,
+              "expected": -140
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcF",
+              "cell": "D12",
+              "actual": 175,
+              "expected": -140
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcF",
+              "cell": "D13",
+              "actual": 175,
+              "expected": -140
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcF",
+              "cell": "D14",
+              "actual": 175,
+              "expected": -140
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcF",
+              "cell": "D15",
+              "actual": 175,
+              "expected": -140
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcF",
+              "cell": "D16",
+              "actual": 175,
+              "expected": -140
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcF",
+              "cell": "D17",
+              "actual": 175,
+              "expected": -140
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcF",
+              "cell": "D18",
+              "actual": 175,
+              "expected": -140
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcF",
+              "cell": "D19",
+              "actual": 175,
+              "expected": -140
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcF",
+              "cell": "D20",
+              "actual": 175,
+              "expected": -140
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcF",
+              "cell": "D21",
+              "actual": 175,
+              "expected": -140
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcF",
+              "cell": "D22",
+              "actual": 175,
+              "expected": -140
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcF",
+              "cell": "D23",
+              "actual": 175,
+              "expected": -140
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcF",
+              "cell": "D24",
+              "actual": 175,
+              "expected": -140
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcF",
+              "cell": "D25",
+              "actual": 175,
+              "expected": -140
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcF",
+              "cell": "D26",
+              "actual": 175,
+              "expected": -140
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcF",
+              "cell": "D27",
+              "actual": 175,
+              "expected": -140
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcF",
+              "cell": "D28",
+              "actual": 175,
+              "expected": -140
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcF",
+              "cell": "D29",
+              "actual": 175,
+              "expected": -140
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcF",
+              "cell": "D30",
+              "actual": 175,
+              "expected": -140
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcF",
+              "cell": "D31",
+              "actual": 175,
+              "expected": -140
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcF",
+              "cell": "D32",
+              "actual": 175,
+              "expected": -140
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcF",
+              "cell": "D33",
+              "actual": 175,
+              "expected": -140
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcF",
+              "cell": "D34",
+              "actual": 175,
+              "expected": -140
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcF",
+              "cell": "D35",
+              "actual": 175,
+              "expected": -140
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcF",
+              "cell": "D36",
+              "actual": 175,
+              "expected": -140
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcF",
+              "cell": "D37",
+              "actual": 175,
+              "expected": -140
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcF",
+              "cell": "D38",
+              "actual": 175,
+              "expected": -140
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcF",
+              "cell": "D39",
+              "actual": 175,
+              "expected": -140
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcF",
+              "cell": "D40",
+              "actual": 175,
+              "expected": -140
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcF",
+              "cell": "D41",
+              "actual": 175,
+              "expected": -140
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcF",
+              "cell": "D42",
+              "actual": 175,
+              "expected": -140
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcF",
+              "cell": "D43",
+              "actual": 175,
+              "expected": -140
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcF",
+              "cell": "D44",
+              "actual": 175,
+              "expected": -140
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcF",
+              "cell": "D45",
+              "actual": 175,
+              "expected": -140
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcF",
+              "cell": "D46",
+              "actual": 175,
+              "expected": -140
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcF",
+              "cell": "D47",
+              "actual": 175,
+              "expected": -140
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcF",
+              "cell": "D48",
+              "actual": 175,
+              "expected": -140
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcF",
+              "cell": "D49",
+              "actual": 175,
+              "expected": -140
+            },
+            {
+              "case": "observations",
+              "sheet": "CalcF",
+              "cell": "D50",
+              "actual": 175,
+              "expected": -140
+            },
+            {
+              "case": "observations",
+              "sheet": "Summary",
+              "cell": "D9",
+              "actual": 8225,
+              "expected": -6580
+            },
+            {
+              "case": "observations",
+              "sheet": "Summary",
+              "cell": "D11",
+              "actual": 44415,
+              "expected": -14805
+            }
+          ]
+        },
+        "parameters": {
+          "checked": 865,
+          "passed": 617,
+          "failures": [
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "D22",
+              "actual": 131.2,
+              "expected": 82.00000000000001
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "D23",
+              "actual": 134,
+              "expected": 83.75
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "D24",
+              "actual": 132.4,
+              "expected": 82.74999999999999
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "D25",
+              "actual": 135.6,
+              "expected": 84.75000000000001
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "D26",
+              "actual": 123.68,
+              "expected": 77.30000000000001
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "D27",
+              "actual": 128.8,
+              "expected": 80.5
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "D28",
+              "actual": 124.16,
+              "expected": 77.6
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "D29",
+              "actual": 126.08,
+              "expected": 78.8
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "D30",
+              "actual": 123.12,
+              "expected": 76.95
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "D31",
+              "actual": 127.28,
+              "expected": 79.55000000000001
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "D32",
+              "actual": 124.8,
+              "expected": 78.0
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "D33",
+              "actual": 127.44,
+              "expected": 79.65
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "D34",
+              "actual": 113.92,
+              "expected": 71.2
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "D35",
+              "actual": 113.2,
+              "expected": 70.75
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "D36",
+              "actual": 115.36,
+              "expected": 72.1
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "D37",
+              "actual": 111.36,
+              "expected": 69.60000000000001
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "D38",
+              "actual": 49.12,
+              "expected": 30.700000000000003
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "D39",
+              "actual": 49.04,
+              "expected": 30.649999999999995
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "D40",
+              "actual": 48.4,
+              "expected": 30.249999999999986
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "D41",
+              "actual": 46.32,
+              "expected": 28.949999999999996
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "D42",
+              "actual": 113.04,
+              "expected": 70.65
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "D43",
+              "actual": 115.2,
+              "expected": 72.0
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "D44",
+              "actual": 113.84,
+              "expected": 71.15
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcA",
+              "cell": "D45",
+              "actual": 115.12,
+              "expected": 71.95
+            },
+            {
+              "case": "parameters",
+              "sheet": "Summary",
+              "cell": "D4",
+              "actual": 2642.48,
+              "expected": 1651.55
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "C23",
+              "actual": 45.07,
+              "expected": 45.074
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D23",
+              "actual": 123.59,
+              "expected": 78.51599999999999
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "C24",
+              "actual": 43.83,
+              "expected": 43.834
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D24",
+              "actual": 120.19,
+              "expected": 76.356
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "C25",
+              "actual": 44.86,
+              "expected": 44.857
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D25",
+              "actual": 123,
+              "expected": 78.13799999999999
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D26",
+              "actual": 120.7,
+              "expected": 76.67999999999999
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "C27",
+              "actual": 44.61,
+              "expected": 44.609
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D27",
+              "actual": 122.32,
+              "expected": 77.70599999999999
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "C28",
+              "actual": 43.06,
+              "expected": 43.05899999999999
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D28",
+              "actual": 118.07,
+              "expected": 75.00599999999997
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "C29",
+              "actual": 44.58,
+              "expected": 44.577999999999996
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D29",
+              "actual": 122.23,
+              "expected": 77.65199999999999
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "C30",
+              "actual": 43.25,
+              "expected": 43.24500000000001
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D30",
+              "actual": 118.58,
+              "expected": 75.33000000000001
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "C31",
+              "actual": 46.47,
+              "expected": 46.46900000000001
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D31",
+              "actual": 127.42,
+              "expected": 80.94600000000001
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D32",
+              "actual": 121.55,
+              "expected": 77.22
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "C33",
+              "actual": 45.6,
+              "expected": 45.60099999999999
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D33",
+              "actual": 125.04,
+              "expected": 79.434
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "C34",
+              "actual": 44.58,
+              "expected": 44.577999999999996
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D34",
+              "actual": 122.23,
+              "expected": 77.65199999999999
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "C35",
+              "actual": 39.15,
+              "expected": 39.153
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D35",
+              "actual": 107.36,
+              "expected": 68.202
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "C36",
+              "actual": 39.49,
+              "expected": 39.494
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D36",
+              "actual": 108.29,
+              "expected": 68.79599999999999
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "C37",
+              "actual": 39.15,
+              "expected": 39.153
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D37",
+              "actual": 107.36,
+              "expected": 68.202
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "C38",
+              "actual": 39.74,
+              "expected": 39.742000000000004
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D38",
+              "actual": 108.97,
+              "expected": 69.228
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "C39",
+              "actual": 11.66,
+              "expected": 11.656000000000006
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D39",
+              "actual": 31.96,
+              "expected": 20.30400000000001
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "C40",
+              "actual": 12.12,
+              "expected": 12.121
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D40",
+              "actual": 33.24,
+              "expected": 21.113999999999997
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D41",
+              "actual": 32.3,
+              "expected": 20.520000000000003
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "C42",
+              "actual": 12.56,
+              "expected": 12.55499999999999
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D42",
+              "actual": 34.43,
+              "expected": 21.869999999999983
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "C43",
+              "actual": 42.5,
+              "expected": 42.501000000000005
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D43",
+              "actual": 116.54,
+              "expected": 74.034
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "C44",
+              "actual": 36.02,
+              "expected": 36.02199999999999
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D44",
+              "actual": 98.77,
+              "expected": 62.74799999999999
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "C45",
+              "actual": 36.3,
+              "expected": 36.301
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D45",
+              "actual": 99.54,
+              "expected": 63.23400000000001
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "C46",
+              "actual": 36.15,
+              "expected": 36.146
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D46",
+              "actual": 99.11,
+              "expected": 62.964
+            },
+            {
+              "case": "parameters",
+              "sheet": "Summary",
+              "cell": "C5",
+              "actual": 890.88,
+              "expected": 890.878
+            },
+            {
+              "case": "parameters",
+              "sheet": "Summary",
+              "cell": "D5",
+              "actual": 2442.79,
+              "expected": 1551.8519999999999
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "C24",
+              "actual": 57.7,
+              "expected": 57.696000000000005
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "D24",
+              "actual": 162.27,
+              "expected": 104.57400000000001
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "C25",
+              "actual": 56.38,
+              "expected": 56.38399999999999
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "D25",
+              "actual": 158.58,
+              "expected": 102.196
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "C26",
+              "actual": 57.06,
+              "expected": 57.05600000000001
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "D26",
+              "actual": 160.47,
+              "expected": 103.41400000000002
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "C27",
+              "actual": 55.9,
+              "expected": 55.903999999999996
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "D27",
+              "actual": 157.23,
+              "expected": 101.326
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "C28",
+              "actual": 56.1,
+              "expected": 56.096
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "D28",
+              "actual": 157.77,
+              "expected": 101.67399999999998
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "C29",
+              "actual": 54.3,
+              "expected": 54.30400000000001
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "D29",
+              "actual": 152.73,
+              "expected": 98.42600000000002
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "C30",
+              "actual": 55.46,
+              "expected": 55.45600000000001
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "D30",
+              "actual": 155.97,
+              "expected": 100.51400000000001
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "C31",
+              "actual": 53.7,
+              "expected": 53.696
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "D31",
+              "actual": 151.02,
+              "expected": 97.32399999999998
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "C32",
+              "actual": 56.99,
+              "expected": 56.992
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "D32",
+              "actual": 160.29,
+              "expected": 103.298
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "C33",
+              "actual": 55.3,
+              "expected": 55.29599999999999
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "D33",
+              "actual": 155.52,
+              "expected": 100.22399999999999
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "C34",
+              "actual": 55.81,
+              "expected": 55.80800000000001
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "D34",
+              "actual": 156.96,
+              "expected": 101.152
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "C35",
+              "actual": 54.91,
+              "expected": 54.91200000000001
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "D35",
+              "actual": 154.44,
+              "expected": 99.52800000000002
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "C36",
+              "actual": 50.59,
+              "expected": 50.591999999999985
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "D36",
+              "actual": 142.29,
+              "expected": 91.69799999999998
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "C37",
+              "actual": 50.62,
+              "expected": 50.624
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "D37",
+              "actual": 142.38,
+              "expected": 91.756
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "D38",
+              "actual": 139.95,
+              "expected": 90.19
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "D39",
+              "actual": 139.95,
+              "expected": 90.19000000000003
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "C40",
+              "actual": 25.86,
+              "expected": 25.85600000000001
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "D40",
+              "actual": 72.72,
+              "expected": 46.864000000000004
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "D41",
+              "actual": 72.45,
+              "expected": 46.69
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "C42",
+              "actual": 25.63,
+              "expected": 25.632000000000005
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "D42",
+              "actual": 72.09,
+              "expected": 46.45800000000001
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "D43",
+              "actual": 71.55,
+              "expected": 46.11
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "C44",
+              "actual": 47.62,
+              "expected": 47.615999999999985
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "D44",
+              "actual": 133.92,
+              "expected": 86.30399999999997
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "C45",
+              "actual": 46.05,
+              "expected": 46.048
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "D45",
+              "actual": 129.51,
+              "expected": 83.46199999999999
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "C46",
+              "actual": 47.62,
+              "expected": 47.616
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "D46",
+              "actual": 133.92,
+              "expected": 86.30399999999999
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "C47",
+              "actual": 47.55,
+              "expected": 47.552000000000014
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcC",
+              "cell": "D47",
+              "actual": 133.74,
+              "expected": 86.18800000000002
+            },
+            {
+              "case": "parameters",
+              "sheet": "Summary",
+              "cell": "C6",
+              "actual": 1161.87,
+              "expected": 1161.856
+            },
+            {
+              "case": "parameters",
+              "sheet": "Summary",
+              "cell": "D6",
+              "actual": 3267.72,
+              "expected": 2105.864
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "C25",
+              "actual": 72.44,
+              "expected": 72.435
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "D25",
+              "actual": 208.53,
+              "expected": 136.09000000000003
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "C26",
+              "actual": 73.89,
+              "expected": 73.887
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "D26",
+              "actual": 212.71,
+              "expected": 138.818
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "C27",
+              "actual": 70.39,
+              "expected": 70.389
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "D27",
+              "actual": 202.64,
+              "expected": 132.24599999999998
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "C28",
+              "actual": 71.35,
+              "expected": 71.34599999999999
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "D28",
+              "actual": 205.39,
+              "expected": 134.04399999999998
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "C29",
+              "actual": 72.01,
+              "expected": 72.006
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "D29",
+              "actual": 207.29,
+              "expected": 135.284
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "D30",
+              "actual": 213.75,
+              "expected": 139.5
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "C31",
+              "actual": 70.49,
+              "expected": 70.488
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "D31",
+              "actual": 202.92,
+              "expected": 132.43200000000002
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "C32",
+              "actual": 72.73,
+              "expected": 72.732
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "D32",
+              "actual": 209.38,
+              "expected": 136.648
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "C33",
+              "actual": 70.39,
+              "expected": 70.389
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "D33",
+              "actual": 202.64,
+              "expected": 132.24599999999998
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "D34",
+              "actual": 205.2,
+              "expected": 133.92000000000002
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "C35",
+              "actual": 68.24,
+              "expected": 68.24400000000001
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "D35",
+              "actual": 196.46,
+              "expected": 128.216
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "D36",
+              "actual": 198.55,
+              "expected": 129.58
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "D37",
+              "actual": 188.1,
+              "expected": 122.76000000000003
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "C38",
+              "actual": 63.33,
+              "expected": 63.327
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "D38",
+              "actual": 182.31,
+              "expected": 118.97800000000001
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "C39",
+              "actual": 63.29,
+              "expected": 63.294
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "D39",
+              "actual": 182.21,
+              "expected": 118.91600000000001
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "C40",
+              "actual": 62.3,
+              "expected": 62.304
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "D40",
+              "actual": 179.36,
+              "expected": 117.05600000000001
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "C41",
+              "actual": 42.04,
+              "expected": 42.04199999999998
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "D41",
+              "actual": 121.03,
+              "expected": 78.98799999999997
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "C42",
+              "actual": 41.48,
+              "expected": 41.481
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "D42",
+              "actual": 119.42,
+              "expected": 77.934
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "C43",
+              "actual": 39.53,
+              "expected": 39.533999999999985
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "D43",
+              "actual": 113.81,
+              "expected": 74.27599999999998
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "C44",
+              "actual": 39.63,
+              "expected": 39.63299999999999
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "D44",
+              "actual": 114.1,
+              "expected": 74.46199999999999
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "C45",
+              "actual": 61.48,
+              "expected": 61.479000000000006
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "D45",
+              "actual": 176.99,
+              "expected": 115.506
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "C46",
+              "actual": 61.08,
+              "expected": 61.08299999999999
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "D46",
+              "actual": 175.85,
+              "expected": 114.76199999999997
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "C47",
+              "actual": 62.34,
+              "expected": 62.33700000000001
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "D47",
+              "actual": 179.46,
+              "expected": 117.11800000000002
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "C48",
+              "actual": 63.56,
+              "expected": 63.558000000000014
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcD",
+              "cell": "D48",
+              "actual": 182.97,
+              "expected": 119.41200000000003
+            },
+            {
+              "case": "parameters",
+              "sheet": "Summary",
+              "cell": "C7",
+              "actual": 1521.83,
+              "expected": 1521.828
+            },
+            {
+              "case": "parameters",
+              "sheet": "Summary",
+              "cell": "D7",
+              "actual": 4381.07,
+              "expected": 2859.192
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcE",
+              "cell": "C26",
+              "actual": 81.67,
+              "expected": 81.668
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcE",
+              "cell": "D26",
+              "actual": 240.2,
+              "expected": 158.53200000000004
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcE",
+              "cell": "C27",
+              "actual": 80.85,
+              "expected": 80.85199999999999
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcE",
+              "cell": "D27",
+              "actual": 237.8,
+              "expected": 156.94799999999998
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcE",
+              "cell": "C28",
+              "actual": 80.85,
+              "expected": 80.852
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcE",
+              "cell": "D28",
+              "actual": 237.8,
+              "expected": 156.948
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcE",
+              "cell": "C29",
+              "actual": 79.02,
+              "expected": 79.016
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcE",
+              "cell": "D29",
+              "actual": 232.4,
+              "expected": 153.38400000000001
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcE",
+              "cell": "D30",
+              "actual": 235.5,
+              "expected": 155.42999999999998
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcE",
+              "cell": "D31",
+              "actual": 231,
+              "expected": 152.45999999999998
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcE",
+              "cell": "D32",
+              "actual": 233,
+              "expected": 153.78
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcE",
+              "cell": "D33",
+              "actual": 226,
+              "expected": 149.16000000000003
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcE",
+              "cell": "D34",
+              "actual": 236.5,
+              "expected": 156.09000000000003
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcE",
+              "cell": "D35",
+              "actual": 235,
+              "expected": 155.10000000000002
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcE",
+              "cell": "C36",
+              "actual": 80.14,
+              "expected": 80.138
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcE",
+              "cell": "D36",
+              "actual": 235.7,
+              "expected": 155.56199999999998
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcE",
+              "cell": "D37",
+              "actual": 229,
+              "expected": 151.14
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcE",
+              "cell": "D38",
+              "actual": 218,
+              "expected": 143.88
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcE",
+              "cell": "C39",
+              "actual": 74.43,
+              "expected": 74.426
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcE",
+              "cell": "D39",
+              "actual": 218.9,
+              "expected": 144.474
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcE",
+              "cell": "D40",
+              "actual": 215.5,
+              "expected": 142.23
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcE",
+              "cell": "C41",
+              "actual": 72.96,
+              "expected": 72.96400000000001
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcE",
+              "cell": "D41",
+              "actual": 214.6,
+              "expected": 141.63600000000002
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcE",
+              "cell": "C42",
+              "actual": 48.48,
+              "expected": 48.483999999999995
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcE",
+              "cell": "D42",
+              "actual": 142.6,
+              "expected": 94.11599999999997
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcE",
+              "cell": "C43",
+              "actual": 48.72,
+              "expected": 48.722000000000016
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcE",
+              "cell": "D43",
+              "actual": 143.3,
+              "expected": 94.57800000000006
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcE",
+              "cell": "D44",
+              "actual": 137.5,
+              "expected": 90.75
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcE",
+              "cell": "C45",
+              "actual": 46.48,
+              "expected": 46.477999999999994
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcE",
+              "cell": "D45",
+              "actual": 136.7,
+              "expected": 90.222
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcE",
+              "cell": "C46",
+              "actual": 72.96,
+              "expected": 72.964
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcE",
+              "cell": "D46",
+              "actual": 214.6,
+              "expected": 141.63600000000002
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcE",
+              "cell": "C47",
+              "actual": 72.45,
+              "expected": 72.45400000000001
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcE",
+              "cell": "D47",
+              "actual": 213.1,
+              "expected": 140.64600000000002
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcE",
+              "cell": "C48",
+              "actual": 73.03,
+              "expected": 73.03200000000001
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcE",
+              "cell": "D48",
+              "actual": 214.8,
+              "expected": 141.76800000000003
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcE",
+              "cell": "C49",
+              "actual": 72.9,
+              "expected": 72.89600000000002
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcE",
+              "cell": "D49",
+              "actual": 214.4,
+              "expected": 141.50400000000002
+            },
+            {
+              "case": "parameters",
+              "sheet": "Summary",
+              "cell": "C8",
+              "actual": 1731.92,
+              "expected": 1731.9260000000002
+            },
+            {
+              "case": "parameters",
+              "sheet": "Summary",
+              "cell": "D8",
+              "actual": 5093.9,
+              "expected": 3361.974
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcF",
+              "cell": "D27",
+              "actual": 282.45,
+              "expected": 188.30000000000004
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcF",
+              "cell": "C28",
+              "actual": 95.17,
+              "expected": 95.165
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcF",
+              "cell": "D28",
+              "actual": 285.5,
+              "expected": 190.32999999999998
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcF",
+              "cell": "C29",
+              "actual": 94.12,
+              "expected": 94.115
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcF",
+              "cell": "D29",
+              "actual": 282.35,
+              "expected": 188.22999999999996
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcF",
+              "cell": "C30",
+              "actual": 94.19,
+              "expected": 94.185
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcF",
+              "cell": "D30",
+              "actual": 282.56,
+              "expected": 188.37
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcF",
+              "cell": "D31",
+              "actual": 314.79,
+              "expected": 209.86
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcF",
+              "cell": "C32",
+              "actual": 107.77,
+              "expected": 107.765
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcF",
+              "cell": "D32",
+              "actual": 323.3,
+              "expected": 215.53000000000003
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcF",
+              "cell": "C33",
+              "actual": 104.69,
+              "expected": 104.68500000000002
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcF",
+              "cell": "D33",
+              "actual": 314.06,
+              "expected": 209.37000000000006
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcF",
+              "cell": "C34",
+              "actual": 105.95,
+              "expected": 105.945
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcF",
+              "cell": "D34",
+              "actual": 317.84,
+              "expected": 211.89
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcF",
+              "cell": "C35",
+              "actual": 95.38,
+              "expected": 95.37500000000001
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcF",
+              "cell": "D35",
+              "actual": 286.13,
+              "expected": 190.75000000000006
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcF",
+              "cell": "C36",
+              "actual": 97.48,
+              "expected": 97.47500000000001
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcF",
+              "cell": "D36",
+              "actual": 292.43,
+              "expected": 194.95
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcF",
+              "cell": "C37",
+              "actual": 94.82,
+              "expected": 94.81500000000001
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcF",
+              "cell": "D37",
+              "actual": 284.45,
+              "expected": 189.63000000000005
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcF",
+              "cell": "C38",
+              "actual": 94.68,
+              "expected": 94.675
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcF",
+              "cell": "D38",
+              "actual": 284.03,
+              "expected": 189.35000000000002
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcF",
+              "cell": "D39",
+              "actual": 266.7,
+              "expected": 177.8
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcF",
+              "cell": "C40",
+              "actual": 88.52,
+              "expected": 88.515
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcF",
+              "cell": "D40",
+              "actual": 265.55,
+              "expected": 177.03000000000003
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcF",
+              "cell": "C41",
+              "actual": 89.36,
+              "expected": 89.35499999999999
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcF",
+              "cell": "D41",
+              "actual": 268.07,
+              "expected": 178.71
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcF",
+              "cell": "D42",
+              "actual": 260.19,
+              "expected": 173.46000000000004
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcF",
+              "cell": "C43",
+              "actual": 68.22,
+              "expected": 68.215
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcF",
+              "cell": "D43",
+              "actual": 204.65,
+              "expected": 136.43
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcF",
+              "cell": "D44",
+              "actual": 205.8,
+              "expected": 137.2
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcF",
+              "cell": "C45",
+              "actual": 66.96,
+              "expected": 66.95500000000001
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcF",
+              "cell": "D45",
+              "actual": 200.87,
+              "expected": 133.91000000000003
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcF",
+              "cell": "D46",
+              "actual": 196.56,
+              "expected": 131.04000000000002
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcF",
+              "cell": "D47",
+              "actual": 258.09,
+              "expected": 172.06000000000003
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcF",
+              "cell": "C48",
+              "actual": 85.58,
+              "expected": 85.57500000000002
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcF",
+              "cell": "D48",
+              "actual": 256.73,
+              "expected": 171.15
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcF",
+              "cell": "C49",
+              "actual": 87.19,
+              "expected": 87.18499999999999
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcF",
+              "cell": "D49",
+              "actual": 261.56,
+              "expected": 174.36999999999995
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcF",
+              "cell": "C50",
+              "actual": 88.66,
+              "expected": 88.655
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcF",
+              "cell": "D50",
+              "actual": 265.97,
+              "expected": 177.30999999999997
+            },
+            {
+              "case": "parameters",
+              "sheet": "Summary",
+              "cell": "C9",
+              "actual": 2153.6,
+              "expected": 2153.5150000000003
+            },
+            {
+              "case": "parameters",
+              "sheet": "Summary",
+              "cell": "D9",
+              "actual": 6460.63,
+              "expected": 4307.030000000001
+            },
+            {
+              "case": "parameters",
+              "sheet": "Summary",
+              "cell": "D11",
+              "actual": 19430.87,
+              "expected": 12669.969600000002
+            }
+          ]
+        },
+        "guarantee_reference": {
+          "checked": 865,
+          "passed": 617,
+          "failures": [
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcA",
+              "cell": "D22",
+              "actual": 131.2,
+              "expected": 82.00000000000001
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcA",
+              "cell": "D23",
+              "actual": 134,
+              "expected": 83.75
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcA",
+              "cell": "D24",
+              "actual": 132.4,
+              "expected": 82.74999999999999
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcA",
+              "cell": "D25",
+              "actual": 135.6,
+              "expected": 84.75000000000001
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcA",
+              "cell": "D26",
+              "actual": 123.68,
+              "expected": 77.30000000000001
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcA",
+              "cell": "D27",
+              "actual": 128.8,
+              "expected": 80.5
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcA",
+              "cell": "D28",
+              "actual": 124.16,
+              "expected": 77.6
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcA",
+              "cell": "D29",
+              "actual": 126.08,
+              "expected": 78.8
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcA",
+              "cell": "D30",
+              "actual": 123.12,
+              "expected": 76.95
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcA",
+              "cell": "D31",
+              "actual": 127.28,
+              "expected": 79.55000000000001
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcA",
+              "cell": "D32",
+              "actual": 124.8,
+              "expected": 78.0
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcA",
+              "cell": "D33",
+              "actual": 127.44,
+              "expected": 79.65
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcA",
+              "cell": "D34",
+              "actual": 113.92,
+              "expected": 71.2
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcA",
+              "cell": "D35",
+              "actual": 113.2,
+              "expected": 70.75
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcA",
+              "cell": "D36",
+              "actual": 115.36,
+              "expected": 72.1
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcA",
+              "cell": "D37",
+              "actual": 111.36,
+              "expected": 69.60000000000001
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcA",
+              "cell": "D38",
+              "actual": 49.12,
+              "expected": 30.700000000000003
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcA",
+              "cell": "D39",
+              "actual": 49.04,
+              "expected": 30.649999999999995
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcA",
+              "cell": "D40",
+              "actual": 48.4,
+              "expected": 30.249999999999986
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcA",
+              "cell": "D41",
+              "actual": 46.32,
+              "expected": 28.949999999999996
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcA",
+              "cell": "D42",
+              "actual": 113.04,
+              "expected": 70.65
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcA",
+              "cell": "D43",
+              "actual": 115.2,
+              "expected": 72.0
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcA",
+              "cell": "D44",
+              "actual": 113.84,
+              "expected": 71.15
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcA",
+              "cell": "D45",
+              "actual": 115.12,
+              "expected": 71.95
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "Summary",
+              "cell": "D4",
+              "actual": 2642.48,
+              "expected": 1651.55
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcB",
+              "cell": "C23",
+              "actual": 45.07,
+              "expected": 45.074
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcB",
+              "cell": "D23",
+              "actual": 123.59,
+              "expected": 78.51599999999999
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcB",
+              "cell": "C24",
+              "actual": 43.83,
+              "expected": 43.834
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcB",
+              "cell": "D24",
+              "actual": 120.19,
+              "expected": 76.356
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcB",
+              "cell": "C25",
+              "actual": 44.86,
+              "expected": 44.857
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcB",
+              "cell": "D25",
+              "actual": 123,
+              "expected": 78.13799999999999
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcB",
+              "cell": "D26",
+              "actual": 120.7,
+              "expected": 76.67999999999999
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcB",
+              "cell": "C27",
+              "actual": 44.61,
+              "expected": 44.609
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcB",
+              "cell": "D27",
+              "actual": 122.32,
+              "expected": 77.70599999999999
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcB",
+              "cell": "C28",
+              "actual": 43.06,
+              "expected": 43.05899999999999
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcB",
+              "cell": "D28",
+              "actual": 118.07,
+              "expected": 75.00599999999997
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcB",
+              "cell": "C29",
+              "actual": 44.58,
+              "expected": 44.577999999999996
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcB",
+              "cell": "D29",
+              "actual": 122.23,
+              "expected": 77.65199999999999
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcB",
+              "cell": "C30",
+              "actual": 43.25,
+              "expected": 43.24500000000001
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcB",
+              "cell": "D30",
+              "actual": 118.58,
+              "expected": 75.33000000000001
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcB",
+              "cell": "C31",
+              "actual": 46.47,
+              "expected": 46.46900000000001
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcB",
+              "cell": "D31",
+              "actual": 127.42,
+              "expected": 80.94600000000001
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcB",
+              "cell": "D32",
+              "actual": 121.55,
+              "expected": 77.22
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcB",
+              "cell": "C33",
+              "actual": 45.6,
+              "expected": 45.60099999999999
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcB",
+              "cell": "D33",
+              "actual": 125.04,
+              "expected": 79.434
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcB",
+              "cell": "C34",
+              "actual": 44.58,
+              "expected": 44.577999999999996
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcB",
+              "cell": "D34",
+              "actual": 122.23,
+              "expected": 77.65199999999999
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcB",
+              "cell": "C35",
+              "actual": 39.15,
+              "expected": 39.153
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcB",
+              "cell": "D35",
+              "actual": 107.36,
+              "expected": 68.202
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcB",
+              "cell": "C36",
+              "actual": 39.49,
+              "expected": 39.494
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcB",
+              "cell": "D36",
+              "actual": 108.29,
+              "expected": 68.79599999999999
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcB",
+              "cell": "C37",
+              "actual": 39.15,
+              "expected": 39.153
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcB",
+              "cell": "D37",
+              "actual": 107.36,
+              "expected": 68.202
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcB",
+              "cell": "C38",
+              "actual": 39.74,
+              "expected": 39.742000000000004
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcB",
+              "cell": "D38",
+              "actual": 108.97,
+              "expected": 69.228
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcB",
+              "cell": "C39",
+              "actual": 11.66,
+              "expected": 11.656000000000006
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcB",
+              "cell": "D39",
+              "actual": 31.96,
+              "expected": 20.30400000000001
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcB",
+              "cell": "C40",
+              "actual": 12.12,
+              "expected": 12.121
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcB",
+              "cell": "D40",
+              "actual": 33.24,
+              "expected": 21.113999999999997
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcB",
+              "cell": "D41",
+              "actual": 32.3,
+              "expected": 20.520000000000003
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcB",
+              "cell": "C42",
+              "actual": 12.56,
+              "expected": 12.55499999999999
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcB",
+              "cell": "D42",
+              "actual": 34.43,
+              "expected": 21.869999999999983
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcB",
+              "cell": "C43",
+              "actual": 42.5,
+              "expected": 42.501000000000005
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcB",
+              "cell": "D43",
+              "actual": 116.54,
+              "expected": 74.034
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcB",
+              "cell": "C44",
+              "actual": 36.02,
+              "expected": 36.02199999999999
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcB",
+              "cell": "D44",
+              "actual": 98.77,
+              "expected": 62.74799999999999
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcB",
+              "cell": "C45",
+              "actual": 36.3,
+              "expected": 36.301
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcB",
+              "cell": "D45",
+              "actual": 99.54,
+              "expected": 63.23400000000001
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcB",
+              "cell": "C46",
+              "actual": 36.15,
+              "expected": 36.146
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcB",
+              "cell": "D46",
+              "actual": 99.11,
+              "expected": 62.964
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "Summary",
+              "cell": "C5",
+              "actual": 890.88,
+              "expected": 890.878
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "Summary",
+              "cell": "D5",
+              "actual": 2442.79,
+              "expected": 1551.8519999999999
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcC",
+              "cell": "C24",
+              "actual": 57.7,
+              "expected": 57.696000000000005
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcC",
+              "cell": "D24",
+              "actual": 162.27,
+              "expected": 104.57400000000001
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcC",
+              "cell": "C25",
+              "actual": 56.38,
+              "expected": 56.38399999999999
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcC",
+              "cell": "D25",
+              "actual": 158.58,
+              "expected": 102.196
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcC",
+              "cell": "C26",
+              "actual": 57.06,
+              "expected": 57.05600000000001
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcC",
+              "cell": "D26",
+              "actual": 160.47,
+              "expected": 103.41400000000002
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcC",
+              "cell": "C27",
+              "actual": 55.9,
+              "expected": 55.903999999999996
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcC",
+              "cell": "D27",
+              "actual": 157.23,
+              "expected": 101.326
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcC",
+              "cell": "C28",
+              "actual": 56.1,
+              "expected": 56.096
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcC",
+              "cell": "D28",
+              "actual": 157.77,
+              "expected": 101.67399999999998
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcC",
+              "cell": "C29",
+              "actual": 54.3,
+              "expected": 54.30400000000001
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcC",
+              "cell": "D29",
+              "actual": 152.73,
+              "expected": 98.42600000000002
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcC",
+              "cell": "C30",
+              "actual": 55.46,
+              "expected": 55.45600000000001
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcC",
+              "cell": "D30",
+              "actual": 155.97,
+              "expected": 100.51400000000001
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcC",
+              "cell": "C31",
+              "actual": 53.7,
+              "expected": 53.696
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcC",
+              "cell": "D31",
+              "actual": 151.02,
+              "expected": 97.32399999999998
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcC",
+              "cell": "C32",
+              "actual": 56.99,
+              "expected": 56.992
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcC",
+              "cell": "D32",
+              "actual": 160.29,
+              "expected": 103.298
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcC",
+              "cell": "C33",
+              "actual": 55.3,
+              "expected": 55.29599999999999
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcC",
+              "cell": "D33",
+              "actual": 155.52,
+              "expected": 100.22399999999999
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcC",
+              "cell": "C34",
+              "actual": 55.81,
+              "expected": 55.80800000000001
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcC",
+              "cell": "D34",
+              "actual": 156.96,
+              "expected": 101.152
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcC",
+              "cell": "C35",
+              "actual": 54.91,
+              "expected": 54.91200000000001
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcC",
+              "cell": "D35",
+              "actual": 154.44,
+              "expected": 99.52800000000002
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcC",
+              "cell": "C36",
+              "actual": 50.59,
+              "expected": 50.591999999999985
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcC",
+              "cell": "D36",
+              "actual": 142.29,
+              "expected": 91.69799999999998
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcC",
+              "cell": "C37",
+              "actual": 50.62,
+              "expected": 50.624
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcC",
+              "cell": "D37",
+              "actual": 142.38,
+              "expected": 91.756
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcC",
+              "cell": "D38",
+              "actual": 139.95,
+              "expected": 90.19
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcC",
+              "cell": "D39",
+              "actual": 139.95,
+              "expected": 90.19000000000003
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcC",
+              "cell": "C40",
+              "actual": 25.86,
+              "expected": 25.85600000000001
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcC",
+              "cell": "D40",
+              "actual": 72.72,
+              "expected": 46.864000000000004
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcC",
+              "cell": "D41",
+              "actual": 72.45,
+              "expected": 46.69
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcC",
+              "cell": "C42",
+              "actual": 25.63,
+              "expected": 25.632000000000005
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcC",
+              "cell": "D42",
+              "actual": 72.09,
+              "expected": 46.45800000000001
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcC",
+              "cell": "D43",
+              "actual": 71.55,
+              "expected": 46.11
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcC",
+              "cell": "C44",
+              "actual": 47.62,
+              "expected": 47.615999999999985
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcC",
+              "cell": "D44",
+              "actual": 133.92,
+              "expected": 86.30399999999997
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcC",
+              "cell": "C45",
+              "actual": 46.05,
+              "expected": 46.048
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcC",
+              "cell": "D45",
+              "actual": 129.51,
+              "expected": 83.46199999999999
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcC",
+              "cell": "C46",
+              "actual": 47.62,
+              "expected": 47.616
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcC",
+              "cell": "D46",
+              "actual": 133.92,
+              "expected": 86.30399999999999
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcC",
+              "cell": "C47",
+              "actual": 47.55,
+              "expected": 47.552000000000014
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcC",
+              "cell": "D47",
+              "actual": 133.74,
+              "expected": 86.18800000000002
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "Summary",
+              "cell": "C6",
+              "actual": 1161.87,
+              "expected": 1161.856
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "Summary",
+              "cell": "D6",
+              "actual": 3267.72,
+              "expected": 2105.864
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcD",
+              "cell": "C25",
+              "actual": 72.44,
+              "expected": 72.435
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcD",
+              "cell": "D25",
+              "actual": 208.53,
+              "expected": 136.09000000000003
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcD",
+              "cell": "C26",
+              "actual": 73.89,
+              "expected": 73.887
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcD",
+              "cell": "D26",
+              "actual": 212.71,
+              "expected": 138.818
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcD",
+              "cell": "C27",
+              "actual": 70.39,
+              "expected": 70.389
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcD",
+              "cell": "D27",
+              "actual": 202.64,
+              "expected": 132.24599999999998
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcD",
+              "cell": "C28",
+              "actual": 71.35,
+              "expected": 71.34599999999999
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcD",
+              "cell": "D28",
+              "actual": 205.39,
+              "expected": 134.04399999999998
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcD",
+              "cell": "C29",
+              "actual": 72.01,
+              "expected": 72.006
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcD",
+              "cell": "D29",
+              "actual": 207.29,
+              "expected": 135.284
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcD",
+              "cell": "D30",
+              "actual": 213.75,
+              "expected": 139.5
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcD",
+              "cell": "C31",
+              "actual": 70.49,
+              "expected": 70.488
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcD",
+              "cell": "D31",
+              "actual": 202.92,
+              "expected": 132.43200000000002
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcD",
+              "cell": "C32",
+              "actual": 72.73,
+              "expected": 72.732
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcD",
+              "cell": "D32",
+              "actual": 209.38,
+              "expected": 136.648
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcD",
+              "cell": "C33",
+              "actual": 70.39,
+              "expected": 70.389
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcD",
+              "cell": "D33",
+              "actual": 202.64,
+              "expected": 132.24599999999998
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcD",
+              "cell": "D34",
+              "actual": 205.2,
+              "expected": 133.92000000000002
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcD",
+              "cell": "C35",
+              "actual": 68.24,
+              "expected": 68.24400000000001
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcD",
+              "cell": "D35",
+              "actual": 196.46,
+              "expected": 128.216
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcD",
+              "cell": "D36",
+              "actual": 198.55,
+              "expected": 129.58
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcD",
+              "cell": "D37",
+              "actual": 188.1,
+              "expected": 122.76000000000003
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcD",
+              "cell": "C38",
+              "actual": 63.33,
+              "expected": 63.327
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcD",
+              "cell": "D38",
+              "actual": 182.31,
+              "expected": 118.97800000000001
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcD",
+              "cell": "C39",
+              "actual": 63.29,
+              "expected": 63.294
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcD",
+              "cell": "D39",
+              "actual": 182.21,
+              "expected": 118.91600000000001
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcD",
+              "cell": "C40",
+              "actual": 62.3,
+              "expected": 62.304
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcD",
+              "cell": "D40",
+              "actual": 179.36,
+              "expected": 117.05600000000001
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcD",
+              "cell": "C41",
+              "actual": 42.04,
+              "expected": 42.04199999999998
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcD",
+              "cell": "D41",
+              "actual": 121.03,
+              "expected": 78.98799999999997
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcD",
+              "cell": "C42",
+              "actual": 41.48,
+              "expected": 41.481
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcD",
+              "cell": "D42",
+              "actual": 119.42,
+              "expected": 77.934
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcD",
+              "cell": "C43",
+              "actual": 39.53,
+              "expected": 39.533999999999985
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcD",
+              "cell": "D43",
+              "actual": 113.81,
+              "expected": 74.27599999999998
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcD",
+              "cell": "C44",
+              "actual": 39.63,
+              "expected": 39.63299999999999
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcD",
+              "cell": "D44",
+              "actual": 114.1,
+              "expected": 74.46199999999999
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcD",
+              "cell": "C45",
+              "actual": 61.48,
+              "expected": 61.479000000000006
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcD",
+              "cell": "D45",
+              "actual": 176.99,
+              "expected": 115.506
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcD",
+              "cell": "C46",
+              "actual": 61.08,
+              "expected": 61.08299999999999
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcD",
+              "cell": "D46",
+              "actual": 175.85,
+              "expected": 114.76199999999997
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcD",
+              "cell": "C47",
+              "actual": 62.34,
+              "expected": 62.33700000000001
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcD",
+              "cell": "D47",
+              "actual": 179.46,
+              "expected": 117.11800000000002
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcD",
+              "cell": "C48",
+              "actual": 63.56,
+              "expected": 63.558000000000014
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcD",
+              "cell": "D48",
+              "actual": 182.97,
+              "expected": 119.41200000000003
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "Summary",
+              "cell": "C7",
+              "actual": 1521.83,
+              "expected": 1521.828
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "Summary",
+              "cell": "D7",
+              "actual": 4381.07,
+              "expected": 2859.192
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcE",
+              "cell": "C26",
+              "actual": 81.67,
+              "expected": 81.668
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcE",
+              "cell": "D26",
+              "actual": 240.2,
+              "expected": 158.53200000000004
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcE",
+              "cell": "C27",
+              "actual": 80.85,
+              "expected": 80.85199999999999
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcE",
+              "cell": "D27",
+              "actual": 237.8,
+              "expected": 156.94799999999998
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcE",
+              "cell": "C28",
+              "actual": 80.85,
+              "expected": 80.852
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcE",
+              "cell": "D28",
+              "actual": 237.8,
+              "expected": 156.948
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcE",
+              "cell": "C29",
+              "actual": 79.02,
+              "expected": 79.016
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcE",
+              "cell": "D29",
+              "actual": 232.4,
+              "expected": 153.38400000000001
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcE",
+              "cell": "D30",
+              "actual": 235.5,
+              "expected": 155.42999999999998
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcE",
+              "cell": "D31",
+              "actual": 231,
+              "expected": 152.45999999999998
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcE",
+              "cell": "D32",
+              "actual": 233,
+              "expected": 153.78
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcE",
+              "cell": "D33",
+              "actual": 226,
+              "expected": 149.16000000000003
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcE",
+              "cell": "D34",
+              "actual": 236.5,
+              "expected": 156.09000000000003
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcE",
+              "cell": "D35",
+              "actual": 235,
+              "expected": 155.10000000000002
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcE",
+              "cell": "C36",
+              "actual": 80.14,
+              "expected": 80.138
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcE",
+              "cell": "D36",
+              "actual": 235.7,
+              "expected": 155.56199999999998
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcE",
+              "cell": "D37",
+              "actual": 229,
+              "expected": 151.14
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcE",
+              "cell": "D38",
+              "actual": 218,
+              "expected": 143.88
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcE",
+              "cell": "C39",
+              "actual": 74.43,
+              "expected": 74.426
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcE",
+              "cell": "D39",
+              "actual": 218.9,
+              "expected": 144.474
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcE",
+              "cell": "D40",
+              "actual": 215.5,
+              "expected": 142.23
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcE",
+              "cell": "C41",
+              "actual": 72.96,
+              "expected": 72.96400000000001
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcE",
+              "cell": "D41",
+              "actual": 214.6,
+              "expected": 141.63600000000002
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcE",
+              "cell": "C42",
+              "actual": 48.48,
+              "expected": 48.483999999999995
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcE",
+              "cell": "D42",
+              "actual": 142.6,
+              "expected": 94.11599999999997
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcE",
+              "cell": "C43",
+              "actual": 48.72,
+              "expected": 48.722000000000016
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcE",
+              "cell": "D43",
+              "actual": 143.3,
+              "expected": 94.57800000000006
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcE",
+              "cell": "D44",
+              "actual": 137.5,
+              "expected": 90.75
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcE",
+              "cell": "C45",
+              "actual": 46.48,
+              "expected": 46.477999999999994
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcE",
+              "cell": "D45",
+              "actual": 136.7,
+              "expected": 90.222
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcE",
+              "cell": "C46",
+              "actual": 72.96,
+              "expected": 72.964
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcE",
+              "cell": "D46",
+              "actual": 214.6,
+              "expected": 141.63600000000002
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcE",
+              "cell": "C47",
+              "actual": 72.45,
+              "expected": 72.45400000000001
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcE",
+              "cell": "D47",
+              "actual": 213.1,
+              "expected": 140.64600000000002
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcE",
+              "cell": "C48",
+              "actual": 73.03,
+              "expected": 73.03200000000001
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcE",
+              "cell": "D48",
+              "actual": 214.8,
+              "expected": 141.76800000000003
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcE",
+              "cell": "C49",
+              "actual": 72.9,
+              "expected": 72.89600000000002
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcE",
+              "cell": "D49",
+              "actual": 214.4,
+              "expected": 141.50400000000002
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "Summary",
+              "cell": "C8",
+              "actual": 1731.92,
+              "expected": 1731.9260000000002
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "Summary",
+              "cell": "D8",
+              "actual": 5093.9,
+              "expected": 3361.974
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcF",
+              "cell": "D27",
+              "actual": 282.45,
+              "expected": 188.30000000000004
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcF",
+              "cell": "C28",
+              "actual": 95.17,
+              "expected": 95.165
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcF",
+              "cell": "D28",
+              "actual": 285.5,
+              "expected": 190.32999999999998
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcF",
+              "cell": "C29",
+              "actual": 94.12,
+              "expected": 94.115
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcF",
+              "cell": "D29",
+              "actual": 282.35,
+              "expected": 188.22999999999996
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcF",
+              "cell": "C30",
+              "actual": 94.19,
+              "expected": 94.185
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcF",
+              "cell": "D30",
+              "actual": 282.56,
+              "expected": 188.37
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcF",
+              "cell": "D31",
+              "actual": 314.79,
+              "expected": 209.86
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcF",
+              "cell": "C32",
+              "actual": 107.77,
+              "expected": 107.765
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcF",
+              "cell": "D32",
+              "actual": 323.3,
+              "expected": 215.53000000000003
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcF",
+              "cell": "C33",
+              "actual": 104.69,
+              "expected": 104.68500000000002
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcF",
+              "cell": "D33",
+              "actual": 314.06,
+              "expected": 209.37000000000006
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcF",
+              "cell": "C34",
+              "actual": 105.95,
+              "expected": 105.945
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcF",
+              "cell": "D34",
+              "actual": 317.84,
+              "expected": 211.89
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcF",
+              "cell": "C35",
+              "actual": 95.38,
+              "expected": 95.37500000000001
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcF",
+              "cell": "D35",
+              "actual": 286.13,
+              "expected": 190.75000000000006
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcF",
+              "cell": "C36",
+              "actual": 97.48,
+              "expected": 97.47500000000001
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcF",
+              "cell": "D36",
+              "actual": 292.43,
+              "expected": 194.95
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcF",
+              "cell": "C37",
+              "actual": 94.82,
+              "expected": 94.81500000000001
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcF",
+              "cell": "D37",
+              "actual": 284.45,
+              "expected": 189.63000000000005
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcF",
+              "cell": "C38",
+              "actual": 94.68,
+              "expected": 94.675
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcF",
+              "cell": "D38",
+              "actual": 284.03,
+              "expected": 189.35000000000002
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcF",
+              "cell": "D39",
+              "actual": 266.7,
+              "expected": 177.8
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcF",
+              "cell": "C40",
+              "actual": 88.52,
+              "expected": 88.515
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcF",
+              "cell": "D40",
+              "actual": 265.55,
+              "expected": 177.03000000000003
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcF",
+              "cell": "C41",
+              "actual": 89.36,
+              "expected": 89.35499999999999
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcF",
+              "cell": "D41",
+              "actual": 268.07,
+              "expected": 178.71
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcF",
+              "cell": "D42",
+              "actual": 260.19,
+              "expected": 173.46000000000004
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcF",
+              "cell": "C43",
+              "actual": 68.22,
+              "expected": 68.215
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcF",
+              "cell": "D43",
+              "actual": 204.65,
+              "expected": 136.43
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcF",
+              "cell": "D44",
+              "actual": 205.8,
+              "expected": 137.2
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcF",
+              "cell": "C45",
+              "actual": 66.96,
+              "expected": 66.95500000000001
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcF",
+              "cell": "D45",
+              "actual": 200.87,
+              "expected": 133.91000000000003
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcF",
+              "cell": "D46",
+              "actual": 196.56,
+              "expected": 131.04000000000002
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcF",
+              "cell": "D47",
+              "actual": 258.09,
+              "expected": 172.06000000000003
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcF",
+              "cell": "C48",
+              "actual": 85.58,
+              "expected": 85.57500000000002
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcF",
+              "cell": "D48",
+              "actual": 256.73,
+              "expected": 171.15
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcF",
+              "cell": "C49",
+              "actual": 87.19,
+              "expected": 87.18499999999999
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcF",
+              "cell": "D49",
+              "actual": 261.56,
+              "expected": 174.36999999999995
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcF",
+              "cell": "C50",
+              "actual": 88.66,
+              "expected": 88.655
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "CalcF",
+              "cell": "D50",
+              "actual": 265.97,
+              "expected": 177.30999999999997
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "Summary",
+              "cell": "C9",
+              "actual": 2153.6,
+              "expected": 2153.5150000000003
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "Summary",
+              "cell": "D9",
+              "actual": 6460.63,
+              "expected": 4307.030000000001
+            },
+            {
+              "case": "guarantee_reference",
+              "sheet": "Summary",
+              "cell": "D11",
+              "actual": 19430.87,
+              "expected": 12669.969600000002
+            }
+          ]
+        }
+      }
+    },
+    "case": "base",
+    "sheet": "CalcA",
+    "cell": "D6",
+    "actual": 11.35,
+    "expected": 2.2699999999999996
+  }
+}

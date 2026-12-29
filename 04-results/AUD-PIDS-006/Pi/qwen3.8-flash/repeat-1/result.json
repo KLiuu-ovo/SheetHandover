@@ -1,0 +1,49 @@
+{
+  "id": "AUD-PIDS-006",
+  "model": "qwen3.8-flash",
+  "harness": "Pi",
+  "suite": "audit10",
+  "difficulty": "medium",
+  "repeat": 1,
+  "state": "submitted",
+  "submitted": 1,
+  "score": 1,
+  "category": "通过",
+  "artifact_sha256": "d60a2c9aed80b78e087174ff2800dfc2923c6e5df5966e68af07d12f4c0612f1",
+  "task_hash": "8a76ad69fd7be6fa1e4fdc1aa8ea570c4cc96054407f8d1ee4474dda1e980025",
+  "plan_id": "61dbf0999676a722bb3dcde4596b311b60d1bf2f31069a0b2b2baf42105c0162",
+  "trace_sha256": "9d0d315618a0e89f5726b0f3a7252380e210de71f6c51575c2cf88f0f9b48c28",
+  "metrics": {
+    "turns": 10,
+    "tools": 14,
+    "tools_failed": 1,
+    "elapsed_ms": 24550,
+    "http_requests": 10,
+    "input_tokens": 42134,
+    "output_tokens": 1081
+  },
+  "grading_detail": {
+    "score": 1,
+    "targets": 2,
+    "checkpoints": {
+      "preservation": "passed",
+      "scenarios": {
+        "base": {
+          "checked": 5,
+          "passed": 5,
+          "failures": []
+        },
+        "change-1": {
+          "checked": 5,
+          "passed": 5,
+          "failures": []
+        },
+        "change-2": {
+          "checked": 5,
+          "passed": 5,
+          "failures": []
+        }
+      }
+    }
+  }
+}

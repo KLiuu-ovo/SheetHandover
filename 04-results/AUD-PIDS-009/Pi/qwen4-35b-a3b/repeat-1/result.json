@@ -1,0 +1,36 @@
+{
+  "id": "AUD-PIDS-009",
+  "model": "qwen4-35b-a3b",
+  "harness": "Pi",
+  "suite": "audit10",
+  "difficulty": "hard",
+  "repeat": 1,
+  "state": "submitted",
+  "submitted": 1,
+  "score": 0,
+  "category": "固定约束不符",
+  "artifact_sha256": "c8c15a6a48eb9460edad2e32f94449e4e2e9229cc0e5134cfb45f67c0417c268",
+  "task_hash": "9175c31b6b4152a26693e3a4ed37ce70c63c2a793ef05d5f74a29da686ab50a8",
+  "plan_id": "f1faef04324ba91c3fc2b31bd9f3f0070bf164db741ff76dbfd9d09e4ce5ce80",
+  "trace_sha256": "ab66e1c324b726599e7b00bf8e73c2fc89954c83d5cdb350360ba369dc7a73de",
+  "metrics": {
+    "turns": 12,
+    "tools": 16,
+    "tools_failed": 0,
+    "elapsed_ms": 44378,
+    "http_requests": 12,
+    "input_tokens": 56219,
+    "output_tokens": 2099
+  },
+  "grading_detail": {
+    "score": 0,
+    "rule": "preservation",
+    "errors": [
+      "Fixed Asset Elimination!E12: 非目标值、公式或类型变化"
+    ],
+    "checkpoints": {
+      "preservation": "failed",
+      "scenarios": {}
+    }
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "id": "SBD02",
+  "model": "deepseek-v4.1-flash-1017",
+  "harness": "opencode",
+  "suite": "v5-r1",
+  "difficulty": "easy",
+  "repeat": 1,
+  "state": "submitted",
+  "submitted": 1,
+  "score": 0,
+  "category": "变更场景失效",
+  "artifact_sha256": "440865474d0c896994dec411cc41d1ce79b7c083f80538ad0cde156b8b4291d9",
+  "task_hash": "9109bcc1696ecc45b6689cbeee6c80932c2e183ef26f411c9e97a5c279f37ebb",
+  "plan_id": "08cc15e0bc25c23e5cbb6492ff6fbe6d8390c23120c04a067ff110d62e026389",
+  "trace_sha256": "75787f2aa41a5cc3b2373fe499dc5748447ac9c595e70cbbc002adc0b05f5736",
+  "metrics": {
+    "turns": 13,
+    "tools": 12,
+    "tools_failed": 0,
+    "elapsed_ms": 71180,
+    "http_requests": 13,
+    "input_tokens": 109582,
+    "output_tokens": 2431
+  },
+  "grading_detail": {
+    "artifact_sha256": "440865474d0c896994dec411cc41d1ce79b7c083f80538ad0cde156b8b4291d9",
+    "scope_errors": [],
+    "worlds": {
+      "0": {
+        "checked": 14,
+        "failures": [],
+        "decisions": 7,
+        "decision_errors": 0,
+        "checkpoints": {
+          "values": {
+            "checked": 7,
+            "passed": 7
+          },
+          "actions": {
+            "checked": 7,
+            "passed": 7
+          },
+          "identifiers": {
+            "checked": 0,
+            "passed": 0
+          },
+          "headers": {
+            "checked": 0,
+            "passed": 0
+          }
+        }
+      },
+      "1": {
+        "checked": 14,
+        "failures": [
+          {
+            "rule": "result",
+            "sheet": "复核",
+            "row": 5,
+            "column": 6,
+            "expected": -0.9,
+            "actual": 0.6
+          },
+          {
+            "rule": "result",
+            "sheet": "复核",
+            "row": 5,
+            "column": 7,
+            "expected": "return",
+            "actual": "release"
+          }
+        ],
+        "decisions": 7,
+        "decision_errors": 1,
+        "checkpoints": {
+          "values": {
+            "checked": 7,
+            "passed": 6
+          },
+          "actions": {
+            "checked": 7,
+            "passed": 6
+          },
+          "identifiers": {
+            "checked": 0,
+            "passed": 0
+          },
+          "headers": {
+            "checked": 0,
+            "passed": 0
+          }
+        }
+      },
+      "2": {
+        "checked": 14,
+        "failures": [],
+        "decisions": 7,
+        "decision_errors": 0,
+        "checkpoints": {
+          "values": {
+            "checked": 7,
+            "passed": 7
+          },
+          "actions": {
+            "checked": 7,
+            "passed": 7
+          },
+          "identifiers": {
+            "checked": 0,
+            "passed": 0
+          },
+          "headers": {
+            "checked": 0,
+            "passed": 0
+          }
+        }
+      }
+    },
+    "semantic": {
+      "layout": {},
+      "equivalent_source_diffs": {},
+      "normalized_formula_functions": 0
+    },
+    "scenario_operations": {
+      "0": {
+        "input_cells": 0,
+        "input_sheets": []
+      },
+      "1": {
+        "input_cells": 2,
+        "input_sheets": [
+          "复核"
+        ]
+      },
+      "2": {
+        "input_cells": 7,
+        "input_sheets": [
+          "复核"
+        ]
+      }
+    },
+    "passed": false
+  }
+}

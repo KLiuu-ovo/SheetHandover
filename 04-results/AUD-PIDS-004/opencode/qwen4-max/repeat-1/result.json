@@ -1,0 +1,26 @@
+{
+  "id": "AUD-PIDS-004",
+  "model": "qwen4-max",
+  "harness": "opencode",
+  "suite": "audit10",
+  "difficulty": "medium",
+  "repeat": 1,
+  "state": "turn_limit",
+  "submitted": 0,
+  "score": 0,
+  "category": "预算耗尽",
+  "artifact_sha256": "",
+  "task_hash": "b66df60f1bcab9c8fb5ba17a29834c80c1fe5dc75f059b21200fa379eb0745a5",
+  "plan_id": "487648398cdf8436f71425ac415cb19dae432c8339b7386d84ef0489328e251f",
+  "trace_sha256": "acd5022246a04718d398f455e356e1b6ce516a24fa3537aa42cd46a520d4727f",
+  "metrics": {
+    "turns": 44,
+    "tools": 44,
+    "tools_failed": 0,
+    "elapsed_ms": 184825,
+    "http_requests": 44,
+    "input_tokens": 767740,
+    "output_tokens": 10984
+  },
+  "grading_detail": null
+}

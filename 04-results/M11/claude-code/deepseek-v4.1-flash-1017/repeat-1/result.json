@@ -1,0 +1,101 @@
+{
+  "id": "M11",
+  "model": "deepseek-v4.1-flash-1017",
+  "harness": "claude-code",
+  "suite": "maintenance10",
+  "difficulty": "hard",
+  "repeat": 1,
+  "state": "submitted",
+  "submitted": 1,
+  "score": 0,
+  "category": "原始场景不符",
+  "artifact_sha256": "2221dcffbaac2ed601f756d7b31a582da273484c2863fccfc3c9cd8ae1e4d382",
+  "task_hash": "c79f00b79d9d86c4f864c451cf6119c708644cb7a9076a96871201c726cdc32a",
+  "plan_id": "73e17d2c8d607153b1c651f846f6bf5b819dd77c59d4d7ce9ea17dbc01efff63",
+  "trace_sha256": "50358dcf634eaed0ce218077c89522aa68bd1c1738ad8198ae2c310ab35cf0cf",
+  "metrics": {
+    "turns": 16,
+    "tools": 15,
+    "tools_failed": 0,
+    "elapsed_ms": 42153,
+    "http_requests": 16,
+    "input_tokens": 200770,
+    "output_tokens": 3023
+  },
+  "grading_detail": {
+    "score": 0,
+    "checkpoints": {
+      "template": "passed",
+      "scenarios": {
+        "base": {
+          "checked": 100,
+          "passed": 96,
+          "failures": [
+            {
+              "cell": "季报!C2",
+              "expected": 16.1,
+              "actual": "18.9"
+            },
+            {
+              "cell": "季报!C3",
+              "expected": 15,
+              "actual": "18.4"
+            },
+            {
+              "cell": "季报!C4",
+              "expected": 13.3,
+              "actual": "18.8"
+            },
+            {
+              "cell": "季报!C5",
+              "expected": 13.9,
+              "actual": "18.3"
+            }
+          ]
+        },
+        "change1": {
+          "checked": 100,
+          "passed": 97,
+          "failures": [
+            {
+              "cell": "季报!C2",
+              "expected": 16.1,
+              "actual": "18.9"
+            },
+            {
+              "cell": "季报!C3",
+              "expected": 15,
+              "actual": "18.4"
+            },
+            {
+              "cell": "季报!C4",
+              "expected": 13.3,
+              "actual": "18.8"
+            }
+          ]
+        },
+        "change2": {
+          "checked": 100,
+          "passed": 97,
+          "failures": [
+            {
+              "cell": "季报!C2",
+              "expected": 16.1,
+              "actual": "18.9"
+            },
+            {
+              "cell": "季报!C3",
+              "expected": 15,
+              "actual": "18.4"
+            },
+            {
+              "cell": "季报!C4",
+              "expected": 13.3,
+              "actual": "18.8"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

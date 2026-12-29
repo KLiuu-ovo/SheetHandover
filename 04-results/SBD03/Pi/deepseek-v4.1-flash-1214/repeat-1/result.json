@@ -1,0 +1,127 @@
+{
+  "id": "SBD03",
+  "model": "deepseek-v4.1-flash-1214",
+  "harness": "Pi",
+  "suite": "v5-r1",
+  "difficulty": "easy",
+  "repeat": 1,
+  "state": "submitted",
+  "submitted": 1,
+  "score": 1,
+  "category": "通过",
+  "artifact_sha256": "dc1d54aec6010e0b0ac64be716753fb215535f1df89090649a947e6c18563e5c",
+  "task_hash": "8aa6a9f6075cdd19f9b48d2409b61f6bf21e996aec61d3d0e270a47060e69095",
+  "plan_id": "d53bead3c1a1adc49d25c74e8f7464feef5f6d58339fb6b174e780b4348ce341",
+  "trace_sha256": "fe525f1c1fd3a9902baac99ce80d5bb748121f103ea512221011c32adb0a7032",
+  "metrics": {
+    "turns": 13,
+    "tools": 13,
+    "tools_failed": 0,
+    "elapsed_ms": 37774,
+    "http_requests": 13,
+    "input_tokens": 56778,
+    "output_tokens": 2080
+  },
+  "grading_detail": {
+    "artifact_sha256": "dc1d54aec6010e0b0ac64be716753fb215535f1df89090649a947e6c18563e5c",
+    "scope_errors": [],
+    "worlds": {
+      "0": {
+        "checked": 426,
+        "failures": [],
+        "decisions": 142,
+        "decision_errors": 0,
+        "checkpoints": {
+          "values": {
+            "checked": 284,
+            "passed": 284
+          },
+          "actions": {
+            "checked": 142,
+            "passed": 142
+          },
+          "identifiers": {
+            "checked": 0,
+            "passed": 0
+          },
+          "headers": {
+            "checked": 0,
+            "passed": 0
+          }
+        }
+      },
+      "1": {
+        "checked": 426,
+        "failures": [],
+        "decisions": 142,
+        "decision_errors": 0,
+        "checkpoints": {
+          "values": {
+            "checked": 284,
+            "passed": 284
+          },
+          "actions": {
+            "checked": 142,
+            "passed": 142
+          },
+          "identifiers": {
+            "checked": 0,
+            "passed": 0
+          },
+          "headers": {
+            "checked": 0,
+            "passed": 0
+          }
+        }
+      },
+      "2": {
+        "checked": 426,
+        "failures": [],
+        "decisions": 142,
+        "decision_errors": 0,
+        "checkpoints": {
+          "values": {
+            "checked": 284,
+            "passed": 284
+          },
+          "actions": {
+            "checked": 142,
+            "passed": 142
+          },
+          "identifiers": {
+            "checked": 0,
+            "passed": 0
+          },
+          "headers": {
+            "checked": 0,
+            "passed": 0
+          }
+        }
+      }
+    },
+    "semantic": {
+      "layout": {},
+      "equivalent_source_diffs": {},
+      "normalized_formula_functions": 0
+    },
+    "scenario_operations": {
+      "0": {
+        "input_cells": 0,
+        "input_sheets": []
+      },
+      "1": {
+        "input_cells": 2,
+        "input_sheets": [
+          "承诺清单"
+        ]
+      },
+      "2": {
+        "input_cells": 1,
+        "input_sheets": [
+          "承诺清单"
+        ]
+      }
+    },
+    "passed": true
+  }
+}

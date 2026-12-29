@@ -1,0 +1,527 @@
+{
+  "id": "MB4-M02",
+  "model": "qwen4-35b-a3b",
+  "harness": "Pi",
+  "suite": "mb10-v4",
+  "difficulty": "medium",
+  "repeat": 1,
+  "state": "submitted",
+  "submitted": 1,
+  "score": 0,
+  "category": "原始场景不符",
+  "artifact_sha256": "62447907f0977c1dfa5e41e1bcbe862990271620784577abe6d3fdd4c2429ba8",
+  "task_hash": "baac4a135293ed06fa895fef2f1fa321b66a4be6a6ca598bb36cced10dd95303",
+  "plan_id": "6103824040661f396d8562c7a409f57c467134dc76bce4078bb4e937656cecb9",
+  "trace_sha256": "9e9726729fd30402ae48de2d565031133ead57787ba4bd1aa2c53a0666b48dce",
+  "metrics": {
+    "turns": 43,
+    "tools": 45,
+    "tools_failed": 4,
+    "elapsed_ms": 164405,
+    "http_requests": 43,
+    "input_tokens": 552628,
+    "output_tokens": 5717
+  },
+  "grading_detail": {
+    "passed": false,
+    "structure": true,
+    "original": false,
+    "passed_cases": 0,
+    "cases": [
+      {
+        "case": "原始业务数据",
+        "passed": false,
+        "checks": 36,
+        "errors": 31,
+        "examples": [
+          {
+            "cell": "C5",
+            "metric": "门店应收（元）",
+            "expected": 126198.68000000001,
+            "got": "128636.68"
+          },
+          {
+            "cell": "D5",
+            "metric": "平台应收（元）",
+            "expected": 126198.68,
+            "got": "125291.68"
+          },
+          {
+            "cell": "E5",
+            "metric": "差额（元）",
+            "expected": 1.4551915228366852e-11,
+            "got": "3345.00000000001"
+          },
+          {
+            "cell": "F5",
+            "metric": "期内冲正（元）",
+            "expected": 2996,
+            "got": "558"
+          },
+          {
+            "cell": "G5",
+            "metric": "期后冲正（元）",
+            "expected": 907,
+            "got": "0"
+          }
+        ]
+      },
+      {
+        "case": "只变截止日，原期后冲正转为期内",
+        "passed": false,
+        "checks": 36,
+        "errors": 29,
+        "examples": [
+          {
+            "cell": "C5",
+            "metric": "门店应收（元）",
+            "expected": 125291.68000000001,
+            "got": "128636.68"
+          },
+          {
+            "cell": "E5",
+            "metric": "差额（元）",
+            "expected": 1.4551915228366852e-11,
+            "got": "3345.00000000001"
+          },
+          {
+            "cell": "F5",
+            "metric": "期内冲正（元）",
+            "expected": 3903,
+            "got": "558"
+          },
+          {
+            "cell": "C6",
+            "metric": "门店应收（元）",
+            "expected": 145727.11000000002,
+            "got": "146391.11"
+          },
+          {
+            "cell": "D6",
+            "metric": "平台应收（元）",
+            "expected": 145772.11,
+            "got": "144635.11"
+          }
+        ]
+      },
+      {
+        "case": "冲正恰在截止日生效",
+        "passed": false,
+        "checks": 36,
+        "errors": 31,
+        "examples": [
+          {
+            "cell": "C5",
+            "metric": "门店应收（元）",
+            "expected": 125596.68000000001,
+            "got": "128636.68"
+          },
+          {
+            "cell": "D5",
+            "metric": "平台应收（元）",
+            "expected": 125596.68,
+            "got": "125291.68"
+          },
+          {
+            "cell": "E5",
+            "metric": "差额（元）",
+            "expected": 1.4551915228366852e-11,
+            "got": "3345.00000000001"
+          },
+          {
+            "cell": "F5",
+            "metric": "期内冲正（元）",
+            "expected": 3598,
+            "got": "558"
+          },
+          {
+            "cell": "G5",
+            "metric": "期后冲正（元）",
+            "expected": 305,
+            "got": "0"
+          }
+        ]
+      },
+      {
+        "case": "同单部分冲正改额",
+        "passed": false,
+        "checks": 36,
+        "errors": 31,
+        "examples": [
+          {
+            "cell": "C5",
+            "metric": "门店应收（元）",
+            "expected": 126578.43000000001,
+            "got": "128636.68"
+          },
+          {
+            "cell": "D5",
+            "metric": "平台应收（元）",
+            "expected": 126198.68,
+            "got": "125291.68"
+          },
+          {
+            "cell": "E5",
+            "metric": "差额（元）",
+            "expected": 379.75000000001455,
+            "got": "3345.00000000001"
+          },
+          {
+            "cell": "F5",
+            "metric": "期内冲正（元）",
+            "expected": 2616.25,
+            "got": "558"
+          },
+          {
+            "cell": "G5",
+            "metric": "期后冲正（元）",
+            "expected": 907,
+            "got": "0"
+          }
+        ]
+      },
+      {
+        "case": "另一店承接一笔冲正",
+        "passed": false,
+        "checks": 36,
+        "errors": 31,
+        "examples": [
+          {
+            "cell": "C5",
+            "metric": "门店应收（元）",
+            "expected": 126198.68000000001,
+            "got": "128636.68"
+          },
+          {
+            "cell": "D5",
+            "metric": "平台应收（元）",
+            "expected": 125596.68,
+            "got": "125291.68"
+          },
+          {
+            "cell": "E5",
+            "metric": "差额（元）",
+            "expected": 602.0000000000146,
+            "got": "3345.00000000001"
+          },
+          {
+            "cell": "F5",
+            "metric": "期内冲正（元）",
+            "expected": 2996,
+            "got": "558"
+          },
+          {
+            "cell": "G5",
+            "metric": "期后冲正（元）",
+            "expected": 305,
+            "got": "0"
+          }
+        ]
+      },
+      {
+        "case": "预授权转为扣款，新增补贴",
+        "passed": false,
+        "checks": 36,
+        "errors": 31,
+        "examples": [
+          {
+            "cell": "C5",
+            "metric": "门店应收（元）",
+            "expected": 139231.4,
+            "got": "141669.4"
+          },
+          {
+            "cell": "D5",
+            "metric": "平台应收（元）",
+            "expected": 126198.68,
+            "got": "125291.68"
+          },
+          {
+            "cell": "E5",
+            "metric": "差额（元）",
+            "expected": 13032.720000000001,
+            "got": "16377.72"
+          },
+          {
+            "cell": "F5",
+            "metric": "期内冲正（元）",
+            "expected": 2996,
+            "got": "558"
+          },
+          {
+            "cell": "G5",
+            "metric": "期后冲正（元）",
+            "expected": 907,
+            "got": "0"
+          }
+        ]
+      },
+      {
+        "case": "多次冲正的原单换店并调价",
+        "passed": false,
+        "checks": 36,
+        "errors": 31,
+        "examples": [
+          {
+            "cell": "C5",
+            "metric": "门店应收（元）",
+            "expected": 119570.52,
+            "got": "121048.52"
+          },
+          {
+            "cell": "D5",
+            "metric": "平台应收（元）",
+            "expected": 125596.68,
+            "got": "125291.68"
+          },
+          {
+            "cell": "E5",
+            "metric": "差额（元）",
+            "expected": -6026.159999999989,
+            "got": "-4243.15999999999"
+          },
+          {
+            "cell": "F5",
+            "metric": "期内冲正（元）",
+            "expected": 2036,
+            "got": "558"
+          },
+          {
+            "cell": "G5",
+            "metric": "期后冲正（元）",
+            "expected": 305,
+            "got": "0"
+          }
+        ]
+      },
+      {
+        "case": "协议汇价调整，平台改列在途",
+        "passed": false,
+        "checks": 36,
+        "errors": 31,
+        "examples": [
+          {
+            "cell": "C5",
+            "metric": "门店应收（元）",
+            "expected": 126198.68000000001,
+            "got": "128636.68"
+          },
+          {
+            "cell": "D5",
+            "metric": "平台应收（元）",
+            "expected": 126198.68,
+            "got": "125291.68"
+          },
+          {
+            "cell": "E5",
+            "metric": "差额（元）",
+            "expected": 1.4551915228366852e-11,
+            "got": "3345.00000000001"
+          },
+          {
+            "cell": "F5",
+            "metric": "期内冲正（元）",
+            "expected": 2996,
+            "got": "558"
+          },
+          {
+            "cell": "G5",
+            "metric": "期后冲正（元）",
+            "expected": 907,
+            "got": "0"
+          }
+        ]
+      },
+      {
+        "case": "平台净额与手续费独立调整",
+        "passed": false,
+        "checks": 36,
+        "errors": 31,
+        "examples": [
+          {
+            "cell": "C5",
+            "metric": "门店应收（元）",
+            "expected": 126198.68000000001,
+            "got": "128636.68"
+          },
+          {
+            "cell": "D5",
+            "metric": "平台应收（元）",
+            "expected": 126198.68,
+            "got": "125291.68"
+          },
+          {
+            "cell": "E5",
+            "metric": "差额（元）",
+            "expected": 1.4551915228366852e-11,
+            "got": "3345.00000000001"
+          },
+          {
+            "cell": "F5",
+            "metric": "期内冲正（元）",
+            "expected": 2996,
+            "got": "558"
+          },
+          {
+            "cell": "G5",
+            "metric": "期后冲正（元）",
+            "expected": 907,
+            "got": "0"
+          }
+        ]
+      },
+      {
+        "case": "末行订单补贴与末笔冲正分别调整",
+        "passed": false,
+        "checks": 36,
+        "errors": 31,
+        "examples": [
+          {
+            "cell": "C5",
+            "metric": "门店应收（元）",
+            "expected": 126198.68000000001,
+            "got": "128636.68"
+          },
+          {
+            "cell": "D5",
+            "metric": "平台应收（元）",
+            "expected": 126198.68,
+            "got": "125291.68"
+          },
+          {
+            "cell": "E5",
+            "metric": "差额（元）",
+            "expected": 1.4551915228366852e-11,
+            "got": "3345.00000000001"
+          },
+          {
+            "cell": "F5",
+            "metric": "期内冲正（元）",
+            "expected": 2996,
+            "got": "558"
+          },
+          {
+            "cell": "G5",
+            "metric": "期后冲正（元）",
+            "expected": 907,
+            "got": "0"
+          }
+        ]
+      },
+      {
+        "case": "两店订单换号，冲正随订单号归属",
+        "passed": false,
+        "checks": 36,
+        "errors": 31,
+        "examples": [
+          {
+            "cell": "C5",
+            "metric": "门店应收（元）",
+            "expected": 127158.68000000001,
+            "got": "128636.68"
+          },
+          {
+            "cell": "D5",
+            "metric": "平台应收（元）",
+            "expected": 125596.68,
+            "got": "125291.68"
+          },
+          {
+            "cell": "E5",
+            "metric": "差额（元）",
+            "expected": 1562.0000000000146,
+            "got": "3345.00000000001"
+          },
+          {
+            "cell": "F5",
+            "metric": "期内冲正（元）",
+            "expected": 2036,
+            "got": "558"
+          },
+          {
+            "cell": "G5",
+            "metric": "期后冲正（元）",
+            "expected": 305,
+            "got": "0"
+          }
+        ]
+      },
+      {
+        "case": "双流水异序，未冲正店调到首行",
+        "passed": false,
+        "checks": 36,
+        "errors": 29,
+        "examples": [
+          {
+            "cell": "C5",
+            "metric": "门店应收（元）",
+            "expected": 162276.43,
+            "got": "159752.43"
+          },
+          {
+            "cell": "E5",
+            "metric": "差额（元）",
+            "expected": 0.0,
+            "got": "-2524"
+          },
+          {
+            "cell": "F5",
+            "metric": "期内冲正（元）",
+            "expected": 0,
+            "got": "2524"
+          },
+          {
+            "cell": "C6",
+            "metric": "门店应收（元）",
+            "expected": 145727.11000000002,
+            "got": "146391.11"
+          },
+          {
+            "cell": "D6",
+            "metric": "平台应收（元）",
+            "expected": 145772.11,
+            "got": "144635.11"
+          }
+        ]
+      },
+      {
+        "case": "主档轮换，按标识和当前行序重建报表",
+        "passed": false,
+        "checks": 36,
+        "errors": 29,
+        "examples": [
+          {
+            "cell": "C5",
+            "metric": "门店应收（元）",
+            "expected": 145727.11000000002,
+            "got": "146391.11"
+          },
+          {
+            "cell": "D5",
+            "metric": "平台应收（元）",
+            "expected": 145772.11,
+            "got": "144635.11"
+          },
+          {
+            "cell": "E5",
+            "metric": "差额（元）",
+            "expected": -44.999999999970896,
+            "got": "1756.00000000003"
+          },
+          {
+            "cell": "F5",
+            "metric": "期内冲正（元）",
+            "expected": 1695,
+            "got": "1031"
+          },
+          {
+            "cell": "G5",
+            "metric": "期后冲正（元）",
+            "expected": 2758,
+            "got": "1621"
+          }
+        ]
+      }
+    ]
+  }
+}

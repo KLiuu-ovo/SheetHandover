@@ -1,0 +1,717 @@
+{
+  "id": "MB4-H07",
+  "model": "kimi-k3.1-pro",
+  "harness": "Pi",
+  "suite": "mb10-v4",
+  "difficulty": "hard",
+  "repeat": 1,
+  "state": "submitted",
+  "submitted": 1,
+  "score": 0,
+  "category": "原始场景不符",
+  "artifact_sha256": "3e4415d2fd6268e0266090899653af8de398d3fd4c4c6f609b98f247a2ef24ce",
+  "task_hash": "0f19735b577d0f0408d9f038ba9fa873d02b298cbb006aa181a7915e795fa17c",
+  "plan_id": "2b7e10b3d33d7ed983e10f04069aa2703e4d7e01273b57a2f3446939c034e9a7",
+  "trace_sha256": "52aec46175b1b67eb5335b7147557d44f5f47c4a3f21b2761a26001f7732f644",
+  "metrics": {
+    "turns": 37,
+    "tools": 56,
+    "tools_failed": 7,
+    "elapsed_ms": 330259,
+    "http_requests": 37,
+    "input_tokens": 581764,
+    "output_tokens": 14674
+  },
+  "grading_detail": {
+    "passed": false,
+    "structure": true,
+    "original": false,
+    "passed_cases": 0,
+    "cases": [
+      {
+        "case": "原始业务数据",
+        "passed": false,
+        "checks": 144,
+        "errors": 48,
+        "examples": [
+          {
+            "cell": "I7",
+            "metric": "当期返本（万元）",
+            "expected": 72.0,
+            "got": "0"
+          },
+          {
+            "cell": "J7",
+            "metric": "末未返本金（万元）",
+            "expected": 328.0,
+            "got": "0"
+          },
+          {
+            "cell": "K7",
+            "metric": "管理人分成（万元）",
+            "expected": 0.0,
+            "got": "12.96"
+          },
+          {
+            "cell": "L7",
+            "metric": "出资人实收（万元）",
+            "expected": 80.0,
+            "got": "67.04"
+          },
+          {
+            "cell": "M7",
+            "metric": "管理人累计（万元）",
+            "expected": 23.539,
+            "got": "36.499"
+          }
+        ]
+      },
+      {
+        "case": "异期回款行对换",
+        "passed": false,
+        "checks": 144,
+        "errors": 48,
+        "examples": [
+          {
+            "cell": "I7",
+            "metric": "当期返本（万元）",
+            "expected": 72.0,
+            "got": "0"
+          },
+          {
+            "cell": "J7",
+            "metric": "末未返本金（万元）",
+            "expected": 328.0,
+            "got": "0"
+          },
+          {
+            "cell": "K7",
+            "metric": "管理人分成（万元）",
+            "expected": 0.0,
+            "got": "12.96"
+          },
+          {
+            "cell": "L7",
+            "metric": "出资人实收（万元）",
+            "expected": 80.0,
+            "got": "67.04"
+          },
+          {
+            "cell": "M7",
+            "metric": "管理人累计（万元）",
+            "expected": 23.539,
+            "got": "36.499"
+          }
+        ]
+      },
+      {
+        "case": "首期仅分五十，次期足额清欠",
+        "passed": false,
+        "checks": 144,
+        "errors": 41,
+        "examples": [
+          {
+            "cell": "J7",
+            "metric": "末未返本金（万元）",
+            "expected": 526.39,
+            "got": "126.39"
+          },
+          {
+            "cell": "E8",
+            "metric": "计息本金（万元）",
+            "expected": 676.39,
+            "got": "276.39"
+          },
+          {
+            "cell": "F8",
+            "metric": "优先应付总额（万元）",
+            "expected": 13.5278,
+            "got": "5.5278"
+          },
+          {
+            "cell": "G8",
+            "metric": "优先实付（万元）",
+            "expected": 13.5278,
+            "got": "5.5278"
+          },
+          {
+            "cell": "I8",
+            "metric": "当期返本（万元）",
+            "expected": 26.4722,
+            "got": "34.4722"
+          }
+        ]
+      },
+      {
+        "case": "首期分成并保留后续分成",
+        "passed": false,
+        "checks": 144,
+        "errors": 48,
+        "examples": [
+          {
+            "cell": "I7",
+            "metric": "当期返本（万元）",
+            "expected": 72.0,
+            "got": "0"
+          },
+          {
+            "cell": "J7",
+            "metric": "末未返本金（万元）",
+            "expected": 328.0,
+            "got": "0"
+          },
+          {
+            "cell": "K7",
+            "metric": "管理人分成（万元）",
+            "expected": 0.0,
+            "got": "12.96"
+          },
+          {
+            "cell": "L7",
+            "metric": "出资人实收（万元）",
+            "expected": 80.0,
+            "got": "67.04"
+          },
+          {
+            "cell": "M7",
+            "metric": "管理人累计（万元）",
+            "expected": 231.5,
+            "got": "244.46"
+          }
+        ]
+      },
+      {
+        "case": "第二期延长至九个月",
+        "passed": false,
+        "checks": 144,
+        "errors": 48,
+        "examples": [
+          {
+            "cell": "I7",
+            "metric": "当期返本（万元）",
+            "expected": 72.0,
+            "got": "0"
+          },
+          {
+            "cell": "J7",
+            "metric": "末未返本金（万元）",
+            "expected": 328.0,
+            "got": "0"
+          },
+          {
+            "cell": "K7",
+            "metric": "管理人分成（万元）",
+            "expected": 0.0,
+            "got": "12.96"
+          },
+          {
+            "cell": "L7",
+            "metric": "出资人实收（万元）",
+            "expected": 80.0,
+            "got": "67.04"
+          },
+          {
+            "cell": "M7",
+            "metric": "管理人累计（万元）",
+            "expected": 20.7085,
+            "got": "33.6685"
+          }
+        ]
+      },
+      {
+        "case": "新增冻结次期释放",
+        "passed": false,
+        "checks": 144,
+        "errors": 48,
+        "examples": [
+          {
+            "cell": "I7",
+            "metric": "当期返本（万元）",
+            "expected": 222.0693,
+            "got": "33.035"
+          },
+          {
+            "cell": "J7",
+            "metric": "末未返本金（万元）",
+            "expected": 210.9657,
+            "got": "0"
+          },
+          {
+            "cell": "K7",
+            "metric": "管理人分成（万元）",
+            "expected": 0.0,
+            "got": "34.026174"
+          },
+          {
+            "cell": "L7",
+            "metric": "出资人实收（万元）",
+            "expected": 230.73,
+            "got": "196.703826"
+          },
+          {
+            "cell": "M7",
+            "metric": "管理人累计（万元）",
+            "expected": 0.0,
+            "got": "34.026174"
+          }
+        ]
+      },
+      {
+        "case": "首期历史冻结释放与补缴本金",
+        "passed": false,
+        "checks": 144,
+        "errors": 60,
+        "examples": [
+          {
+            "cell": "J5",
+            "metric": "末未返本金（万元）",
+            "expected": 807.8,
+            "got": "577.8"
+          },
+          {
+            "cell": "E6",
+            "metric": "计息本金（万元）",
+            "expected": 807.8,
+            "got": "577.8"
+          },
+          {
+            "cell": "F6",
+            "metric": "优先应付总额（万元）",
+            "expected": 36.351,
+            "got": "26.001"
+          },
+          {
+            "cell": "G6",
+            "metric": "优先实付（万元）",
+            "expected": 36.351,
+            "got": "26.001"
+          },
+          {
+            "cell": "I6",
+            "metric": "当期返本（万元）",
+            "expected": 738.649,
+            "got": "577.8"
+          }
+        ]
+      },
+      {
+        "case": "全额返还首期本金后追加",
+        "passed": false,
+        "checks": 144,
+        "errors": 48,
+        "examples": [
+          {
+            "cell": "I7",
+            "metric": "当期返本（万元）",
+            "expected": 72.0,
+            "got": "0"
+          },
+          {
+            "cell": "J7",
+            "metric": "末未返本金（万元）",
+            "expected": 328.0,
+            "got": "0"
+          },
+          {
+            "cell": "K7",
+            "metric": "管理人分成（万元）",
+            "expected": 0.0,
+            "got": "12.96"
+          },
+          {
+            "cell": "L7",
+            "metric": "出资人实收（万元）",
+            "expected": 80.0,
+            "got": "67.04"
+          },
+          {
+            "cell": "M7",
+            "metric": "管理人累计（万元）",
+            "expected": 155.0,
+            "got": "167.96"
+          }
+        ]
+      },
+      {
+        "case": "费用重估压缩可用现金",
+        "passed": false,
+        "checks": 144,
+        "errors": 48,
+        "examples": [
+          {
+            "cell": "I7",
+            "metric": "当期返本（万元）",
+            "expected": 72.0,
+            "got": "0"
+          },
+          {
+            "cell": "J7",
+            "metric": "末未返本金（万元）",
+            "expected": 328.0,
+            "got": "0"
+          },
+          {
+            "cell": "K7",
+            "metric": "管理人分成（万元）",
+            "expected": 0.0,
+            "got": "12.96"
+          },
+          {
+            "cell": "L7",
+            "metric": "出资人实收（万元）",
+            "expected": 80.0,
+            "got": "67.04"
+          },
+          {
+            "cell": "M7",
+            "metric": "管理人累计（万元）",
+            "expected": 23.539,
+            "got": "36.499"
+          }
+        ]
+      },
+      {
+        "case": "优先回报年率为零仍清偿旧欠",
+        "passed": false,
+        "checks": 144,
+        "errors": 48,
+        "examples": [
+          {
+            "cell": "I7",
+            "metric": "当期返本（万元）",
+            "expected": 72.0,
+            "got": "0"
+          },
+          {
+            "cell": "J7",
+            "metric": "末未返本金（万元）",
+            "expected": 328.0,
+            "got": "0"
+          },
+          {
+            "cell": "K7",
+            "metric": "管理人分成（万元）",
+            "expected": 0.0,
+            "got": "12.96"
+          },
+          {
+            "cell": "L7",
+            "metric": "出资人实收（万元）",
+            "expected": 80.0,
+            "got": "67.04"
+          },
+          {
+            "cell": "M7",
+            "metric": "管理人累计（万元）",
+            "expected": 23.539,
+            "got": "36.499"
+          }
+        ]
+      },
+      {
+        "case": "首期恰好付清优先回报",
+        "passed": false,
+        "checks": 144,
+        "errors": 41,
+        "examples": [
+          {
+            "cell": "J7",
+            "metric": "末未返本金（万元）",
+            "expected": 496.81,
+            "got": "96.81"
+          },
+          {
+            "cell": "E8",
+            "metric": "计息本金（万元）",
+            "expected": 646.81,
+            "got": "246.81"
+          },
+          {
+            "cell": "F8",
+            "metric": "优先应付总额（万元）",
+            "expected": 12.9362,
+            "got": "4.9362"
+          },
+          {
+            "cell": "G8",
+            "metric": "优先实付（万元）",
+            "expected": 12.9362,
+            "got": "4.9362"
+          },
+          {
+            "cell": "I8",
+            "metric": "当期返本（万元）",
+            "expected": 27.0638,
+            "got": "35.0638"
+          }
+        ]
+      },
+      {
+        "case": "末期回款跨期归属改正",
+        "passed": false,
+        "checks": 144,
+        "errors": 48,
+        "examples": [
+          {
+            "cell": "I7",
+            "metric": "当期返本（万元）",
+            "expected": 72.0,
+            "got": "0"
+          },
+          {
+            "cell": "J7",
+            "metric": "末未返本金（万元）",
+            "expected": 328.0,
+            "got": "0"
+          },
+          {
+            "cell": "K7",
+            "metric": "管理人分成（万元）",
+            "expected": 0.0,
+            "got": "12.96"
+          },
+          {
+            "cell": "L7",
+            "metric": "出资人实收（万元）",
+            "expected": 80.0,
+            "got": "67.04"
+          },
+          {
+            "cell": "M7",
+            "metric": "管理人累计（万元）",
+            "expected": 23.539,
+            "got": "36.499"
+          }
+        ]
+      },
+      {
+        "case": "追加出资延后且分成率调整",
+        "passed": false,
+        "checks": 144,
+        "errors": 44,
+        "examples": [
+          {
+            "cell": "I7",
+            "metric": "当期返本（万元）",
+            "expected": 72.0,
+            "got": "0"
+          },
+          {
+            "cell": "J7",
+            "metric": "末未返本金（万元）",
+            "expected": 328.0,
+            "got": "0"
+          },
+          {
+            "cell": "K7",
+            "metric": "管理人分成（万元）",
+            "expected": 0.0,
+            "got": "12.96"
+          },
+          {
+            "cell": "L7",
+            "metric": "出资人实收（万元）",
+            "expected": 80.0,
+            "got": "67.04"
+          },
+          {
+            "cell": "M7",
+            "metric": "管理人累计（万元）",
+            "expected": 23.539,
+            "got": "36.499"
+          }
+        ]
+      },
+      {
+        "case": "末行回款补录金额",
+        "passed": false,
+        "checks": 144,
+        "errors": 48,
+        "examples": [
+          {
+            "cell": "I7",
+            "metric": "当期返本（万元）",
+            "expected": 72.0,
+            "got": "0"
+          },
+          {
+            "cell": "J7",
+            "metric": "末未返本金（万元）",
+            "expected": 328.0,
+            "got": "0"
+          },
+          {
+            "cell": "K7",
+            "metric": "管理人分成（万元）",
+            "expected": 0.0,
+            "got": "12.96"
+          },
+          {
+            "cell": "L7",
+            "metric": "出资人实收（万元）",
+            "expected": 80.0,
+            "got": "67.04"
+          },
+          {
+            "cell": "M7",
+            "metric": "管理人累计（万元）",
+            "expected": 23.539,
+            "got": "36.499"
+          }
+        ]
+      },
+      {
+        "case": "末行费用调整",
+        "passed": false,
+        "checks": 144,
+        "errors": 48,
+        "examples": [
+          {
+            "cell": "I7",
+            "metric": "当期返本（万元）",
+            "expected": 72.0,
+            "got": "0"
+          },
+          {
+            "cell": "J7",
+            "metric": "末未返本金（万元）",
+            "expected": 328.0,
+            "got": "0"
+          },
+          {
+            "cell": "K7",
+            "metric": "管理人分成（万元）",
+            "expected": 0.0,
+            "got": "12.96"
+          },
+          {
+            "cell": "L7",
+            "metric": "出资人实收（万元）",
+            "expected": 80.0,
+            "got": "67.04"
+          },
+          {
+            "cell": "M7",
+            "metric": "管理人累计（万元）",
+            "expected": 23.539,
+            "got": "36.499"
+          }
+        ]
+      },
+      {
+        "case": "末行冻结款调整",
+        "passed": false,
+        "checks": 144,
+        "errors": 48,
+        "examples": [
+          {
+            "cell": "I7",
+            "metric": "当期返本（万元）",
+            "expected": 72.17,
+            "got": "0"
+          },
+          {
+            "cell": "J7",
+            "metric": "末未返本金（万元）",
+            "expected": 327.83,
+            "got": "0"
+          },
+          {
+            "cell": "K7",
+            "metric": "管理人分成（万元）",
+            "expected": 0.0,
+            "got": "12.9906"
+          },
+          {
+            "cell": "L7",
+            "metric": "出资人实收（万元）",
+            "expected": 80.17,
+            "got": "67.1794"
+          },
+          {
+            "cell": "M7",
+            "metric": "管理人累计（万元）",
+            "expected": 23.505,
+            "got": "36.4956"
+          }
+        ]
+      },
+      {
+        "case": "末期冻结款不提前释放",
+        "passed": false,
+        "checks": 144,
+        "errors": 48,
+        "examples": [
+          {
+            "cell": "I7",
+            "metric": "当期返本（万元）",
+            "expected": 72.0,
+            "got": "0"
+          },
+          {
+            "cell": "J7",
+            "metric": "末未返本金（万元）",
+            "expected": 328.0,
+            "got": "0"
+          },
+          {
+            "cell": "K7",
+            "metric": "管理人分成（万元）",
+            "expected": 0.0,
+            "got": "12.96"
+          },
+          {
+            "cell": "L7",
+            "metric": "出资人实收（万元）",
+            "expected": 80.0,
+            "got": "67.04"
+          },
+          {
+            "cell": "M7",
+            "metric": "管理人累计（万元）",
+            "expected": 23.539,
+            "got": "36.499"
+          }
+        ]
+      },
+      {
+        "case": "费用的实际支付期向后更正",
+        "passed": false,
+        "checks": 144,
+        "errors": 48,
+        "examples": [
+          {
+            "cell": "I7",
+            "metric": "当期返本（万元）",
+            "expected": 72.28,
+            "got": "0"
+          },
+          {
+            "cell": "J7",
+            "metric": "末未返本金（万元）",
+            "expected": 327.72,
+            "got": "0"
+          },
+          {
+            "cell": "K7",
+            "metric": "管理人分成（万元）",
+            "expected": 0.0,
+            "got": "13.0104"
+          },
+          {
+            "cell": "L7",
+            "metric": "出资人实收（万元）",
+            "expected": 80.28,
+            "got": "67.2696"
+          },
+          {
+            "cell": "M7",
+            "metric": "管理人累计（万元）",
+            "expected": 23.539,
+            "got": "36.5494"
+          }
+        ]
+      }
+    ]
+  }
+}

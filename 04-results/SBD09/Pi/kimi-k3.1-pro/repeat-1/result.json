@@ -1,0 +1,136 @@
+{
+  "id": "SBD09",
+  "model": "kimi-k3.1-pro",
+  "harness": "Pi",
+  "suite": "v5-r1",
+  "difficulty": "hard",
+  "repeat": 1,
+  "state": "submitted",
+  "submitted": 1,
+  "score": 1,
+  "category": "通过",
+  "artifact_sha256": "be66d99a9f7751e33410eb1a3283c84e5d72b2ffa134287d272e930b8b668a34",
+  "task_hash": "9757d730c80b4cc5751b09d059d21af26e42363b7b6105b57138f519b58256f6",
+  "plan_id": "5b3588da5341293120fa8968360f498c98aa9d455c148a284911965f1014402a",
+  "trace_sha256": "cbb9cd95994a127e378da049e10748ca9d3462c88d8e2a56245924761805656f",
+  "metrics": {
+    "turns": 18,
+    "tools": 36,
+    "tools_failed": 9,
+    "elapsed_ms": 268403,
+    "http_requests": 18,
+    "input_tokens": 199577,
+    "output_tokens": 10734
+  },
+  "grading_detail": {
+    "artifact_sha256": "be66d99a9f7751e33410eb1a3283c84e5d72b2ffa134287d272e930b8b668a34",
+    "scope_errors": [],
+    "worlds": {
+      "0": {
+        "checked": 1905,
+        "failures": [],
+        "decisions": 378,
+        "decision_errors": 0,
+        "checkpoints": {
+          "values": {
+            "checked": 1527,
+            "passed": 1527
+          },
+          "actions": {
+            "checked": 378,
+            "passed": 378
+          },
+          "identifiers": {
+            "checked": 12,
+            "passed": 12
+          },
+          "headers": {
+            "checked": 0,
+            "passed": 0
+          }
+        }
+      },
+      "1": {
+        "checked": 1905,
+        "failures": [],
+        "decisions": 378,
+        "decision_errors": 0,
+        "checkpoints": {
+          "values": {
+            "checked": 1527,
+            "passed": 1527
+          },
+          "actions": {
+            "checked": 378,
+            "passed": 378
+          },
+          "identifiers": {
+            "checked": 12,
+            "passed": 12
+          },
+          "headers": {
+            "checked": 0,
+            "passed": 0
+          }
+        }
+      },
+      "2": {
+        "checked": 1905,
+        "failures": [],
+        "decisions": 378,
+        "decision_errors": 0,
+        "checkpoints": {
+          "values": {
+            "checked": 1527,
+            "passed": 1527
+          },
+          "actions": {
+            "checked": 378,
+            "passed": 378
+          },
+          "identifiers": {
+            "checked": 12,
+            "passed": 12
+          },
+          "headers": {
+            "checked": 0,
+            "passed": 0
+          }
+        }
+      }
+    },
+    "semantic": {
+      "layout": {
+        "月度交接": {
+          "row_offset": 0,
+          "column_offset": 1,
+          "identified_by_headers": 6
+        }
+      },
+      "equivalent_source_diffs": {
+        "helper_cells_outside_source_block": 4329
+      },
+      "normalized_formula_functions": 0
+    },
+    "scenario_operations": {
+      "0": {
+        "input_cells": 0,
+        "input_sheets": []
+      },
+      "1": {
+        "input_cells": 3,
+        "input_sheets": [
+          "抵押券成交",
+          "操作公告"
+        ]
+      },
+      "2": {
+        "input_cells": 1,
+        "input_sheets": [
+          "操作公告"
+        ]
+      }
+    },
+    "passed": true
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "AUD-PIDS-008",
+  "model": "deepseek-v4.1-flash-1017",
+  "harness": "opencode",
+  "suite": "audit10",
+  "difficulty": "hard",
+  "repeat": 1,
+  "state": "submitted",
+  "submitted": 1,
+  "score": 0,
+  "category": "原始场景不符",
+  "artifact_sha256": "8c08761dbbbace68f3d6757585c18cc020e64b1c0874a84f2aae484399437f62",
+  "task_hash": "b064b44deac5b18cfe7a5b060fb701ba306313b50fc09a8845c65b27ea2b6634",
+  "plan_id": "d3d2a868835bac9b5c995f25f231af70855acd240e83275925e1aee5924c42c4",
+  "trace_sha256": "e388855b74d196731fbe6518d9861107ffd7297ab2532d93dc6f246b990d4cde",
+  "metrics": {
+    "turns": 7,
+    "tools": 6,
+    "tools_failed": 0,
+    "elapsed_ms": 22927,
+    "http_requests": 7,
+    "input_tokens": 54753,
+    "output_tokens": 1265
+  },
+  "grading_detail": {
+    "score": 0,
+    "targets": 7,
+    "checkpoints": {
+      "preservation": "passed",
+      "scenarios": {
+        "base": {
+          "checked": 12,
+          "passed": 11,
+          "failures": [
+            {
+              "sheet": "Credit Metrics",
+              "cell": "D9",
+              "actual": 18.1245225362872,
+              "expected": 16.5909090909091
+            }
+          ]
+        },
+        "change-1": {
+          "checked": 12,
+          "passed": 11,
+          "failures": [
+            {
+              "sheet": "Credit Metrics",
+              "cell": "D9",
+              "actual": 27.6050420168067,
+              "expected": 21.7494270435447
+            }
+          ]
+        },
+        "change-2": {
+          "checked": 12,
+          "passed": 11,
+          "failures": [
+            {
+              "sheet": "Credit Metrics",
+              "cell": "D9",
+              "actual": 22.3071046600458,
+              "expected": 8.36516424751719
+            }
+          ]
+        }
+      }
+    },
+    "rule": "dynamic_recalculation",
+    "scenario": "base",
+    "first_failure": {
+      "sheet": "Credit Metrics",
+      "cell": "D9",
+      "actual": 18.1245225362872,
+      "expected": 16.5909090909091
+    }
+  }
+}

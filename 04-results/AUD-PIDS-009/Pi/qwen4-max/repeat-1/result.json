@@ -1,0 +1,150 @@
+{
+  "id": "AUD-PIDS-009",
+  "model": "qwen4-max",
+  "harness": "Pi",
+  "suite": "audit10",
+  "difficulty": "hard",
+  "repeat": 1,
+  "state": "submitted",
+  "submitted": 1,
+  "score": 0,
+  "category": "原始场景不符",
+  "artifact_sha256": "3a40e0a6058d337541b824666c8ddbb0e85e63df1d4168ba929f66858986535d",
+  "task_hash": "9175c31b6b4152a26693e3a4ed37ce70c63c2a793ef05d5f74a29da686ab50a8",
+  "plan_id": "1d31e0962637bfd717955cc17df8a925eee5b5d989ef3f7927b7eab34abfdaad",
+  "trace_sha256": "d5921dc86a846538a200f4444014083828d90e190780f73bda971087ede3f5ff",
+  "metrics": {
+    "turns": 20,
+    "tools": 28,
+    "tools_failed": 10,
+    "elapsed_ms": 107684,
+    "http_requests": 20,
+    "input_tokens": 167054,
+    "output_tokens": 8047
+  },
+  "grading_detail": {
+    "score": 0,
+    "targets": 8,
+    "checkpoints": {
+      "preservation": "passed",
+      "scenarios": {
+        "base": {
+          "checked": 24,
+          "passed": 19,
+          "failures": [
+            {
+              "sheet": "Eliminations",
+              "cell": "E15",
+              "actual": -46.2,
+              "expected": -52.5
+            },
+            {
+              "sheet": "Consolidated",
+              "cell": "E7",
+              "actual": 9446.2,
+              "expected": 9452.5
+            },
+            {
+              "sheet": "Consolidated",
+              "cell": "E10",
+              "actual": 1333.8,
+              "expected": 1327.5
+            },
+            {
+              "sheet": "Consolidated",
+              "cell": "E12",
+              "actual": 6339.8,
+              "expected": 6333.5
+            },
+            {
+              "sheet": "Consolidated",
+              "cell": "E13",
+              "actual": 1693.8,
+              "expected": 1687.5
+            }
+          ]
+        },
+        "change-1": {
+          "checked": 24,
+          "passed": 19,
+          "failures": [
+            {
+              "sheet": "Eliminations",
+              "cell": "E15",
+              "actual": -86.4,
+              "expected": -111.6
+            },
+            {
+              "sheet": "Consolidated",
+              "cell": "E7",
+              "actual": 9136.4,
+              "expected": 9161.6
+            },
+            {
+              "sheet": "Consolidated",
+              "cell": "E10",
+              "actual": 1293.6,
+              "expected": 1268.4
+            },
+            {
+              "sheet": "Consolidated",
+              "cell": "E12",
+              "actual": 6323.6,
+              "expected": 6298.4
+            },
+            {
+              "sheet": "Consolidated",
+              "cell": "E13",
+              "actual": 1653.6,
+              "expected": 1628.4
+            }
+          ]
+        },
+        "change-2": {
+          "checked": 24,
+          "passed": 19,
+          "failures": [
+            {
+              "sheet": "Eliminations",
+              "cell": "E15",
+              "actual": -75,
+              "expected": -60
+            },
+            {
+              "sheet": "Consolidated",
+              "cell": "E7",
+              "actual": 9625,
+              "expected": 9610
+            },
+            {
+              "sheet": "Consolidated",
+              "cell": "E10",
+              "actual": 1305,
+              "expected": 1320
+            },
+            {
+              "sheet": "Consolidated",
+              "cell": "E12",
+              "actual": 6325,
+              "expected": 6340
+            },
+            {
+              "sheet": "Consolidated",
+              "cell": "E13",
+              "actual": 1665,
+              "expected": 1680
+            }
+          ]
+        }
+      }
+    },
+    "rule": "dynamic_recalculation",
+    "scenario": "base",
+    "first_failure": {
+      "sheet": "Eliminations",
+      "cell": "E15",
+      "actual": -46.2,
+      "expected": -52.5
+    }
+  }
+}

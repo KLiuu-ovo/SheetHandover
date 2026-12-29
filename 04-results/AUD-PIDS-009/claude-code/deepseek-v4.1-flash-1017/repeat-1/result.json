@@ -1,0 +1,95 @@
+{
+  "id": "AUD-PIDS-009",
+  "model": "deepseek-v4.1-flash-1017",
+  "harness": "claude-code",
+  "suite": "audit10",
+  "difficulty": "hard",
+  "repeat": 1,
+  "state": "submitted",
+  "submitted": 1,
+  "score": 0,
+  "category": "原始场景不符",
+  "artifact_sha256": "a171c6c674132a972bce6fd4dcecc96742278105923332134e1612532cbdecb3",
+  "task_hash": "9175c31b6b4152a26693e3a4ed37ce70c63c2a793ef05d5f74a29da686ab50a8",
+  "plan_id": "8b0cb5a04de4fd6ffea814aeea84be4bde72f28d8ed94a8699dde33c079eb34e",
+  "trace_sha256": "ef3e3c093f17026582be9fc80c548bf418c9b7c1a2ddff1ec8d9c27cbef18ced",
+  "metrics": {
+    "turns": 7,
+    "tools": 6,
+    "tools_failed": 0,
+    "elapsed_ms": 40007,
+    "http_requests": 7,
+    "input_tokens": 46009,
+    "output_tokens": 1624
+  },
+  "grading_detail": {
+    "score": 0,
+    "targets": 8,
+    "checkpoints": {
+      "preservation": "passed",
+      "scenarios": {
+        "base": {
+          "checked": 24,
+          "passed": 21,
+          "failures": [
+            {
+              "sheet": "Eliminations",
+              "cell": "D14",
+              "actual": 220,
+              "expected": -220
+            },
+            {
+              "sheet": "Consolidated",
+              "cell": "D9",
+              "actual": 1180,
+              "expected": 740
+            },
+            {
+              "sheet": "Consolidated",
+              "cell": "D13",
+              "actual": 1084.8,
+              "expected": 1524.8
+            }
+          ]
+        },
+        "change-1": {
+          "checked": 24,
+          "passed": 21,
+          "failures": [
+            {
+              "sheet": "Eliminations",
+              "cell": "D14",
+              "actual": 310,
+              "expected": -310
+            },
+            {
+              "sheet": "Consolidated",
+              "cell": "D9",
+              "actual": 1270,
+              "expected": 650
+            },
+            {
+              "sheet": "Consolidated",
+              "cell": "D13",
+              "actual": 872.8,
+              "expected": 1492.8
+            }
+          ]
+        },
+        "change-2": {
+          "checked": 24,
+          "passed": 24,
+          "failures": []
+        }
+      }
+    },
+    "rule": "dynamic_recalculation",
+    "scenario": "base",
+    "first_failure": {
+      "sheet": "Eliminations",
+      "cell": "D14",
+      "actual": 220,
+      "expected": -220
+    }
+  }
+}

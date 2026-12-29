@@ -1,0 +1,26 @@
+{
+  "id": "MB4-H05",
+  "model": "qwen3.8-flash",
+  "harness": "Pi",
+  "suite": "mb10-v4",
+  "difficulty": "hard",
+  "repeat": 1,
+  "state": "output_limit",
+  "submitted": 0,
+  "score": 0,
+  "category": "预算耗尽",
+  "artifact_sha256": "",
+  "task_hash": "368e676a5e83ba5923643212c00a7e542649b4ce4e5ae0ea6fb7a53080a6b955",
+  "plan_id": "df6d6da8eb7508f3f9d55072776c0f45a0768a040a59e344729cc90208d76378",
+  "trace_sha256": "2e8012f08fe7ab89ca728b8a5157e3989398b828b1e2e24ac1347aea4ccf8223",
+  "metrics": {
+    "turns": 115,
+    "tools": 114,
+    "tools_failed": 14,
+    "elapsed_ms": 891170,
+    "http_requests": 115,
+    "input_tokens": 2495412,
+    "output_tokens": 81920
+  },
+  "grading_detail": null
+}

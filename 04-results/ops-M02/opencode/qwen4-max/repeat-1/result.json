@@ -1,0 +1,50 @@
+{
+  "id": "ops-M02",
+  "model": "qwen4-max",
+  "harness": "opencode",
+  "suite": "ops10",
+  "difficulty": "medium",
+  "repeat": 1,
+  "state": "submitted",
+  "submitted": 1,
+  "score": 1,
+  "category": "通过",
+  "artifact_sha256": "e218bd9ab6f91421f328ecc598091d9a7e39a9ff2b67bb62ef0338ddd7bee4e6",
+  "task_hash": "1f0f53544ee75788e2a80ff74a559f7df3bc94b0c86b9435db618defc92b8b5d",
+  "plan_id": "fd79bb00fe43f09ea39ce80294d816c21f36e518fb8411cdcbb3a59629fa7c94",
+  "trace_sha256": "b428a206fef7c2418a46377ff895aa7c59b70c191af7de495b0c944d9aed062e",
+  "metrics": {
+    "turns": 22,
+    "tools": 21,
+    "tools_failed": 0,
+    "elapsed_ms": 86988,
+    "http_requests": 22,
+    "input_tokens": 309009,
+    "output_tokens": 3470
+  },
+  "grading_detail": {
+    "score": 1,
+    "cases": 3,
+    "targets": 570,
+    "checkpoints": {
+      "template": "passed",
+      "scenarios": {
+        "base": {
+          "checked": 570,
+          "passed": 570,
+          "failures": []
+        },
+        "observations": {
+          "checked": 570,
+          "passed": 570,
+          "failures": []
+        },
+        "parameters": {
+          "checked": 570,
+          "passed": 570,
+          "failures": []
+        }
+      }
+    }
+  }
+}

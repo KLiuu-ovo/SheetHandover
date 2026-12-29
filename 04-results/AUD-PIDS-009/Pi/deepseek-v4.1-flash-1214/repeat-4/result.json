@@ -1,0 +1,26 @@
+{
+  "id": "AUD-PIDS-009",
+  "model": "deepseek-v4.1-flash-1214",
+  "harness": "Pi",
+  "suite": "audit10",
+  "difficulty": "hard",
+  "repeat": 4,
+  "state": "turn_limit",
+  "submitted": 0,
+  "score": 0,
+  "category": "预算耗尽",
+  "artifact_sha256": "",
+  "task_hash": "9175c31b6b4152a26693e3a4ed37ce70c63c2a793ef05d5f74a29da686ab50a8",
+  "plan_id": "99a7fbe1429a6b912872f6e0988a4ab51d293b4269eebf7c30b6e2747ce7f315",
+  "trace_sha256": "59b1ed40f050830b65dce90b9089d862d444d62427097264ea0a13f8a20eb87f",
+  "metrics": {
+    "turns": 120,
+    "tools": 121,
+    "tools_failed": 1,
+    "elapsed_ms": 394000,
+    "http_requests": 120,
+    "input_tokens": 2261467,
+    "output_tokens": 16745
+  },
+  "grading_detail": null
+}

@@ -1,0 +1,30 @@
+{
+  "id": "M14",
+  "model": "deepseek-v4.1-flash-1017",
+  "harness": "Pi",
+  "suite": "maintenance10",
+  "difficulty": "hard",
+  "repeat": 5,
+  "state": "submitted",
+  "submitted": 1,
+  "score": 0,
+  "category": "固定约束不符",
+  "artifact_sha256": "8b523276d2cf344759f2dc332a9fc48b63d036bbd2a843682e7a49a279c7ca9d",
+  "task_hash": "219b0bcb56223056028ab147f16c788de20a1ea66fffc40decf23d9419311a3a",
+  "plan_id": "556c534c0f8ac2ccc76edbf9593bc2fc4d0aa35e2540a529cd1fc79ca6619ff2",
+  "trace_sha256": "6f9edcf78317f64e387015c0922f202017c8d4abf0171e48554769fbd1f52cea",
+  "metrics": {
+    "turns": 29,
+    "tools": 32,
+    "tools_failed": 3,
+    "elapsed_ms": 189306,
+    "http_requests": 29,
+    "input_tokens": 433125,
+    "output_tokens": 5491
+  },
+  "grading_detail": {
+    "score": 0,
+    "rule": "template_or_values",
+    "detail": "航段!L32 应填写公式"
+  }
+}

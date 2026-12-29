@@ -1,0 +1,287 @@
+{
+  "id": "SBD05",
+  "model": "qwen3.8-max-0902",
+  "harness": "Pi",
+  "suite": "v5-r1",
+  "difficulty": "medium",
+  "repeat": 1,
+  "state": "submitted",
+  "submitted": 1,
+  "score": 0,
+  "category": "变更场景失效",
+  "artifact_sha256": "4459d423b60f0b41564bccb3580f8077813c542e974bddd149da302bf3338697",
+  "task_hash": "4d048bf3d8b4358e963c3ae91d4bfe9c1b059390afbef7b58e95b20ead097cd5",
+  "plan_id": "81473f7853438a93f7c7c39ab9c0b382d104ae21594eb475d03bd0a3ce9b93c4",
+  "trace_sha256": "63cefa28d87cc77d51d6e60dc5631d91f73b5baaa31432a511c040332fec11bb",
+  "metrics": {
+    "turns": 25,
+    "tools": 25,
+    "tools_failed": 1,
+    "elapsed_ms": 289726,
+    "http_requests": 25,
+    "input_tokens": 299149,
+    "output_tokens": 16993
+  },
+  "grading_detail": {
+    "artifact_sha256": "4459d423b60f0b41564bccb3580f8077813c542e974bddd149da302bf3338697",
+    "scope_errors": [],
+    "worlds": {
+      "0": {
+        "checked": 543,
+        "failures": [],
+        "decisions": 30,
+        "decision_errors": 0,
+        "checkpoints": {
+          "values": {
+            "checked": 513,
+            "passed": 513
+          },
+          "actions": {
+            "checked": 30,
+            "passed": 30
+          },
+          "identifiers": {
+            "checked": 0,
+            "passed": 0
+          },
+          "headers": {
+            "checked": 0,
+            "passed": 0
+          }
+        }
+      },
+      "1": {
+        "checked": 543,
+        "failures": [
+          {
+            "rule": "result",
+            "sheet": "版本复核",
+            "row": 23,
+            "column": 4,
+            "expected": 19750,
+            "actual": 19681.7
+          },
+          {
+            "rule": "result",
+            "sheet": "版本复核",
+            "row": 23,
+            "column": 6,
+            "expected": 0.44884987711837354,
+            "actual": -0.933458954238253
+          },
+          {
+            "rule": "result",
+            "sheet": "版本复核",
+            "row": 23,
+            "column": 7,
+            "expected": "非双负",
+            "actual": "双负"
+          },
+          {
+            "rule": "result",
+            "sheet": "版本复核",
+            "row": 23,
+            "column": 15,
+            "expected": "release",
+            "actual": "return"
+          },
+          {
+            "rule": "result",
+            "sheet": "编辑汇总",
+            "row": 2,
+            "column": 1,
+            "expected": 29,
+            "actual": 28
+          },
+          {
+            "rule": "result",
+            "sheet": "编辑汇总",
+            "row": 2,
+            "column": 3,
+            "expected": 0,
+            "actual": 1
+          }
+        ],
+        "decisions": 30,
+        "decision_errors": 1,
+        "checkpoints": {
+          "values": {
+            "checked": 513,
+            "passed": 508
+          },
+          "actions": {
+            "checked": 30,
+            "passed": 29
+          },
+          "identifiers": {
+            "checked": 0,
+            "passed": 0
+          },
+          "headers": {
+            "checked": 0,
+            "passed": 0
+          }
+        }
+      },
+      "2": {
+        "checked": 543,
+        "failures": [
+          {
+            "rule": "result",
+            "sheet": "版本复核",
+            "row": 2,
+            "column": 2,
+            "expected": 16827,
+            "actual": 16727
+          },
+          {
+            "rule": "result",
+            "sheet": "版本复核",
+            "row": 2,
+            "column": 5,
+            "expected": -0.32526957706274784,
+            "actual": 2.07975547424562
+          },
+          {
+            "rule": "result",
+            "sheet": "版本复核",
+            "row": 15,
+            "column": 1,
+            "expected": "ROUTPUT20M8",
+            "actual": "ROUTPUT20M7"
+          },
+          {
+            "rule": "result",
+            "sheet": "版本复核",
+            "row": 15,
+            "column": 2,
+            "expected": 19254.0,
+            "actual": 19222
+          },
+          {
+            "rule": "result",
+            "sheet": "版本复核",
+            "row": 15,
+            "column": 3,
+            "expected": 19010.8,
+            "actual": 18977.4
+          },
+          {
+            "rule": "result",
+            "sheet": "版本复核",
+            "row": 15,
+            "column": 4,
+            "expected": 17205.8,
+            "actual": null
+          },
+          {
+            "rule": "result",
+            "sheet": "版本复核",
+            "row": 15,
+            "column": 5,
+            "expected": -4.957532742241044,
+            "actual": -4.99366720569804
+          },
+          {
+            "rule": "result",
+            "sheet": "版本复核",
+            "row": 15,
+            "column": 6,
+            "expected": -32.90380230082658,
+            "actual": null
+          },
+          {
+            "rule": "result",
+            "sheet": "版本复核",
+            "row": 15,
+            "column": 7,
+            "expected": "双负",
+            "actual": "不足"
+          },
+          {
+            "rule": "result",
+            "sheet": "版本复核",
+            "row": 15,
+            "column": 15,
+            "expected": "release",
+            "actual": "hold"
+          },
+          {
+            "rule": "result",
+            "sheet": "编辑汇总",
+            "row": 2,
+            "column": 1,
+            "expected": 29,
+            "actual": 28
+          },
+          {
+            "rule": "result",
+            "sheet": "编辑汇总",
+            "row": 2,
+            "column": 2,
+            "expected": 0,
+            "actual": 1
+          }
+        ],
+        "decisions": 30,
+        "decision_errors": 1,
+        "checkpoints": {
+          "values": {
+            "checked": 513,
+            "passed": 502
+          },
+          "actions": {
+            "checked": 30,
+            "passed": 29
+          },
+          "identifiers": {
+            "checked": 0,
+            "passed": 0
+          },
+          "headers": {
+            "checked": 0,
+            "passed": 0
+          }
+        }
+      }
+    },
+    "semantic": {
+      "layout": {},
+      "equivalent_source_diffs": {},
+      "normalized_formula_functions": 0
+    },
+    "scenario_operations": {
+      "0": {
+        "input_cells": 0,
+        "input_sheets": []
+      },
+      "1": {
+        "input_cells": 1,
+        "input_sheets": [
+          "routput"
+        ]
+      },
+      "2": {
+        "input_cells": 2,
+        "input_sheets": [
+          "routput",
+          "工单"
+        ]
+      }
+    },
+    "source_probe": {
+      "world": 1,
+      "edit": {
+        "routput": {
+          "ZG303": 19750
+        }
+      },
+      "sheet": "版本复核",
+      "row": 23,
+      "column": 15,
+      "original_decision": "return",
+      "recalculated_decision": "release"
+    },
+    "passed": false
+  }
+}

@@ -1,0 +1,467 @@
+{
+  "id": "SBD04",
+  "model": "qwen4-max",
+  "harness": "Pi",
+  "suite": "v5-r1",
+  "difficulty": "medium",
+  "repeat": 1,
+  "state": "submitted",
+  "submitted": 1,
+  "score": 0,
+  "category": "原始场景不符",
+  "artifact_sha256": "c77d2994546820a5d4b21d6cc9524820145e1181e5263706ed46ebde9f617cad",
+  "task_hash": "748e4b4369e2e617e00f833b36f4b33c2ca4e3b66e58129f5a81d791570099e2",
+  "plan_id": "a203f82e087c3d368d4177e2bff3bc13b1beed8d7fa0325b8e9db9956c5db332",
+  "trace_sha256": "cfef13f0d650ff7f396e2ef8448b8ac001d9480f278eba96326ff2266c355a31",
+  "metrics": {
+    "turns": 25,
+    "tools": 34,
+    "tools_failed": 2,
+    "elapsed_ms": 135933,
+    "http_requests": 25,
+    "input_tokens": 504189,
+    "output_tokens": 7161
+  },
+  "grading_detail": {
+    "artifact_sha256": "c77d2994546820a5d4b21d6cc9524820145e1181e5263706ed46ebde9f617cad",
+    "scope_errors": [],
+    "worlds": {
+      "0": {
+        "checked": 771,
+        "failures": [
+          {
+            "rule": "result",
+            "sheet": "整改复核",
+            "row": 9,
+            "column": 6,
+            "expected": null,
+            "actual": "1197794-20221116"
+          },
+          {
+            "rule": "result",
+            "sheet": "整改复核",
+            "row": 9,
+            "column": 7,
+            "expected": null,
+            "actual": 20241115
+          },
+          {
+            "rule": "result",
+            "sheet": "整改复核",
+            "row": 22,
+            "column": 6,
+            "expected": null,
+            "actual": "2065146-20230916"
+          },
+          {
+            "rule": "result",
+            "sheet": "整改复核",
+            "row": 22,
+            "column": 7,
+            "expected": null,
+            "actual": 20250915
+          },
+          {
+            "rule": "result",
+            "sheet": "整改复核",
+            "row": 64,
+            "column": 6,
+            "expected": null,
+            "actual": "2797211-20240416"
+          },
+          {
+            "rule": "result",
+            "sheet": "整改复核",
+            "row": 64,
+            "column": 7,
+            "expected": null,
+            "actual": 20260415
+          },
+          {
+            "rule": "result",
+            "sheet": "整改复核",
+            "row": 64,
+            "column": 8,
+            "expected": "hold",
+            "actual": "release"
+          },
+          {
+            "rule": "result",
+            "sheet": "整改复核",
+            "row": 66,
+            "column": 6,
+            "expected": null,
+            "actual": "2807665-20230916"
+          },
+          {
+            "rule": "result",
+            "sheet": "整改复核",
+            "row": 66,
+            "column": 7,
+            "expected": null,
+            "actual": 20250915
+          },
+          {
+            "rule": "result",
+            "sheet": "整改复核",
+            "row": 66,
+            "column": 8,
+            "expected": "hold",
+            "actual": "release"
+          },
+          {
+            "rule": "result",
+            "sheet": "审批汇总",
+            "row": 2,
+            "column": 1,
+            "expected": 37,
+            "actual": 39
+          },
+          {
+            "rule": "result",
+            "sheet": "审批汇总",
+            "row": 2,
+            "column": 2,
+            "expected": 57,
+            "actual": 55
+          }
+        ],
+        "decisions": 96,
+        "decision_errors": 2,
+        "checkpoints": {
+          "values": {
+            "checked": 675,
+            "passed": 665
+          },
+          "actions": {
+            "checked": 96,
+            "passed": 94
+          },
+          "identifiers": {
+            "checked": 0,
+            "passed": 0
+          },
+          "headers": {
+            "checked": 0,
+            "passed": 0
+          }
+        }
+      },
+      "1": {
+        "checked": 771,
+        "failures": [
+          {
+            "rule": "result",
+            "sheet": "整改复核",
+            "row": 2,
+            "column": 6,
+            "expected": null,
+            "actual": "3787-20230916"
+          },
+          {
+            "rule": "result",
+            "sheet": "整改复核",
+            "row": 2,
+            "column": 7,
+            "expected": null,
+            "actual": 20250915
+          },
+          {
+            "rule": "result",
+            "sheet": "整改复核",
+            "row": 9,
+            "column": 6,
+            "expected": null,
+            "actual": "1197794-20221116"
+          },
+          {
+            "rule": "result",
+            "sheet": "整改复核",
+            "row": 9,
+            "column": 7,
+            "expected": null,
+            "actual": 20241115
+          },
+          {
+            "rule": "result",
+            "sheet": "整改复核",
+            "row": 22,
+            "column": 6,
+            "expected": null,
+            "actual": "2065146-20230916"
+          },
+          {
+            "rule": "result",
+            "sheet": "整改复核",
+            "row": 22,
+            "column": 7,
+            "expected": null,
+            "actual": 20250915
+          },
+          {
+            "rule": "result",
+            "sheet": "整改复核",
+            "row": 64,
+            "column": 6,
+            "expected": null,
+            "actual": "2797211-20240416"
+          },
+          {
+            "rule": "result",
+            "sheet": "整改复核",
+            "row": 64,
+            "column": 7,
+            "expected": null,
+            "actual": 20260415
+          },
+          {
+            "rule": "result",
+            "sheet": "整改复核",
+            "row": 64,
+            "column": 8,
+            "expected": "hold",
+            "actual": "release"
+          },
+          {
+            "rule": "result",
+            "sheet": "整改复核",
+            "row": 66,
+            "column": 6,
+            "expected": null,
+            "actual": "2807665-20230916"
+          },
+          {
+            "rule": "result",
+            "sheet": "整改复核",
+            "row": 66,
+            "column": 7,
+            "expected": null,
+            "actual": 20250915
+          },
+          {
+            "rule": "result",
+            "sheet": "整改复核",
+            "row": 66,
+            "column": 8,
+            "expected": "hold",
+            "actual": "release"
+          },
+          {
+            "rule": "result",
+            "sheet": "审批汇总",
+            "row": 2,
+            "column": 1,
+            "expected": 36,
+            "actual": 38
+          },
+          {
+            "rule": "result",
+            "sheet": "审批汇总",
+            "row": 2,
+            "column": 2,
+            "expected": 57,
+            "actual": 55
+          }
+        ],
+        "decisions": 96,
+        "decision_errors": 2,
+        "checkpoints": {
+          "values": {
+            "checked": 675,
+            "passed": 663
+          },
+          "actions": {
+            "checked": 96,
+            "passed": 94
+          },
+          "identifiers": {
+            "checked": 0,
+            "passed": 0
+          },
+          "headers": {
+            "checked": 0,
+            "passed": 0
+          }
+        }
+      },
+      "2": {
+        "checked": 771,
+        "failures": [
+          {
+            "rule": "result",
+            "sheet": "整改复核",
+            "row": 9,
+            "column": 6,
+            "expected": null,
+            "actual": "1197794-20221116"
+          },
+          {
+            "rule": "result",
+            "sheet": "整改复核",
+            "row": 9,
+            "column": 7,
+            "expected": null,
+            "actual": 20241115
+          },
+          {
+            "rule": "result",
+            "sheet": "整改复核",
+            "row": 10,
+            "column": 6,
+            "expected": null,
+            "actual": "1273264-20230616"
+          },
+          {
+            "rule": "result",
+            "sheet": "整改复核",
+            "row": 10,
+            "column": 7,
+            "expected": null,
+            "actual": 20250615
+          },
+          {
+            "rule": "result",
+            "sheet": "整改复核",
+            "row": 22,
+            "column": 6,
+            "expected": null,
+            "actual": "2065146-20230916"
+          },
+          {
+            "rule": "result",
+            "sheet": "整改复核",
+            "row": 22,
+            "column": 7,
+            "expected": null,
+            "actual": 20250915
+          },
+          {
+            "rule": "result",
+            "sheet": "整改复核",
+            "row": 34,
+            "column": 6,
+            "expected": null,
+            "actual": "2451675-20240216"
+          },
+          {
+            "rule": "result",
+            "sheet": "整改复核",
+            "row": 34,
+            "column": 7,
+            "expected": null,
+            "actual": 20260215
+          },
+          {
+            "rule": "result",
+            "sheet": "整改复核",
+            "row": 49,
+            "column": 6,
+            "expected": null,
+            "actual": "2575422-20240216"
+          },
+          {
+            "rule": "result",
+            "sheet": "整改复核",
+            "row": 49,
+            "column": 7,
+            "expected": null,
+            "actual": 20260215
+          },
+          {
+            "rule": "result",
+            "sheet": "整改复核",
+            "row": 49,
+            "column": 8,
+            "expected": "hold",
+            "actual": "release"
+          },
+          {
+            "rule": "result",
+            "sheet": "整改复核",
+            "row": 66,
+            "column": 6,
+            "expected": null,
+            "actual": "2807665-20230916"
+          },
+          {
+            "rule": "result",
+            "sheet": "整改复核",
+            "row": 66,
+            "column": 7,
+            "expected": null,
+            "actual": 20250915
+          },
+          {
+            "rule": "result",
+            "sheet": "整改复核",
+            "row": 66,
+            "column": 8,
+            "expected": "hold",
+            "actual": "release"
+          },
+          {
+            "rule": "result",
+            "sheet": "审批汇总",
+            "row": 2,
+            "column": 1,
+            "expected": 32,
+            "actual": 34
+          },
+          {
+            "rule": "result",
+            "sheet": "审批汇总",
+            "row": 2,
+            "column": 2,
+            "expected": 60,
+            "actual": 58
+          }
+        ],
+        "decisions": 96,
+        "decision_errors": 2,
+        "checkpoints": {
+          "values": {
+            "checked": 675,
+            "passed": 661
+          },
+          "actions": {
+            "checked": 96,
+            "passed": 94
+          },
+          "identifiers": {
+            "checked": 0,
+            "passed": 0
+          },
+          "headers": {
+            "checked": 0,
+            "passed": 0
+          }
+        }
+      }
+    },
+    "semantic": {
+      "layout": {},
+      "equivalent_source_diffs": {},
+      "normalized_formula_functions": 0
+    },
+    "scenario_operations": {
+      "0": {
+        "input_cells": 0,
+        "input_sheets": []
+      },
+      "1": {
+        "input_cells": 2,
+        "input_sheets": [
+          "发证记录",
+          "检查事件"
+        ]
+      },
+      "2": {
+        "input_cells": 1,
+        "input_sheets": [
+          "审阅参数"
+        ]
+      }
+    },
+    "passed": false
+  }
+}

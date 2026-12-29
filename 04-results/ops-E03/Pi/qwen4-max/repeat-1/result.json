@@ -1,0 +1,233 @@
+{
+  "id": "ops-E03",
+  "model": "qwen4-max",
+  "harness": "Pi",
+  "suite": "ops10",
+  "difficulty": "easy",
+  "repeat": 1,
+  "state": "submitted",
+  "submitted": 1,
+  "score": 0,
+  "category": "原始场景不符",
+  "artifact_sha256": "34ffc0e0eea31f2b4e213064899bb441f4f440076ea018d178b27be147af96d3",
+  "task_hash": "006beee8ddcbd40ca46f0297e57fafcfb0c6922e3710917a7412563a069fb7db",
+  "plan_id": "091d1ba3628baebda68ae8cde7fcb050325d5e45427394c3d070bf0f073c1049",
+  "trace_sha256": "1afe88c508c01cb81f943b9dea54624f4c810f88f6ebe8fc85e3bac5c0c5aeb8",
+  "metrics": {
+    "turns": 19,
+    "tools": 32,
+    "tools_failed": 3,
+    "elapsed_ms": 78919,
+    "http_requests": 19,
+    "input_tokens": 128543,
+    "output_tokens": 3871
+  },
+  "grading_detail": {
+    "score": 0,
+    "cases": 3,
+    "targets": 420,
+    "checkpoints": {
+      "template": "passed",
+      "scenarios": {
+        "base": {
+          "checked": 420,
+          "passed": 411,
+          "failures": [
+            {
+              "case": "base",
+              "sheet": "Summary",
+              "cell": "B4",
+              "actual": 0,
+              "expected": 24
+            },
+            {
+              "case": "base",
+              "sheet": "Summary",
+              "cell": "D4",
+              "actual": 0,
+              "expected": 1064
+            },
+            {
+              "case": "base",
+              "sheet": "Summary",
+              "cell": "B5",
+              "actual": 0,
+              "expected": 25
+            },
+            {
+              "case": "base",
+              "sheet": "Summary",
+              "cell": "C5",
+              "actual": 0,
+              "expected": 1
+            },
+            {
+              "case": "base",
+              "sheet": "Summary",
+              "cell": "D5",
+              "actual": 0,
+              "expected": 1080
+            },
+            {
+              "case": "base",
+              "sheet": "Summary",
+              "cell": "B6",
+              "actual": 0,
+              "expected": 24
+            },
+            {
+              "case": "base",
+              "sheet": "Summary",
+              "cell": "D6",
+              "actual": 0,
+              "expected": 1064
+            },
+            {
+              "case": "base",
+              "sheet": "Summary",
+              "cell": "B7",
+              "actual": 0,
+              "expected": 22
+            },
+            {
+              "case": "base",
+              "sheet": "Summary",
+              "cell": "D7",
+              "actual": 0,
+              "expected": 1032
+            }
+          ]
+        },
+        "observations": {
+          "checked": 420,
+          "passed": 415,
+          "failures": [
+            {
+              "case": "observations",
+              "sheet": "Summary",
+              "cell": "C4",
+              "actual": 0,
+              "expected": 34
+            },
+            {
+              "case": "observations",
+              "sheet": "Summary",
+              "cell": "D4",
+              "actual": 0,
+              "expected": 1224
+            },
+            {
+              "case": "observations",
+              "sheet": "Summary",
+              "cell": "D5",
+              "actual": 0,
+              "expected": 680
+            },
+            {
+              "case": "observations",
+              "sheet": "Summary",
+              "cell": "D6",
+              "actual": 0,
+              "expected": 680
+            },
+            {
+              "case": "observations",
+              "sheet": "Summary",
+              "cell": "D7",
+              "actual": 0,
+              "expected": 680
+            }
+          ]
+        },
+        "parameters": {
+          "checked": 420,
+          "passed": 409,
+          "failures": [
+            {
+              "case": "parameters",
+              "sheet": "Summary",
+              "cell": "B4",
+              "actual": 0,
+              "expected": 1
+            },
+            {
+              "case": "parameters",
+              "sheet": "Summary",
+              "cell": "C4",
+              "actual": 0,
+              "expected": 5
+            },
+            {
+              "case": "parameters",
+              "sheet": "Summary",
+              "cell": "D4",
+              "actual": 0,
+              "expected": 808
+            },
+            {
+              "case": "parameters",
+              "sheet": "Summary",
+              "cell": "B5",
+              "actual": 0,
+              "expected": 25
+            },
+            {
+              "case": "parameters",
+              "sheet": "Summary",
+              "cell": "C5",
+              "actual": 0,
+              "expected": 1
+            },
+            {
+              "case": "parameters",
+              "sheet": "Summary",
+              "cell": "D5",
+              "actual": 0,
+              "expected": 1082
+            },
+            {
+              "case": "parameters",
+              "sheet": "Summary",
+              "cell": "B6",
+              "actual": 0,
+              "expected": 34
+            },
+            {
+              "case": "parameters",
+              "sheet": "Summary",
+              "cell": "C6",
+              "actual": 0,
+              "expected": 1
+            },
+            {
+              "case": "parameters",
+              "sheet": "Summary",
+              "cell": "D6",
+              "actual": 0,
+              "expected": 1292
+            },
+            {
+              "case": "parameters",
+              "sheet": "Summary",
+              "cell": "B7",
+              "actual": 0,
+              "expected": 34
+            },
+            {
+              "case": "parameters",
+              "sheet": "Summary",
+              "cell": "D7",
+              "actual": 0,
+              "expected": 1394
+            }
+          ]
+        }
+      }
+    },
+    "case": "base",
+    "sheet": "Summary",
+    "cell": "B4",
+    "actual": 0,
+    "expected": 24
+  }
+}

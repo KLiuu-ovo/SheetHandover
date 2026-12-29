@@ -1,0 +1,50 @@
+{
+  "id": "ops-M03",
+  "model": "qwen4-max",
+  "harness": "Pi",
+  "suite": "ops10",
+  "difficulty": "medium",
+  "repeat": 1,
+  "state": "submitted",
+  "submitted": 1,
+  "score": 1,
+  "category": "通过",
+  "artifact_sha256": "7260153e1bc402b80ba00d9fbb3fdb2304373afe6db05364fd672684ad878c6f",
+  "task_hash": "e8316e0b7dd0c76d3cb33e133cacf4739b25b937e7762fb5d6b2d6fa97a0b8c2",
+  "plan_id": "091d1ba3628baebda68ae8cde7fcb050325d5e45427394c3d070bf0f073c1049",
+  "trace_sha256": "a06e47976464032186c578988a2864407f7255ceebd6a60918710ed81461c1a7",
+  "metrics": {
+    "turns": 14,
+    "tools": 26,
+    "tools_failed": 4,
+    "elapsed_ms": 79517,
+    "http_requests": 14,
+    "input_tokens": 104685,
+    "output_tokens": 4439
+  },
+  "grading_detail": {
+    "score": 1,
+    "cases": 3,
+    "targets": 600,
+    "checkpoints": {
+      "template": "passed",
+      "scenarios": {
+        "base": {
+          "checked": 600,
+          "passed": 600,
+          "failures": []
+        },
+        "observations": {
+          "checked": 600,
+          "passed": 600,
+          "failures": []
+        },
+        "parameters": {
+          "checked": 600,
+          "passed": 600,
+          "failures": []
+        }
+      }
+    }
+  }
+}

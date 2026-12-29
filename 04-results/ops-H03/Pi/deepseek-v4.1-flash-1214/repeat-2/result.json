@@ -1,0 +1,92 @@
+{
+  "id": "ops-H03",
+  "model": "deepseek-v4.1-flash-1214",
+  "harness": "Pi",
+  "suite": "ops10",
+  "difficulty": "hard",
+  "repeat": 2,
+  "state": "submitted",
+  "submitted": 1,
+  "score": 0,
+  "category": "原始场景不符",
+  "artifact_sha256": "0bff909b936ce0e21f5478776d8dbed817037c873fd74f6df022b6db5138b063",
+  "task_hash": "dc1f94fa5b3e2265c4d93dba4501bb39d629607909318c81f5bd53e43dec22d5",
+  "plan_id": "c84005453fd8c2755fe2fd1a3899d92f523e63a60b45067b52f3db853cac8765",
+  "trace_sha256": "47f0c6f3ad227ce2d82272d8a7bf028f312059ca6197e2d262cdd9bc21ec8cac",
+  "metrics": {
+    "turns": 24,
+    "tools": 28,
+    "tools_failed": 2,
+    "elapsed_ms": 63024,
+    "http_requests": 24,
+    "input_tokens": 324811,
+    "output_tokens": 3857
+  },
+  "grading_detail": {
+    "score": 0,
+    "cases": 4,
+    "targets": 865,
+    "checkpoints": {
+      "template": "passed",
+      "scenarios": {
+        "base": {
+          "checked": 865,
+          "passed": 864,
+          "failures": [
+            {
+              "case": "base",
+              "sheet": "Summary",
+              "cell": "D11",
+              "actual": 0,
+              "expected": -21797.27
+            }
+          ]
+        },
+        "observations": {
+          "checked": 865,
+          "passed": 864,
+          "failures": [
+            {
+              "case": "observations",
+              "sheet": "Summary",
+              "cell": "D11",
+              "actual": 0,
+              "expected": -14805
+            }
+          ]
+        },
+        "parameters": {
+          "checked": 865,
+          "passed": 864,
+          "failures": [
+            {
+              "case": "parameters",
+              "sheet": "Summary",
+              "cell": "D11",
+              "actual": 0,
+              "expected": 12669.969600000002
+            }
+          ]
+        },
+        "guarantee_reference": {
+          "checked": 865,
+          "passed": 864,
+          "failures": [
+            {
+              "case": "guarantee_reference",
+              "sheet": "Summary",
+              "cell": "D11",
+              "actual": 0,
+              "expected": 12669.969600000002
+            }
+          ]
+        }
+      }
+    },
+    "case": "base",
+    "sheet": "Summary",
+    "cell": "D11",
+    "actual": 0,
+    "expected": -21797.27
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "id": "AUD-PIDS-010",
+  "model": "deepseek-v4.1-flash-1214",
+  "harness": "Pi",
+  "suite": "audit10",
+  "difficulty": "hard",
+  "repeat": 3,
+  "state": "submitted",
+  "submitted": 1,
+  "score": 0,
+  "category": "变更场景失效",
+  "artifact_sha256": "a14e8f621c5c555cdfb76716e0430cd36e9d4bea022f8c02a6eac177bdd9f856",
+  "task_hash": "ae6b703a6537e5856eb3a7b2991e3ac1dbbab3c4340c07655dc5511eaccd2e9a",
+  "plan_id": "99a7fbe1429a6b912872f6e0988a4ab51d293b4269eebf7c30b6e2747ce7f315",
+  "trace_sha256": "954aa420db677dd910453474f645e4f50ec5b87718fab7eceeaa5168e7eb7164",
+  "metrics": {
+    "turns": 13,
+    "tools": 17,
+    "tools_failed": 1,
+    "elapsed_ms": 28482,
+    "http_requests": 13,
+    "input_tokens": 54552,
+    "output_tokens": 1603
+  },
+  "grading_detail": {
+    "score": 0,
+    "targets": 6,
+    "checkpoints": {
+      "preservation": "passed",
+      "scenarios": {
+        "base": {
+          "checked": 14,
+          "passed": 14,
+          "failures": []
+        },
+        "change-1": {
+          "checked": 14,
+          "passed": 9,
+          "failures": [
+            {
+              "sheet": "Cash Forecast",
+              "cell": "E6",
+              "actual": 1000,
+              "expected": 1400
+            },
+            {
+              "sheet": "Debt Schedule",
+              "cell": "D9",
+              "actual": 1200,
+              "expected": 1600
+            },
+            {
+              "sheet": "Debt Schedule",
+              "cell": "E10",
+              "actual": 1500,
+              "expected": 1900
+            },
+            {
+              "sheet": "Debt Schedule",
+              "cell": "E13",
+              "actual": 195.5,
+              "expected": 229.5
+            },
+            {
+              "sheet": "Cash Forecast",
+              "cell": "D11",
+              "actual": 1000,
+              "expected": 1400
+            }
+          ]
+        },
+        "change-2": {
+          "checked": 14,
+          "passed": 14,
+          "failures": []
+        }
+      }
+    },
+    "rule": "dynamic_recalculation",
+    "scenario": "change-1",
+    "first_failure": {
+      "sheet": "Cash Forecast",
+      "cell": "E6",
+      "actual": 1000,
+      "expected": 1400
+    }
+  }
+}

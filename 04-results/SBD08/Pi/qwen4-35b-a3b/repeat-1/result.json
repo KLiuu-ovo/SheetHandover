@@ -1,0 +1,4089 @@
+{
+  "id": "SBD08",
+  "model": "qwen4-35b-a3b",
+  "harness": "Pi",
+  "suite": "v5-r1",
+  "difficulty": "hard",
+  "repeat": 1,
+  "state": "submitted",
+  "submitted": 1,
+  "score": 0,
+  "category": "原始场景不符",
+  "artifact_sha256": "d23b632071649fd04ce578df7e8298adf84a4e8880d0e423f2deac32b7e1b3b4",
+  "task_hash": "a7245283395c87610af1f67873e88e91cfafce01b568aed77dc9631ffcd4f5b9",
+  "plan_id": "ef36c3f2c5b07833ab5d3325e28ce0605f55a8f84167ebb6cc8b66f71d8171d2",
+  "trace_sha256": "a587857943163f036a0b55889b22025eba4b1d8e65aa5d22848497221124e81e",
+  "metrics": {
+    "turns": 52,
+    "tools": 55,
+    "tools_failed": 9,
+    "elapsed_ms": 242512,
+    "http_requests": 52,
+    "input_tokens": 865510,
+    "output_tokens": 11132
+  },
+  "grading_detail": {
+    "artifact_sha256": "d23b632071649fd04ce578df7e8298adf84a4e8880d0e423f2deac32b7e1b3b4",
+    "scope_errors": [],
+    "worlds": {
+      "0": {
+        "checked": 910,
+        "failures": [
+          {
+            "rule": "result",
+            "sheet": "底稿核对",
+            "row": 2,
+            "column": 3,
+            "expected": 71.5827104777576,
+            "actual": 85.4945669217343
+          },
+          {
+            "rule": "result",
+            "sheet": "底稿核对",
+            "row": 3,
+            "column": 3,
+            "expected": 64.909545765315,
+            "actual": 84.7473185397369
+          },
+          {
+            "rule": "result",
+            "sheet": "底稿核对",
+            "row": 4,
+            "column": 3,
+            "expected": 76.1365819249267,
+            "actual": 83.908539379882
+          },
+          {
+            "rule": "result",
+            "sheet": "底稿核对",
+            "row": 5,
+            "column": 3,
+            "expected": 81.1916775587053,
+            "actual": 83.100017379316
+          },
+          {
+            "rule": "result",
+            "sheet": "底稿核对",
+            "row": 6,
+            "column": 3,
+            "expected": 80.4319222984689,
+            "actual": 82.1773934983029
+          },
+          {
+            "rule": "result",
+            "sheet": "底稿核对",
+            "row": 7,
+            "column": 3,
+            "expected": 79.8037686051665,
+            "actual": 81.262455795205
+          },
+          {
+            "rule": "result",
+            "sheet": "底稿核对",
+            "row": 8,
+            "column": 3,
+            "expected": 32.8195176275815,
+            "actual": 80.2108453642119
+          },
+          {
+            "rule": "result",
+            "sheet": "底稿核对",
+            "row": 9,
+            "column": 3,
+            "expected": 74.1027791411329,
+            "actual": 79.1443504111472
+          },
+          {
+            "rule": "result",
+            "sheet": "底稿核对",
+            "row": 10,
+            "column": 3,
+            "expected": 72.3723444979218,
+            "actual": 78.048864550711
+          },
+          {
+            "rule": "result",
+            "sheet": "底稿核对",
+            "row": 11,
+            "column": 3,
+            "expected": 70.4580698189732,
+            "actual": 76.7743868143798
+          },
+          {
+            "rule": "result",
+            "sheet": "底稿核对",
+            "row": 12,
+            "column": 3,
+            "expected": 68.4553115727469,
+            "actual": 75.4483480032494
+          },
+          {
+            "rule": "result",
+            "sheet": "底稿核对",
+            "row": 13,
+            "column": 3,
+            "expected": 65.1919617223401,
+            "actual": 72.4710444631626
+          },
+          {
+            "rule": "result",
+            "sheet": "底稿核对",
+            "row": 14,
+            "column": 4,
+            "expected": null,
+            "actual": 0
+          },
+          {
+            "rule": "result",
+            "sheet": "底稿核对",
+            "row": 15,
+            "column": 3,
+            "expected": null,
+            "actual": 67.0532178881659
+          },
+          {
+            "rule": "result",
+            "sheet": "底稿核对",
+            "row": 15,
+            "column": 4,
+            "expected": null,
+            "actual": 0
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 2,
+            "column": 7,
+            "expected": 71.5827104777576,
+            "actual": 85.4945669217343
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 2,
+            "column": 9,
+            "expected": 1.0672275811346092,
+            "actual": 1.27463963360796
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 3,
+            "column": 7,
+            "expected": 64.909545765315,
+            "actual": 84.7473185397369
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 3,
+            "column": 9,
+            "expected": 1.0064084644880664,
+            "actual": 1.31398883962971
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 4,
+            "column": 7,
+            "expected": 76.1365819249267,
+            "actual": 83.908539379882
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 4,
+            "column": 9,
+            "expected": 1.2075242169535991,
+            "actual": 1.33078726085075
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 5,
+            "column": 7,
+            "expected": 81.1916775587053,
+            "actual": 83.100017379316
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 5,
+            "column": 9,
+            "expected": 1.3210771140994821,
+            "actual": 1.35212788357165
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 5,
+            "column": 12,
+            "expected": 41.00427728902311,
+            "actual": 21.6413207656441
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 6,
+            "column": 7,
+            "expected": 80.4319222984689,
+            "actual": 82.1773934983029
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 6,
+            "column": 9,
+            "expected": 1.3706136473509405,
+            "actual": 1.40035764176491
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 6,
+            "column": 12,
+            "expected": 64.49852367732598,
+            "actual": 23.4942463883029
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 7,
+            "column": 7,
+            "expected": 79.8037686051665,
+            "actual": 81.262455795205
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 7,
+            "column": 9,
+            "expected": 1.4274226048327576,
+            "actual": 1.45351364169522
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 7,
+            "column": 12,
+            "expected": 89.85338186620285,
+            "actual": 25.3548581888769
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 8,
+            "column": 7,
+            "expected": 12.819517627581497,
+            "actual": 60.2108453642119
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 8,
+            "column": 9,
+            "expected": 0.26323625638996845,
+            "actual": 1.23637082050962
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 8,
+            "column": 12,
+            "expected": 52.858171059680245,
+            "actual": 28.5560628042305
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 8,
+            "column": 13,
+            "expected": "hold",
+            "actual": "release"
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 9,
+            "column": 7,
+            "expected": 74.1027791411329,
+            "actual": 79.1443504111472
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 9,
+            "column": 9,
+            "expected": 1.2429646059311954,
+            "actual": 1.32752951320643
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 9,
+            "column": 12,
+            "expected": 72.38475054836653,
+            "actual": 19.5265794886863
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 10,
+            "column": 7,
+            "expected": 72.3723444979218,
+            "actual": 78.048864550711
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 10,
+            "column": 9,
+            "expected": 1.2421153249112193,
+            "actual": 1.33954055824655
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 10,
+            "column": 12,
+            "expected": 92.1682165113138,
+            "actual": 19.7834659629473
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 11,
+            "column": 7,
+            "expected": 70.4580698189732,
+            "actual": 76.7743868143798
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 11,
+            "column": 9,
+            "expected": 1.2423230570003174,
+            "actual": 1.35369292930703
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 11,
+            "column": 12,
+            "expected": 112.22783060860382,
+            "actual": 20.05961409729
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 12,
+            "column": 7,
+            "expected": 68.4553115727469,
+            "actual": 75.4483480032494
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 12,
+            "column": 9,
+            "expected": 1.2454143369620347,
+            "actual": 1.37263934886181
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 12,
+            "column": 12,
+            "expected": 132.7102853014138,
+            "actual": 20.48245469281
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 13,
+            "column": 7,
+            "expected": 65.1919617223401,
+            "actual": 72.4710444631626
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 13,
+            "column": 9,
+            "expected": 1.254053081628682,
+            "actual": 1.39407580684498
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 13,
+            "column": 12,
+            "expected": 188.88200668346315,
+            "actual": 20.4860346757993
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 15,
+            "column": 7,
+            "expected": null,
+            "actual": 67.0532178881659
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 16,
+            "column": 7,
+            "expected": 71.5827104777576,
+            "actual": 85.4945669217343
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 16,
+            "column": 9,
+            "expected": 1.0672275811346092,
+            "actual": 1.27463963360796
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 17,
+            "column": 7,
+            "expected": 64.909545765315,
+            "actual": 84.7473185397369
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 17,
+            "column": 9,
+            "expected": 1.0064084644880664,
+            "actual": 1.31398883962971
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 18,
+            "column": 7,
+            "expected": 76.1365819249267,
+            "actual": 83.908539379882
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 18,
+            "column": 9,
+            "expected": 1.2075242169535991,
+            "actual": 1.33078726085075
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 19,
+            "column": 7,
+            "expected": 81.1916775587053,
+            "actual": 83.100017379316
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 19,
+            "column": 9,
+            "expected": 1.3210771140994821,
+            "actual": 1.35212788357165
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 19,
+            "column": 12,
+            "expected": 41.00427728902311,
+            "actual": 21.6413207656441
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 20,
+            "column": 7,
+            "expected": 74.4319222984689,
+            "actual": 76.1773934983029
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 20,
+            "column": 9,
+            "expected": 1.2683696421214126,
+            "actual": 1.29811363653538
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 20,
+            "column": 12,
+            "expected": 58.49852367732598,
+            "actual": 17.4942463883029
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 21,
+            "column": 7,
+            "expected": 79.8037686051665,
+            "actual": 81.262455795205
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 21,
+            "column": 9,
+            "expected": 1.4274226048327576,
+            "actual": 1.45351364169522
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 21,
+            "column": 12,
+            "expected": 83.85338186620285,
+            "actual": 25.3548581888769
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 22,
+            "column": 7,
+            "expected": 32.8195176275815,
+            "actual": 80.2108453642119
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 22,
+            "column": 9,
+            "expected": 0.673916695447378,
+            "actual": 1.64705125956703
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 22,
+            "column": 12,
+            "expected": 66.85817105968025,
+            "actual": 48.5560628042305
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 23,
+            "column": 7,
+            "expected": 60.1027791411329,
+            "actual": 65.1443504111472
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 23,
+            "column": 9,
+            "expected": 1.0081352960898655,
+            "actual": 1.0927002033651
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 23,
+            "column": 12,
+            "expected": 72.38475054836653,
+            "actual": 5.52657948868627
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 24,
+            "column": 7,
+            "expected": 72.3723444979218,
+            "actual": 78.048864550711
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 24,
+            "column": 9,
+            "expected": 1.2421153249112193,
+            "actual": 1.33954055824655
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 24,
+            "column": 12,
+            "expected": 92.1682165113138,
+            "actual": 19.7834659629473
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 25,
+            "column": 7,
+            "expected": 70.4580698189732,
+            "actual": 76.7743868143798
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 25,
+            "column": 9,
+            "expected": 1.2423230570003174,
+            "actual": 1.35369292930703
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 25,
+            "column": 12,
+            "expected": 112.22783060860382,
+            "actual": 20.05961409729
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 26,
+            "column": 7,
+            "expected": 68.4553115727469,
+            "actual": 75.4483480032494
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 26,
+            "column": 9,
+            "expected": 1.2454143369620347,
+            "actual": 1.37263934886181
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 26,
+            "column": 12,
+            "expected": 132.7102853014138,
+            "actual": 20.48245469281
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 27,
+            "column": 7,
+            "expected": 65.1919617223401,
+            "actual": 72.4710444631626
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 27,
+            "column": 9,
+            "expected": 1.254053081628682,
+            "actual": 1.39407580684498
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 27,
+            "column": 12,
+            "expected": 188.88200668346315,
+            "actual": 20.4860346757993
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 29,
+            "column": 7,
+            "expected": null,
+            "actual": 67.0532178881659
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 30,
+            "column": 7,
+            "expected": 71.5827104777576,
+            "actual": 85.4945669217343
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 30,
+            "column": 9,
+            "expected": 1.0672275811346092,
+            "actual": 1.27463963360796
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 31,
+            "column": 7,
+            "expected": 64.909545765315,
+            "actual": 84.7473185397369
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 31,
+            "column": 9,
+            "expected": 1.0064084644880664,
+            "actual": 1.31398883962971
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 32,
+            "column": 7,
+            "expected": 76.1365819249267,
+            "actual": 83.908539379882
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 32,
+            "column": 9,
+            "expected": 1.2075242169535991,
+            "actual": 1.33078726085075
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 33,
+            "column": 7,
+            "expected": 81.1916775587053,
+            "actual": 83.100017379316
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 33,
+            "column": 9,
+            "expected": 1.3210771140994821,
+            "actual": 1.35212788357165
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 33,
+            "column": 12,
+            "expected": 41.00427728902311,
+            "actual": 21.6413207656441
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 34,
+            "column": 7,
+            "expected": 80.4319222984689,
+            "actual": 82.1773934983029
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 34,
+            "column": 9,
+            "expected": 1.3706136473509405,
+            "actual": 1.40035764176491
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 34,
+            "column": 12,
+            "expected": 64.49852367732598,
+            "actual": 23.4942463883029
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 35,
+            "column": 7,
+            "expected": 79.8037686051665,
+            "actual": 81.262455795205
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 35,
+            "column": 9,
+            "expected": 1.4274226048327576,
+            "actual": 1.45351364169522
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 35,
+            "column": 12,
+            "expected": 89.85338186620285,
+            "actual": 25.3548581888769
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 36,
+            "column": 7,
+            "expected": 11.819517627581497,
+            "actual": 59.2108453642119
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 36,
+            "column": 9,
+            "expected": 0.24270223443709799,
+            "actual": 1.21583679855675
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 36,
+            "column": 12,
+            "expected": 51.858171059680245,
+            "actual": 27.5560628042305
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 36,
+            "column": 13,
+            "expected": "hold",
+            "actual": "release"
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 37,
+            "column": 6,
+            "expected": 117.38475054836653,
+            "actual": 118.384750548367
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 37,
+            "column": 7,
+            "expected": 75.1027791411329,
+            "actual": 80.1443504111472
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 37,
+            "column": 9,
+            "expected": 1.259738128062719,
+            "actual": 1.34430303533796
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 37,
+            "column": 12,
+            "expected": 72.38475054836653,
+            "actual": 20.5265794886863
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 38,
+            "column": 7,
+            "expected": 72.3723444979218,
+            "actual": 78.048864550711
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 38,
+            "column": 9,
+            "expected": 1.2421153249112193,
+            "actual": 1.33954055824655
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 38,
+            "column": 12,
+            "expected": 92.1682165113138,
+            "actual": 19.7834659629473
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 39,
+            "column": 7,
+            "expected": 70.4580698189732,
+            "actual": 76.7743868143798
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 39,
+            "column": 9,
+            "expected": 1.2423230570003174,
+            "actual": 1.35369292930703
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 39,
+            "column": 12,
+            "expected": 112.22783060860382,
+            "actual": 20.05961409729
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 40,
+            "column": 7,
+            "expected": 68.4553115727469,
+            "actual": 75.4483480032494
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 40,
+            "column": 9,
+            "expected": 1.2454143369620347,
+            "actual": 1.37263934886181
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 40,
+            "column": 12,
+            "expected": 132.7102853014138,
+            "actual": 20.48245469281
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 41,
+            "column": 7,
+            "expected": 65.1919617223401,
+            "actual": 72.4710444631626
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 41,
+            "column": 9,
+            "expected": 1.254053081628682,
+            "actual": 1.39407580684498
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 41,
+            "column": 12,
+            "expected": 188.88200668346315,
+            "actual": 20.4860346757993
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 43,
+            "column": 7,
+            "expected": null,
+            "actual": 67.0532178881659
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 44,
+            "column": 7,
+            "expected": 71.5827104777576,
+            "actual": 85.4945669217343
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 44,
+            "column": 9,
+            "expected": 1.0672275811346092,
+            "actual": 1.27463963360796
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 45,
+            "column": 7,
+            "expected": 64.909545765315,
+            "actual": 84.7473185397369
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 45,
+            "column": 9,
+            "expected": 1.0064084644880664,
+            "actual": 1.31398883962971
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 46,
+            "column": 7,
+            "expected": 76.1365819249267,
+            "actual": 83.908539379882
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 46,
+            "column": 9,
+            "expected": 1.2075242169535991,
+            "actual": 1.33078726085075
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 47,
+            "column": 7,
+            "expected": 81.1916775587053,
+            "actual": 83.100017379316
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 47,
+            "column": 9,
+            "expected": 1.3210771140994821,
+            "actual": 1.35212788357165
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 47,
+            "column": 12,
+            "expected": 41.00427728902311,
+            "actual": 21.6413207656441
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 48,
+            "column": 7,
+            "expected": 74.4319222984689,
+            "actual": 76.1773934983029
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 48,
+            "column": 9,
+            "expected": 1.2683696421214126,
+            "actual": 1.29811363653538
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 48,
+            "column": 12,
+            "expected": 58.49852367732598,
+            "actual": 17.4942463883029
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 49,
+            "column": 7,
+            "expected": 79.8037686051665,
+            "actual": 81.262455795205
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 49,
+            "column": 9,
+            "expected": 1.4274226048327576,
+            "actual": 1.45351364169522
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 49,
+            "column": 12,
+            "expected": 83.85338186620285,
+            "actual": 25.3548581888769
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 50,
+            "column": 7,
+            "expected": 31.819517627581497,
+            "actual": 79.2108453642119
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 50,
+            "column": 9,
+            "expected": 0.6533826734945074,
+            "actual": 1.62651723761416
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 50,
+            "column": 12,
+            "expected": 65.85817105968025,
+            "actual": 47.5560628042305
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 51,
+            "column": 6,
+            "expected": 117.38475054836653,
+            "actual": 118.384750548367
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 51,
+            "column": 7,
+            "expected": 61.1027791411329,
+            "actual": 66.1443504111472
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 51,
+            "column": 9,
+            "expected": 1.024908818221389,
+            "actual": 1.10947372549663
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 51,
+            "column": 12,
+            "expected": 72.38475054836653,
+            "actual": 6.52657948868627
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 52,
+            "column": 7,
+            "expected": 72.3723444979218,
+            "actual": 78.048864550711
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 52,
+            "column": 9,
+            "expected": 1.2421153249112193,
+            "actual": 1.33954055824655
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 52,
+            "column": 12,
+            "expected": 92.1682165113138,
+            "actual": 19.7834659629473
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 53,
+            "column": 7,
+            "expected": 70.4580698189732,
+            "actual": 76.7743868143798
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 53,
+            "column": 9,
+            "expected": 1.2423230570003174,
+            "actual": 1.35369292930703
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 53,
+            "column": 12,
+            "expected": 112.22783060860382,
+            "actual": 20.05961409729
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 54,
+            "column": 7,
+            "expected": 68.4553115727469,
+            "actual": 75.4483480032494
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 54,
+            "column": 9,
+            "expected": 1.2454143369620347,
+            "actual": 1.37263934886181
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 54,
+            "column": 12,
+            "expected": 132.7102853014138,
+            "actual": 20.48245469281
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 55,
+            "column": 7,
+            "expected": 65.1919617223401,
+            "actual": 72.4710444631626
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 55,
+            "column": 9,
+            "expected": 1.254053081628682,
+            "actual": 1.39407580684498
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 55,
+            "column": 12,
+            "expected": 188.88200668346315,
+            "actual": 20.4860346757993
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 57,
+            "column": 7,
+            "expected": null,
+            "actual": 67.0532178881659
+          },
+          {
+            "rule": "result",
+            "sheet": "方案审批",
+            "row": 2,
+            "column": 4,
+            "expected": 0.24270223443709799,
+            "actual": 1.21583679855675
+          },
+          {
+            "rule": "result",
+            "sheet": "方案审批",
+            "row": 2,
+            "column": 5,
+            "expected": 0.16473506760006984,
+            "actual": 20
+          },
+          {
+            "rule": "result",
+            "sheet": "方案审批",
+            "row": 2,
+            "column": 6,
+            "expected": "hold",
+            "actual": "release"
+          },
+          {
+            "rule": "result",
+            "sheet": "方案审批",
+            "row": 3,
+            "column": 4,
+            "expected": 0.6533826734945074,
+            "actual": 1.10947372549663
+          },
+          {
+            "rule": "result",
+            "sheet": "方案审批",
+            "row": 3,
+            "column": 5,
+            "expected": 20.692868883817134,
+            "actual": 20
+          },
+          {
+            "rule": "result",
+            "sheet": "方案审批",
+            "row": 5,
+            "column": 2,
+            "expected": "B",
+            "actual": "A"
+          },
+          {
+            "rule": "result",
+            "sheet": "审批输入",
+            "row": 9,
+            "column": 2,
+            "expected": 2032,
+            "actual": "FY2032"
+          },
+          {
+            "rule": "result",
+            "sheet": "审批输入",
+            "row": 10,
+            "column": 2,
+            "expected": 2030,
+            "actual": "FY2030"
+          },
+          {
+            "rule": "result",
+            "sheet": "审批输入",
+            "row": 11,
+            "column": 2,
+            "expected": 2033,
+            "actual": "FY2033"
+          }
+        ],
+        "decisions": 59,
+        "decision_errors": 4,
+        "validity_equivalences": {
+          "supported_no_debt_funds": 5
+        },
+        "checkpoints": {
+          "values": {
+            "checked": 822,
+            "passed": 662
+          },
+          "actions": {
+            "checked": 59,
+            "passed": 55
+          },
+          "identifiers": {
+            "checked": 0,
+            "passed": 0
+          },
+          "headers": {
+            "checked": 29,
+            "passed": 29
+          }
+        }
+      },
+      "1": {
+        "checked": 910,
+        "failures": [
+          {
+            "rule": "result",
+            "sheet": "底稿核对",
+            "row": 2,
+            "column": 3,
+            "expected": 71.5827104777576,
+            "actual": 85.4945669217343
+          },
+          {
+            "rule": "result",
+            "sheet": "底稿核对",
+            "row": 3,
+            "column": 3,
+            "expected": 64.909545765315,
+            "actual": 84.7473185397369
+          },
+          {
+            "rule": "result",
+            "sheet": "底稿核对",
+            "row": 4,
+            "column": 3,
+            "expected": 76.1365819249267,
+            "actual": 83.908539379882
+          },
+          {
+            "rule": "result",
+            "sheet": "底稿核对",
+            "row": 5,
+            "column": 3,
+            "expected": 81.1916775587053,
+            "actual": 83.100017379316
+          },
+          {
+            "rule": "result",
+            "sheet": "底稿核对",
+            "row": 6,
+            "column": 3,
+            "expected": 80.4319222984689,
+            "actual": 82.1773934983029
+          },
+          {
+            "rule": "result",
+            "sheet": "底稿核对",
+            "row": 7,
+            "column": 3,
+            "expected": 79.8037686051665,
+            "actual": 81.262455795205
+          },
+          {
+            "rule": "result",
+            "sheet": "底稿核对",
+            "row": 8,
+            "column": 3,
+            "expected": 32.8195176275815,
+            "actual": 80.2108453642119
+          },
+          {
+            "rule": "result",
+            "sheet": "底稿核对",
+            "row": 9,
+            "column": 3,
+            "expected": 74.1027791411329,
+            "actual": 79.1443504111472
+          },
+          {
+            "rule": "result",
+            "sheet": "底稿核对",
+            "row": 10,
+            "column": 3,
+            "expected": 72.3723444979218,
+            "actual": 78.048864550711
+          },
+          {
+            "rule": "result",
+            "sheet": "底稿核对",
+            "row": 11,
+            "column": 3,
+            "expected": 70.4580698189732,
+            "actual": 76.7743868143798
+          },
+          {
+            "rule": "result",
+            "sheet": "底稿核对",
+            "row": 12,
+            "column": 3,
+            "expected": 68.4553115727469,
+            "actual": 75.4483480032494
+          },
+          {
+            "rule": "result",
+            "sheet": "底稿核对",
+            "row": 13,
+            "column": 3,
+            "expected": 65.1919617223401,
+            "actual": 72.4710444631626
+          },
+          {
+            "rule": "result",
+            "sheet": "底稿核对",
+            "row": 14,
+            "column": 4,
+            "expected": null,
+            "actual": 0
+          },
+          {
+            "rule": "result",
+            "sheet": "底稿核对",
+            "row": 15,
+            "column": 3,
+            "expected": null,
+            "actual": 67.0532178881659
+          },
+          {
+            "rule": "result",
+            "sheet": "底稿核对",
+            "row": 15,
+            "column": 4,
+            "expected": null,
+            "actual": 0
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 2,
+            "column": 7,
+            "expected": 71.5827104777576,
+            "actual": 85.4945669217343
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 2,
+            "column": 9,
+            "expected": 1.0672275811346092,
+            "actual": 1.27463963360796
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 3,
+            "column": 7,
+            "expected": 64.909545765315,
+            "actual": 84.7473185397369
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 3,
+            "column": 9,
+            "expected": 1.0064084644880664,
+            "actual": 1.31398883962971
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 4,
+            "column": 7,
+            "expected": 76.1365819249267,
+            "actual": 83.908539379882
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 4,
+            "column": 9,
+            "expected": 1.2075242169535991,
+            "actual": 1.33078726085075
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 5,
+            "column": 7,
+            "expected": 81.1916775587053,
+            "actual": 83.100017379316
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 5,
+            "column": 9,
+            "expected": 1.3210771140994821,
+            "actual": 1.35212788357165
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 5,
+            "column": 12,
+            "expected": 41.00427728902311,
+            "actual": 21.6413207656441
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 6,
+            "column": 7,
+            "expected": 80.4319222984689,
+            "actual": 82.1773934983029
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 6,
+            "column": 9,
+            "expected": 1.3706136473509405,
+            "actual": 1.40035764176491
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 6,
+            "column": 12,
+            "expected": 64.49852367732598,
+            "actual": 23.4942463883029
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 7,
+            "column": 7,
+            "expected": 79.8037686051665,
+            "actual": 81.262455795205
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 7,
+            "column": 9,
+            "expected": 1.4274226048327576,
+            "actual": 1.45351364169522
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 7,
+            "column": 12,
+            "expected": 89.85338186620285,
+            "actual": 25.3548581888769
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 8,
+            "column": 7,
+            "expected": 32.719517627581496,
+            "actual": 80.1108453642119
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 8,
+            "column": 9,
+            "expected": 0.6718632932520908,
+            "actual": 1.64499785737174
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 8,
+            "column": 12,
+            "expected": 72.75817105968025,
+            "actual": 48.4560628042305
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 9,
+            "column": 7,
+            "expected": 74.1027791411329,
+            "actual": 79.1443504111472
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 9,
+            "column": 9,
+            "expected": 1.2429646059311954,
+            "actual": 1.32752951320643
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 9,
+            "column": 12,
+            "expected": 92.28475054836653,
+            "actual": 19.5265794886863
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 10,
+            "column": 7,
+            "expected": 72.3723444979218,
+            "actual": 78.048864550711
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 10,
+            "column": 9,
+            "expected": 1.2421153249112193,
+            "actual": 1.33954055824655
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 10,
+            "column": 12,
+            "expected": 112.0682165113138,
+            "actual": 19.7834659629473
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 11,
+            "column": 7,
+            "expected": 70.4580698189732,
+            "actual": 76.7743868143798
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 11,
+            "column": 9,
+            "expected": 1.2423230570003174,
+            "actual": 1.35369292930703
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 11,
+            "column": 12,
+            "expected": 132.12783060860383,
+            "actual": 20.05961409729
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 12,
+            "column": 7,
+            "expected": 68.4553115727469,
+            "actual": 75.4483480032494
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 12,
+            "column": 9,
+            "expected": 1.2454143369620347,
+            "actual": 1.37263934886181
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 12,
+            "column": 12,
+            "expected": 152.6102853014138,
+            "actual": 20.48245469281
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 13,
+            "column": 7,
+            "expected": 65.1919617223401,
+            "actual": 72.4710444631626
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 13,
+            "column": 9,
+            "expected": 1.254053081628682,
+            "actual": 1.39407580684498
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 13,
+            "column": 12,
+            "expected": 208.78200668346315,
+            "actual": 20.4860346757993
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 15,
+            "column": 7,
+            "expected": null,
+            "actual": 67.0532178881659
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 16,
+            "column": 7,
+            "expected": 71.5827104777576,
+            "actual": 85.4945669217343
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 16,
+            "column": 9,
+            "expected": 1.0672275811346092,
+            "actual": 1.27463963360796
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 17,
+            "column": 7,
+            "expected": 64.909545765315,
+            "actual": 84.7473185397369
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 17,
+            "column": 9,
+            "expected": 1.0064084644880664,
+            "actual": 1.31398883962971
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 18,
+            "column": 7,
+            "expected": 76.1365819249267,
+            "actual": 83.908539379882
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 18,
+            "column": 9,
+            "expected": 1.2075242169535991,
+            "actual": 1.33078726085075
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 19,
+            "column": 7,
+            "expected": 81.1916775587053,
+            "actual": 83.100017379316
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 19,
+            "column": 9,
+            "expected": 1.3210771140994821,
+            "actual": 1.35212788357165
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 19,
+            "column": 12,
+            "expected": 41.00427728902311,
+            "actual": 21.6413207656441
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 20,
+            "column": 7,
+            "expected": 80.4019222984689,
+            "actual": 82.1473934983029
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 20,
+            "column": 9,
+            "expected": 1.3701024273247928,
+            "actual": 1.39984642173876
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 20,
+            "column": 12,
+            "expected": 64.46852367732598,
+            "actual": 23.4642463883029
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 21,
+            "column": 7,
+            "expected": 79.8037686051665,
+            "actual": 81.262455795205
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 21,
+            "column": 9,
+            "expected": 1.4274226048327576,
+            "actual": 1.45351364169522
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 21,
+            "column": 12,
+            "expected": 89.82338186620285,
+            "actual": 25.3548581888769
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 22,
+            "column": 7,
+            "expected": 32.8195176275815,
+            "actual": 80.2108453642119
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 22,
+            "column": 9,
+            "expected": 0.673916695447378,
+            "actual": 1.64705125956703
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 22,
+            "column": 12,
+            "expected": 72.82817105968024,
+            "actual": 48.5560628042305
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 23,
+            "column": 7,
+            "expected": 74.0327791411329,
+            "actual": 79.0743504111472
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 23,
+            "column": 9,
+            "expected": 1.2417904593819888,
+            "actual": 1.32635536665723
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 23,
+            "column": 12,
+            "expected": 92.28475054836653,
+            "actual": 19.4565794886863
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 24,
+            "column": 7,
+            "expected": 72.3723444979218,
+            "actual": 78.048864550711
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 24,
+            "column": 9,
+            "expected": 1.2421153249112193,
+            "actual": 1.33954055824655
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 24,
+            "column": 12,
+            "expected": 112.0682165113138,
+            "actual": 19.7834659629473
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 25,
+            "column": 7,
+            "expected": 70.4580698189732,
+            "actual": 76.7743868143798
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 25,
+            "column": 9,
+            "expected": 1.2423230570003174,
+            "actual": 1.35369292930703
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 25,
+            "column": 12,
+            "expected": 132.12783060860383,
+            "actual": 20.05961409729
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 26,
+            "column": 7,
+            "expected": 68.4553115727469,
+            "actual": 75.4483480032494
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 26,
+            "column": 9,
+            "expected": 1.2454143369620347,
+            "actual": 1.37263934886181
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 26,
+            "column": 12,
+            "expected": 152.6102853014138,
+            "actual": 20.48245469281
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 27,
+            "column": 7,
+            "expected": 65.1919617223401,
+            "actual": 72.4710444631626
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 27,
+            "column": 9,
+            "expected": 1.254053081628682,
+            "actual": 1.39407580684498
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 27,
+            "column": 12,
+            "expected": 208.78200668346315,
+            "actual": 20.4860346757993
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 29,
+            "column": 7,
+            "expected": null,
+            "actual": 67.0532178881659
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 30,
+            "column": 7,
+            "expected": 71.5827104777576,
+            "actual": 85.4945669217343
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 30,
+            "column": 9,
+            "expected": 1.0672275811346092,
+            "actual": 1.27463963360796
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 31,
+            "column": 7,
+            "expected": 64.909545765315,
+            "actual": 84.7473185397369
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 31,
+            "column": 9,
+            "expected": 1.0064084644880664,
+            "actual": 1.31398883962971
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 32,
+            "column": 7,
+            "expected": 76.1365819249267,
+            "actual": 83.908539379882
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 32,
+            "column": 9,
+            "expected": 1.2075242169535991,
+            "actual": 1.33078726085075
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 33,
+            "column": 7,
+            "expected": 81.1916775587053,
+            "actual": 83.100017379316
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 33,
+            "column": 9,
+            "expected": 1.3210771140994821,
+            "actual": 1.35212788357165
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 33,
+            "column": 12,
+            "expected": 41.00427728902311,
+            "actual": 21.6413207656441
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 34,
+            "column": 7,
+            "expected": 80.4319222984689,
+            "actual": 82.1773934983029
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 34,
+            "column": 9,
+            "expected": 1.3706136473509405,
+            "actual": 1.40035764176491
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 34,
+            "column": 12,
+            "expected": 64.49852367732598,
+            "actual": 23.4942463883029
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 35,
+            "column": 7,
+            "expected": 79.8037686051665,
+            "actual": 81.262455795205
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 35,
+            "column": 9,
+            "expected": 1.4274226048327576,
+            "actual": 1.45351364169522
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 35,
+            "column": 12,
+            "expected": 89.85338186620285,
+            "actual": 25.3548581888769
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 36,
+            "column": 7,
+            "expected": 31.719517627581496,
+            "actual": 79.1108453642119
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 36,
+            "column": 9,
+            "expected": 0.6513292712992204,
+            "actual": 1.62446383541887
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 36,
+            "column": 12,
+            "expected": 71.75817105968025,
+            "actual": 47.4560628042305
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 37,
+            "column": 6,
+            "expected": 137.28475054836653,
+            "actual": 138.284750548367
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 37,
+            "column": 7,
+            "expected": 75.1027791411329,
+            "actual": 80.1443504111472
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 37,
+            "column": 9,
+            "expected": 1.259738128062719,
+            "actual": 1.34430303533796
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 37,
+            "column": 12,
+            "expected": 92.28475054836653,
+            "actual": 20.5265794886863
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 38,
+            "column": 7,
+            "expected": 72.3723444979218,
+            "actual": 78.048864550711
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 38,
+            "column": 9,
+            "expected": 1.2421153249112193,
+            "actual": 1.33954055824655
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 38,
+            "column": 12,
+            "expected": 112.0682165113138,
+            "actual": 19.7834659629473
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 39,
+            "column": 7,
+            "expected": 70.4580698189732,
+            "actual": 76.7743868143798
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 39,
+            "column": 9,
+            "expected": 1.2423230570003174,
+            "actual": 1.35369292930703
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 39,
+            "column": 12,
+            "expected": 132.12783060860383,
+            "actual": 20.05961409729
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 40,
+            "column": 7,
+            "expected": 68.4553115727469,
+            "actual": 75.4483480032494
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 40,
+            "column": 9,
+            "expected": 1.2454143369620347,
+            "actual": 1.37263934886181
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 40,
+            "column": 12,
+            "expected": 152.6102853014138,
+            "actual": 20.48245469281
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 41,
+            "column": 7,
+            "expected": 65.1919617223401,
+            "actual": 72.4710444631626
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 41,
+            "column": 9,
+            "expected": 1.254053081628682,
+            "actual": 1.39407580684498
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 41,
+            "column": 12,
+            "expected": 208.78200668346315,
+            "actual": 20.4860346757993
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 43,
+            "column": 7,
+            "expected": null,
+            "actual": 67.0532178881659
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 44,
+            "column": 7,
+            "expected": 71.5827104777576,
+            "actual": 85.4945669217343
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 44,
+            "column": 9,
+            "expected": 1.0672275811346092,
+            "actual": 1.27463963360796
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 45,
+            "column": 7,
+            "expected": 64.909545765315,
+            "actual": 84.7473185397369
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 45,
+            "column": 9,
+            "expected": 1.0064084644880664,
+            "actual": 1.31398883962971
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 46,
+            "column": 7,
+            "expected": 76.1365819249267,
+            "actual": 83.908539379882
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 46,
+            "column": 9,
+            "expected": 1.2075242169535991,
+            "actual": 1.33078726085075
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 47,
+            "column": 7,
+            "expected": 81.1916775587053,
+            "actual": 83.100017379316
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 47,
+            "column": 9,
+            "expected": 1.3210771140994821,
+            "actual": 1.35212788357165
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 47,
+            "column": 12,
+            "expected": 41.00427728902311,
+            "actual": 21.6413207656441
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 48,
+            "column": 7,
+            "expected": 80.4019222984689,
+            "actual": 82.1473934983029
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 48,
+            "column": 9,
+            "expected": 1.3701024273247928,
+            "actual": 1.39984642173876
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 48,
+            "column": 12,
+            "expected": 64.46852367732598,
+            "actual": 23.4642463883029
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 49,
+            "column": 7,
+            "expected": 79.8037686051665,
+            "actual": 81.262455795205
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 49,
+            "column": 9,
+            "expected": 1.4274226048327576,
+            "actual": 1.45351364169522
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 49,
+            "column": 12,
+            "expected": 89.82338186620285,
+            "actual": 25.3548581888769
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 50,
+            "column": 7,
+            "expected": 31.819517627581497,
+            "actual": 79.2108453642119
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 50,
+            "column": 9,
+            "expected": 0.6533826734945074,
+            "actual": 1.62651723761416
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 50,
+            "column": 12,
+            "expected": 71.82817105968024,
+            "actual": 47.5560628042305
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 51,
+            "column": 6,
+            "expected": 137.28475054836653,
+            "actual": 138.284750548367
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 51,
+            "column": 7,
+            "expected": 75.0327791411329,
+            "actual": 80.0743504111472
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 51,
+            "column": 9,
+            "expected": 1.2585639815135123,
+            "actual": 1.34312888878875
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 51,
+            "column": 12,
+            "expected": 92.28475054836653,
+            "actual": 20.4565794886863
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 52,
+            "column": 7,
+            "expected": 72.3723444979218,
+            "actual": 78.048864550711
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 52,
+            "column": 9,
+            "expected": 1.2421153249112193,
+            "actual": 1.33954055824655
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 52,
+            "column": 12,
+            "expected": 112.0682165113138,
+            "actual": 19.7834659629473
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 53,
+            "column": 7,
+            "expected": 70.4580698189732,
+            "actual": 76.7743868143798
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 53,
+            "column": 9,
+            "expected": 1.2423230570003174,
+            "actual": 1.35369292930703
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 53,
+            "column": 12,
+            "expected": 132.12783060860383,
+            "actual": 20.05961409729
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 54,
+            "column": 7,
+            "expected": 68.4553115727469,
+            "actual": 75.4483480032494
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 54,
+            "column": 9,
+            "expected": 1.2454143369620347,
+            "actual": 1.37263934886181
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 54,
+            "column": 12,
+            "expected": 152.6102853014138,
+            "actual": 20.48245469281
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 55,
+            "column": 7,
+            "expected": 65.1919617223401,
+            "actual": 72.4710444631626
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 55,
+            "column": 9,
+            "expected": 1.254053081628682,
+            "actual": 1.39407580684498
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 55,
+            "column": 12,
+            "expected": 208.78200668346315,
+            "actual": 20.4860346757993
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 57,
+            "column": 7,
+            "expected": null,
+            "actual": 67.0532178881659
+          },
+          {
+            "rule": "result",
+            "sheet": "方案审批",
+            "row": 2,
+            "column": 4,
+            "expected": 0.6513292712992204,
+            "actual": 1.27463963360796
+          },
+          {
+            "rule": "result",
+            "sheet": "方案审批",
+            "row": 2,
+            "column": 5,
+            "expected": 0.16473506760006984,
+            "actual": 0.1
+          },
+          {
+            "rule": "result",
+            "sheet": "方案审批",
+            "row": 3,
+            "column": 4,
+            "expected": 0.6533826734945074,
+            "actual": 1.27463963360796
+          },
+          {
+            "rule": "result",
+            "sheet": "方案审批",
+            "row": 3,
+            "column": 5,
+            "expected": 20.692868883817134,
+            "actual": 0.1
+          },
+          {
+            "rule": "result",
+            "sheet": "审批输入",
+            "row": 9,
+            "column": 2,
+            "expected": 2032,
+            "actual": "FY2032"
+          },
+          {
+            "rule": "result",
+            "sheet": "审批输入",
+            "row": 10,
+            "column": 2,
+            "expected": 2030,
+            "actual": "FY2030"
+          },
+          {
+            "rule": "result",
+            "sheet": "审批输入",
+            "row": 11,
+            "column": 2,
+            "expected": 2033,
+            "actual": "FY2033"
+          }
+        ],
+        "decisions": 59,
+        "decision_errors": 0,
+        "validity_equivalences": {
+          "supported_no_debt_funds": 5
+        },
+        "checkpoints": {
+          "values": {
+            "checked": 822,
+            "passed": 662
+          },
+          "actions": {
+            "checked": 59,
+            "passed": 59
+          },
+          "identifiers": {
+            "checked": 0,
+            "passed": 0
+          },
+          "headers": {
+            "checked": 29,
+            "passed": 29
+          }
+        }
+      },
+      "2": {
+        "checked": 910,
+        "failures": [
+          {
+            "rule": "result",
+            "sheet": "底稿核对",
+            "row": 2,
+            "column": 3,
+            "expected": 71.5827104777576,
+            "actual": 85.4945669217343
+          },
+          {
+            "rule": "result",
+            "sheet": "底稿核对",
+            "row": 3,
+            "column": 3,
+            "expected": 64.909545765315,
+            "actual": 84.7473185397369
+          },
+          {
+            "rule": "result",
+            "sheet": "底稿核对",
+            "row": 4,
+            "column": 3,
+            "expected": 76.1365819249267,
+            "actual": 83.908539379882
+          },
+          {
+            "rule": "result",
+            "sheet": "底稿核对",
+            "row": 5,
+            "column": 3,
+            "expected": 81.1916775587053,
+            "actual": 83.100017379316
+          },
+          {
+            "rule": "result",
+            "sheet": "底稿核对",
+            "row": 6,
+            "column": 3,
+            "expected": 80.4319222984689,
+            "actual": 82.1773934983029
+          },
+          {
+            "rule": "result",
+            "sheet": "底稿核对",
+            "row": 7,
+            "column": 3,
+            "expected": 79.8037686051665,
+            "actual": 81.262455795205
+          },
+          {
+            "rule": "result",
+            "sheet": "底稿核对",
+            "row": 8,
+            "column": 3,
+            "expected": 32.8195176275815,
+            "actual": 80.2108453642119
+          },
+          {
+            "rule": "result",
+            "sheet": "底稿核对",
+            "row": 9,
+            "column": 3,
+            "expected": 74.1027791411329,
+            "actual": 79.1443504111472
+          },
+          {
+            "rule": "result",
+            "sheet": "底稿核对",
+            "row": 10,
+            "column": 3,
+            "expected": 72.3723444979218,
+            "actual": 78.048864550711
+          },
+          {
+            "rule": "result",
+            "sheet": "底稿核对",
+            "row": 11,
+            "column": 3,
+            "expected": 70.4580698189732,
+            "actual": 76.7743868143798
+          },
+          {
+            "rule": "result",
+            "sheet": "底稿核对",
+            "row": 12,
+            "column": 3,
+            "expected": 68.4553115727469,
+            "actual": 75.4483480032494
+          },
+          {
+            "rule": "result",
+            "sheet": "底稿核对",
+            "row": 13,
+            "column": 3,
+            "expected": 65.1919617223401,
+            "actual": 72.4710444631626
+          },
+          {
+            "rule": "result",
+            "sheet": "底稿核对",
+            "row": 14,
+            "column": 4,
+            "expected": null,
+            "actual": 0
+          },
+          {
+            "rule": "result",
+            "sheet": "底稿核对",
+            "row": 15,
+            "column": 3,
+            "expected": null,
+            "actual": 67.0532178881659
+          },
+          {
+            "rule": "result",
+            "sheet": "底稿核对",
+            "row": 15,
+            "column": 4,
+            "expected": null,
+            "actual": 0
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 2,
+            "column": 7,
+            "expected": 71.5827104777576,
+            "actual": 85.4945669217343
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 2,
+            "column": 9,
+            "expected": 1.0672275811346092,
+            "actual": 1.27463963360796
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 3,
+            "column": 7,
+            "expected": 64.909545765315,
+            "actual": 84.7473185397369
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 3,
+            "column": 9,
+            "expected": 0.998666411161834,
+            "actual": 1.30388064596337
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 3,
+            "column": 13,
+            "expected": "hold",
+            "actual": "release"
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 4,
+            "column": 7,
+            "expected": 76.1365819249267,
+            "actual": 83.908539379882
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 4,
+            "column": 9,
+            "expected": 1.2075242169535991,
+            "actual": 1.33078726085075
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 5,
+            "column": 7,
+            "expected": 81.1916775587053,
+            "actual": 83.100017379316
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 5,
+            "column": 9,
+            "expected": 1.3210771140994821,
+            "actual": 1.35212788357165
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 5,
+            "column": 12,
+            "expected": 38.50427728902309,
+            "actual": 21.6413207656441
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 6,
+            "column": 7,
+            "expected": 80.4319222984689,
+            "actual": 82.1773934983029
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 6,
+            "column": 9,
+            "expected": 1.3706136473509405,
+            "actual": 1.40035764176491
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 6,
+            "column": 12,
+            "expected": 61.998523677326006,
+            "actual": 23.4942463883029
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 7,
+            "column": 7,
+            "expected": 79.8037686051665,
+            "actual": 81.262455795205
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 7,
+            "column": 9,
+            "expected": 1.4274226048327576,
+            "actual": 1.45351364169522
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 7,
+            "column": 12,
+            "expected": 87.353381866203,
+            "actual": 25.3548581888769
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 8,
+            "column": 7,
+            "expected": 12.819517627581497,
+            "actual": 60.2108453642119
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 8,
+            "column": 9,
+            "expected": 0.26323625638996845,
+            "actual": 1.23637082050962
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 8,
+            "column": 12,
+            "expected": 50.358171059680004,
+            "actual": 28.5560628042305
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 8,
+            "column": 13,
+            "expected": "hold",
+            "actual": "release"
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 9,
+            "column": 7,
+            "expected": 74.1027791411329,
+            "actual": 79.1443504111472
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 9,
+            "column": 9,
+            "expected": 1.2429646059311954,
+            "actual": 1.32752951320643
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 9,
+            "column": 12,
+            "expected": 69.88475054836701,
+            "actual": 19.5265794886863
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 10,
+            "column": 7,
+            "expected": 72.3723444979218,
+            "actual": 78.048864550711
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 10,
+            "column": 9,
+            "expected": 1.2421153249112193,
+            "actual": 1.33954055824655
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 10,
+            "column": 12,
+            "expected": 89.668216511314,
+            "actual": 19.7834659629473
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 11,
+            "column": 7,
+            "expected": 70.4580698189732,
+            "actual": 76.7743868143798
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 11,
+            "column": 9,
+            "expected": 1.2423230570003174,
+            "actual": 1.35369292930703
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 11,
+            "column": 12,
+            "expected": 109.727830608604,
+            "actual": 20.05961409729
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 12,
+            "column": 7,
+            "expected": 68.4553115727469,
+            "actual": 75.4483480032494
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 12,
+            "column": 9,
+            "expected": 1.2454143369620347,
+            "actual": 1.37263934886181
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 12,
+            "column": 12,
+            "expected": 130.210285301414,
+            "actual": 20.48245469281
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 13,
+            "column": 7,
+            "expected": 65.1919617223401,
+            "actual": 72.4710444631626
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 13,
+            "column": 9,
+            "expected": 1.254053081628682,
+            "actual": 1.39407580684498
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 13,
+            "column": 12,
+            "expected": 186.382006683463,
+            "actual": 20.4860346757993
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 15,
+            "column": 7,
+            "expected": null,
+            "actual": 67.0532178881659
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 16,
+            "column": 7,
+            "expected": 71.5827104777576,
+            "actual": 85.4945669217343
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 16,
+            "column": 9,
+            "expected": 1.0672275811346092,
+            "actual": 1.27463963360796
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 17,
+            "column": 7,
+            "expected": 64.909545765315,
+            "actual": 84.7473185397369
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 17,
+            "column": 9,
+            "expected": 0.998666411161834,
+            "actual": 1.30388064596337
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 17,
+            "column": 13,
+            "expected": "hold",
+            "actual": "release"
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 18,
+            "column": 7,
+            "expected": 76.1365819249267,
+            "actual": 83.908539379882
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 18,
+            "column": 9,
+            "expected": 1.2075242169535991,
+            "actual": 1.33078726085075
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 19,
+            "column": 7,
+            "expected": 81.1916775587053,
+            "actual": 83.100017379316
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 19,
+            "column": 9,
+            "expected": 1.3210771140994821,
+            "actual": 1.35212788357165
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 19,
+            "column": 12,
+            "expected": 38.50427728902309,
+            "actual": 21.6413207656441
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 20,
+            "column": 7,
+            "expected": 74.4319222984689,
+            "actual": 76.1773934983029
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 20,
+            "column": 9,
+            "expected": 1.2683696421214126,
+            "actual": 1.29811363653538
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 20,
+            "column": 12,
+            "expected": 55.998523677326006,
+            "actual": 17.4942463883029
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 21,
+            "column": 7,
+            "expected": 79.8037686051665,
+            "actual": 81.262455795205
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 21,
+            "column": 9,
+            "expected": 1.4274226048327576,
+            "actual": 1.45351364169522
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 21,
+            "column": 12,
+            "expected": 81.353381866203,
+            "actual": 25.3548581888769
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 22,
+            "column": 7,
+            "expected": 32.8195176275815,
+            "actual": 80.2108453642119
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 22,
+            "column": 9,
+            "expected": 0.673916695447378,
+            "actual": 1.64705125956703
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 22,
+            "column": 12,
+            "expected": 64.35817105968,
+            "actual": 48.5560628042305
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 23,
+            "column": 7,
+            "expected": 60.1027791411329,
+            "actual": 65.1443504111472
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 23,
+            "column": 9,
+            "expected": 1.0081352960898655,
+            "actual": 1.0927002033651
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 23,
+            "column": 12,
+            "expected": 69.88475054836701,
+            "actual": 5.52657948868627
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 24,
+            "column": 7,
+            "expected": 72.3723444979218,
+            "actual": 78.048864550711
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 24,
+            "column": 9,
+            "expected": 1.2421153249112193,
+            "actual": 1.33954055824655
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 24,
+            "column": 12,
+            "expected": 89.668216511314,
+            "actual": 19.7834659629473
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 25,
+            "column": 7,
+            "expected": 70.4580698189732,
+            "actual": 76.7743868143798
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 25,
+            "column": 9,
+            "expected": 1.2423230570003174,
+            "actual": 1.35369292930703
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 25,
+            "column": 12,
+            "expected": 109.727830608604,
+            "actual": 20.05961409729
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 26,
+            "column": 7,
+            "expected": 68.4553115727469,
+            "actual": 75.4483480032494
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 26,
+            "column": 9,
+            "expected": 1.2454143369620347,
+            "actual": 1.37263934886181
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 26,
+            "column": 12,
+            "expected": 130.210285301414,
+            "actual": 20.48245469281
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 27,
+            "column": 7,
+            "expected": 65.1919617223401,
+            "actual": 72.4710444631626
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 27,
+            "column": 9,
+            "expected": 1.254053081628682,
+            "actual": 1.39407580684498
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 27,
+            "column": 12,
+            "expected": 186.382006683463,
+            "actual": 20.4860346757993
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 29,
+            "column": 7,
+            "expected": null,
+            "actual": 67.0532178881659
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 30,
+            "column": 7,
+            "expected": 71.5827104777576,
+            "actual": 85.4945669217343
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 30,
+            "column": 9,
+            "expected": 1.0672275811346092,
+            "actual": 1.27463963360796
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 31,
+            "column": 7,
+            "expected": 64.909545765315,
+            "actual": 84.7473185397369
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 31,
+            "column": 9,
+            "expected": 0.998666411161834,
+            "actual": 1.30388064596337
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 31,
+            "column": 13,
+            "expected": "hold",
+            "actual": "release"
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 32,
+            "column": 7,
+            "expected": 76.1365819249267,
+            "actual": 83.908539379882
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 32,
+            "column": 9,
+            "expected": 1.2075242169535991,
+            "actual": 1.33078726085075
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 33,
+            "column": 7,
+            "expected": 81.1916775587053,
+            "actual": 83.100017379316
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 33,
+            "column": 9,
+            "expected": 1.3210771140994821,
+            "actual": 1.35212788357165
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 33,
+            "column": 12,
+            "expected": 38.50427728902309,
+            "actual": 21.6413207656441
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 34,
+            "column": 7,
+            "expected": 80.4319222984689,
+            "actual": 82.1773934983029
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 34,
+            "column": 9,
+            "expected": 1.3706136473509405,
+            "actual": 1.40035764176491
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 34,
+            "column": 12,
+            "expected": 61.998523677326006,
+            "actual": 23.4942463883029
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 35,
+            "column": 7,
+            "expected": 79.8037686051665,
+            "actual": 81.262455795205
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 35,
+            "column": 9,
+            "expected": 1.4274226048327576,
+            "actual": 1.45351364169522
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 35,
+            "column": 12,
+            "expected": 87.353381866203,
+            "actual": 25.3548581888769
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 36,
+            "column": 7,
+            "expected": 11.819517627581497,
+            "actual": 59.2108453642119
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 36,
+            "column": 9,
+            "expected": 0.24270223443709799,
+            "actual": 1.21583679855675
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 36,
+            "column": 12,
+            "expected": 49.358171059680004,
+            "actual": 27.5560628042305
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 36,
+            "column": 13,
+            "expected": "hold",
+            "actual": "release"
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 37,
+            "column": 6,
+            "expected": 114.88475054836701,
+            "actual": 115.884750548367
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 37,
+            "column": 7,
+            "expected": 75.1027791411329,
+            "actual": 80.1443504111472
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 37,
+            "column": 9,
+            "expected": 1.259738128062719,
+            "actual": 1.34430303533796
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 37,
+            "column": 12,
+            "expected": 69.88475054836701,
+            "actual": 20.5265794886863
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 38,
+            "column": 7,
+            "expected": 72.3723444979218,
+            "actual": 78.048864550711
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 38,
+            "column": 9,
+            "expected": 1.2421153249112193,
+            "actual": 1.33954055824655
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 38,
+            "column": 12,
+            "expected": 89.668216511314,
+            "actual": 19.7834659629473
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 39,
+            "column": 7,
+            "expected": 70.4580698189732,
+            "actual": 76.7743868143798
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 39,
+            "column": 9,
+            "expected": 1.2423230570003174,
+            "actual": 1.35369292930703
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 39,
+            "column": 12,
+            "expected": 109.727830608604,
+            "actual": 20.05961409729
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 40,
+            "column": 7,
+            "expected": 68.4553115727469,
+            "actual": 75.4483480032494
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 40,
+            "column": 9,
+            "expected": 1.2454143369620347,
+            "actual": 1.37263934886181
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 40,
+            "column": 12,
+            "expected": 130.210285301414,
+            "actual": 20.48245469281
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 41,
+            "column": 7,
+            "expected": 65.1919617223401,
+            "actual": 72.4710444631626
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 41,
+            "column": 9,
+            "expected": 1.254053081628682,
+            "actual": 1.39407580684498
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 41,
+            "column": 12,
+            "expected": 186.382006683463,
+            "actual": 20.4860346757993
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 43,
+            "column": 7,
+            "expected": null,
+            "actual": 67.0532178881659
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 44,
+            "column": 7,
+            "expected": 71.5827104777576,
+            "actual": 85.4945669217343
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 44,
+            "column": 9,
+            "expected": 1.0672275811346092,
+            "actual": 1.27463963360796
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 45,
+            "column": 7,
+            "expected": 64.909545765315,
+            "actual": 84.7473185397369
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 45,
+            "column": 9,
+            "expected": 0.998666411161834,
+            "actual": 1.30388064596337
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 45,
+            "column": 13,
+            "expected": "hold",
+            "actual": "release"
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 46,
+            "column": 7,
+            "expected": 76.1365819249267,
+            "actual": 83.908539379882
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 46,
+            "column": 9,
+            "expected": 1.2075242169535991,
+            "actual": 1.33078726085075
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 47,
+            "column": 7,
+            "expected": 81.1916775587053,
+            "actual": 83.100017379316
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 47,
+            "column": 9,
+            "expected": 1.3210771140994821,
+            "actual": 1.35212788357165
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 47,
+            "column": 12,
+            "expected": 38.50427728902309,
+            "actual": 21.6413207656441
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 48,
+            "column": 7,
+            "expected": 74.4319222984689,
+            "actual": 76.1773934983029
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 48,
+            "column": 9,
+            "expected": 1.2683696421214126,
+            "actual": 1.29811363653538
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 48,
+            "column": 12,
+            "expected": 55.998523677326006,
+            "actual": 17.4942463883029
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 49,
+            "column": 7,
+            "expected": 79.8037686051665,
+            "actual": 81.262455795205
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 49,
+            "column": 9,
+            "expected": 1.4274226048327576,
+            "actual": 1.45351364169522
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 49,
+            "column": 12,
+            "expected": 81.353381866203,
+            "actual": 25.3548581888769
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 50,
+            "column": 7,
+            "expected": 31.819517627581497,
+            "actual": 79.2108453642119
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 50,
+            "column": 9,
+            "expected": 0.6533826734945074,
+            "actual": 1.62651723761416
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 50,
+            "column": 12,
+            "expected": 63.358171059680004,
+            "actual": 47.5560628042305
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 51,
+            "column": 6,
+            "expected": 114.88475054836701,
+            "actual": 115.884750548367
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 51,
+            "column": 7,
+            "expected": 61.1027791411329,
+            "actual": 66.1443504111472
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 51,
+            "column": 9,
+            "expected": 1.024908818221389,
+            "actual": 1.10947372549663
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 51,
+            "column": 12,
+            "expected": 69.88475054836701,
+            "actual": 6.52657948868627
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 52,
+            "column": 7,
+            "expected": 72.3723444979218,
+            "actual": 78.048864550711
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 52,
+            "column": 9,
+            "expected": 1.2421153249112193,
+            "actual": 1.33954055824655
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 52,
+            "column": 12,
+            "expected": 89.668216511314,
+            "actual": 19.7834659629473
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 53,
+            "column": 7,
+            "expected": 70.4580698189732,
+            "actual": 76.7743868143798
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 53,
+            "column": 9,
+            "expected": 1.2423230570003174,
+            "actual": 1.35369292930703
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 53,
+            "column": 12,
+            "expected": 109.727830608604,
+            "actual": 20.05961409729
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 54,
+            "column": 7,
+            "expected": 68.4553115727469,
+            "actual": 75.4483480032494
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 54,
+            "column": 9,
+            "expected": 1.2454143369620347,
+            "actual": 1.37263934886181
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 54,
+            "column": 12,
+            "expected": 130.210285301414,
+            "actual": 20.48245469281
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 55,
+            "column": 7,
+            "expected": 65.1919617223401,
+            "actual": 72.4710444631626
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 55,
+            "column": 9,
+            "expected": 1.254053081628682,
+            "actual": 1.39407580684498
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 55,
+            "column": 12,
+            "expected": 186.382006683463,
+            "actual": 20.4860346757993
+          },
+          {
+            "rule": "result",
+            "sheet": "逐年放行",
+            "row": 57,
+            "column": 7,
+            "expected": null,
+            "actual": 67.0532178881659
+          },
+          {
+            "rule": "result",
+            "sheet": "方案审批",
+            "row": 2,
+            "column": 4,
+            "expected": 0.24270223443709799,
+            "actual": 1.21583679855675
+          },
+          {
+            "rule": "result",
+            "sheet": "方案审批",
+            "row": 2,
+            "column": 5,
+            "expected": 0,
+            "actual": 19.9408146990921
+          },
+          {
+            "rule": "result",
+            "sheet": "方案审批",
+            "row": 3,
+            "column": 4,
+            "expected": 0.6533826734945074,
+            "actual": 1.10947372549663
+          },
+          {
+            "rule": "result",
+            "sheet": "方案审批",
+            "row": 3,
+            "column": 5,
+            "expected": 0,
+            "actual": 19.9408146990921
+          },
+          {
+            "rule": "result",
+            "sheet": "审批输入",
+            "row": 9,
+            "column": 2,
+            "expected": 2032,
+            "actual": "FY2032"
+          },
+          {
+            "rule": "result",
+            "sheet": "审批输入",
+            "row": 10,
+            "column": 2,
+            "expected": 2030,
+            "actual": "FY2030"
+          },
+          {
+            "rule": "result",
+            "sheet": "审批输入",
+            "row": 11,
+            "column": 2,
+            "expected": 2033,
+            "actual": "FY2033"
+          }
+        ],
+        "decisions": 59,
+        "decision_errors": 6,
+        "validity_equivalences": {
+          "supported_no_debt_funds": 5
+        },
+        "checkpoints": {
+          "values": {
+            "checked": 822,
+            "passed": 662
+          },
+          "actions": {
+            "checked": 59,
+            "passed": 53
+          },
+          "identifiers": {
+            "checked": 0,
+            "passed": 0
+          },
+          "headers": {
+            "checked": 29,
+            "passed": 29
+          }
+        }
+      }
+    },
+    "semantic": {
+      "layout": {
+        "no_debt_funds": {
+          "2038": [
+            69.97917279717701,
+            41.39475474723552
+          ],
+          "2039": [
+            9.884381788282845,
+            38.46879983822434
+          ]
+        }
+      },
+      "equivalent_source_diffs": {},
+      "normalized_formula_functions": 0
+    },
+    "scenario_operations": {
+      "0": {
+        "input_cells": 0,
+        "input_sheets": []
+      },
+      "1": {
+        "input_cells": 1,
+        "input_sheets": [
+          "审批输入"
+        ]
+      },
+      "2": {
+        "input_cells": 4,
+        "input_sheets": [
+          "Cash Flow",
+          "DSCR",
+          "P&L"
+        ]
+      }
+    },
+    "source_probe": {
+      "world": 2,
+      "edit": {
+        "Cash Flow": {
+          "G32": 44.940814699092094
+        },
+        "P&L": {
+          "E30": 35.5414129447949
+        },
+        "DSCR": {
+          "E7": 35.5414129447949,
+          "E22": 35.5414129447949
+        }
+      },
+      "original_recommendation": "B",
+      "recalculated_recommendation": "hold"
+    },
+    "passed": false
+  }
+}

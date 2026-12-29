@@ -1,0 +1,26 @@
+{
+  "id": "M20",
+  "model": "qwen3.8-flash",
+  "harness": "Pi",
+  "suite": "maintenance10",
+  "difficulty": "medium",
+  "repeat": 1,
+  "state": "turn_limit",
+  "submitted": 0,
+  "score": 0,
+  "category": "预算耗尽",
+  "artifact_sha256": "",
+  "task_hash": "8b5fd58c626eec2a235a27575ad02ff142d1269030bf799e12fbe865f3e096f7",
+  "plan_id": "6cb2e56c37fabcd9ebd81682ca846284252db6da0d3f81aa25e93670c3d3bf5f",
+  "trace_sha256": "658f9a471ec60535492162bda8ba91c393e82451cbca29ce17f18f1c5fd062a8",
+  "metrics": {
+    "turns": 44,
+    "tools": 44,
+    "tools_failed": 9,
+    "elapsed_ms": 398282,
+    "http_requests": 44,
+    "input_tokens": 684028,
+    "output_tokens": 12938
+  },
+  "grading_detail": null
+}

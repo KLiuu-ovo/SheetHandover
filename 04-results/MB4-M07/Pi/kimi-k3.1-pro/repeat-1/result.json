@@ -1,0 +1,138 @@
+{
+  "id": "MB4-M07",
+  "model": "kimi-k3.1-pro",
+  "harness": "Pi",
+  "suite": "mb10-v4",
+  "difficulty": "medium",
+  "repeat": 1,
+  "state": "submitted",
+  "submitted": 1,
+  "score": 1,
+  "category": "通过",
+  "artifact_sha256": "5dddc706c48c11a3b8a574021b7d8afd9e22c22ded25f3dd6aa0f920f62ae2bf",
+  "task_hash": "dad5ba8996d5c3008a51d8e55c4f05fa8da52a74dc3fae46d21c90a622d08c03",
+  "plan_id": "6ffde9b4d3616db9edcd90d96ee60d21e929222c848769eff109e69bc57b80e1",
+  "trace_sha256": "bf95ee2b38f21a9214471b7493f68d61bbe3f7be5b1fe22b476b9a5035d7758b",
+  "metrics": {
+    "turns": 12,
+    "tools": 23,
+    "tools_failed": 3,
+    "elapsed_ms": 98686,
+    "http_requests": 12,
+    "input_tokens": 113646,
+    "output_tokens": 4836
+  },
+  "grading_detail": {
+    "passed": true,
+    "structure": true,
+    "original": true,
+    "passed_cases": 15,
+    "cases": [
+      {
+        "case": "原始业务数据",
+        "passed": true,
+        "checks": 96,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "首档门槛下调，原低档以下进入档内",
+        "passed": true,
+        "checks": 96,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "只改首档费率，档内重新计提",
+        "passed": true,
+        "checks": 96,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "次档门槛上移，恰达者回落",
+        "passed": true,
+        "checks": 96,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "次档费率下调且上期实提独立更正",
+        "passed": true,
+        "checks": 96,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "原售当季和确认当季不同，按确认期归属",
+        "passed": true,
+        "checks": 96,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "开票调价且运费独立改动",
+        "passed": true,
+        "checks": 96,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "本季退货改归同政策另一经销商",
+        "passed": true,
+        "checks": 96,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "本季改用新协议",
+        "passed": true,
+        "checks": 96,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "一档临界值下调百分之一万元",
+        "passed": true,
+        "checks": 96,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "末笔开票运费改列，使净额下降",
+        "passed": true,
+        "checks": 96,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "新港二档门槛提高，原恰达者降档",
+        "passed": true,
+        "checks": 96,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "一笔第三季退货改为当季补开票",
+        "passed": true,
+        "checks": 96,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "政策、流水与主档独立换序",
+        "passed": true,
+        "checks": 96,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "主档轮换，按标识和当前行序重建报表",
+        "passed": true,
+        "checks": 96,
+        "errors": 0,
+        "examples": []
+      }
+    ]
+  }
+}

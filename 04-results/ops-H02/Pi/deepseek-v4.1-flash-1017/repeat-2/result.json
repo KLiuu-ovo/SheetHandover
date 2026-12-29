@@ -1,0 +1,468 @@
+{
+  "id": "ops-H02",
+  "model": "deepseek-v4.1-flash-1017",
+  "harness": "Pi",
+  "suite": "ops10",
+  "difficulty": "hard",
+  "repeat": 2,
+  "state": "submitted",
+  "submitted": 1,
+  "score": 0,
+  "category": "原始场景不符",
+  "artifact_sha256": "3b07cc3186aa1d50480a7877d026318269a8186c801df254cc786468b4453251",
+  "task_hash": "ed36224987459be7e661913de1f7b3159ba145994ba8fd888b8502a35e7a8d6b",
+  "plan_id": "568cc81899871cd55d23fd6aa18e4f33edad3d4ea8879ed703290ffee2aad84d",
+  "trace_sha256": "76e09b133101062099b5fee9aadf2098cb9534bdc0c8aec44300fa57e9f31daa",
+  "metrics": {
+    "turns": 26,
+    "tools": 33,
+    "tools_failed": 3,
+    "elapsed_ms": 72853,
+    "http_requests": 26,
+    "input_tokens": 266456,
+    "output_tokens": 3782
+  },
+  "grading_detail": {
+    "score": 0,
+    "cases": 4,
+    "targets": 882,
+    "checkpoints": {
+      "template": "passed",
+      "scenarios": {
+        "base": {
+          "checked": 882,
+          "passed": 878,
+          "failures": [
+            {
+              "case": "base",
+              "sheet": "CalcF",
+              "cell": "C51",
+              "actual": 1,
+              "expected": 2
+            },
+            {
+              "case": "base",
+              "sheet": "CalcF",
+              "cell": "D51",
+              "actual": 1,
+              "expected": 0
+            },
+            {
+              "case": "base",
+              "sheet": "Summary",
+              "cell": "C9",
+              "actual": 52,
+              "expected": 53
+            },
+            {
+              "case": "base",
+              "sheet": "Summary",
+              "cell": "D9",
+              "actual": 1,
+              "expected": 0
+            }
+          ]
+        },
+        "observations": {
+          "checked": 882,
+          "passed": 882,
+          "failures": []
+        },
+        "parameters": {
+          "checked": 882,
+          "passed": 828,
+          "failures": [
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "C13",
+              "actual": 0,
+              "expected": 3
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D13",
+              "actual": 3,
+              "expected": 0
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "C14",
+              "actual": 0,
+              "expected": 2
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D14",
+              "actual": 2,
+              "expected": 0
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "C15",
+              "actual": 0,
+              "expected": 2
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D15",
+              "actual": 2,
+              "expected": 0
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "C16",
+              "actual": 0,
+              "expected": 1
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D16",
+              "actual": 1,
+              "expected": 0
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "C17",
+              "actual": 0,
+              "expected": 1
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D17",
+              "actual": 1,
+              "expected": 0
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "C18",
+              "actual": 0,
+              "expected": 1
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D18",
+              "actual": 1,
+              "expected": 0
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "C19",
+              "actual": 0,
+              "expected": 2
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D19",
+              "actual": 2,
+              "expected": 0
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "C20",
+              "actual": 0,
+              "expected": 3
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D20",
+              "actual": 3,
+              "expected": 0
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "C21",
+              "actual": 0,
+              "expected": 2
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D21",
+              "actual": 2,
+              "expected": 0
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "C22",
+              "actual": 0,
+              "expected": 3
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D22",
+              "actual": 3,
+              "expected": 0
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "C23",
+              "actual": 0,
+              "expected": 3
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D23",
+              "actual": 3,
+              "expected": 0
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "C24",
+              "actual": 0,
+              "expected": 3
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D24",
+              "actual": 3,
+              "expected": 0
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "C25",
+              "actual": 0,
+              "expected": 2
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D25",
+              "actual": 2,
+              "expected": 0
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "C26",
+              "actual": 0,
+              "expected": 3
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D26",
+              "actual": 3,
+              "expected": 0
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "C27",
+              "actual": 0,
+              "expected": 3
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D27",
+              "actual": 3,
+              "expected": 0
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "C28",
+              "actual": 0,
+              "expected": 3
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D28",
+              "actual": 3,
+              "expected": 0
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "C29",
+              "actual": 0,
+              "expected": 3
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D29",
+              "actual": 3,
+              "expected": 0
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "C30",
+              "actual": 0,
+              "expected": 3
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D30",
+              "actual": 3,
+              "expected": 0
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "C31",
+              "actual": 0,
+              "expected": 3
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D31",
+              "actual": 3,
+              "expected": 0
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "C32",
+              "actual": 0,
+              "expected": 3
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D32",
+              "actual": 3,
+              "expected": 0
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "C33",
+              "actual": 0,
+              "expected": 2
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D33",
+              "actual": 2,
+              "expected": 0
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "C34",
+              "actual": 0,
+              "expected": 3
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D34",
+              "actual": 3,
+              "expected": 0
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "C35",
+              "actual": 0,
+              "expected": 3
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D35",
+              "actual": 3,
+              "expected": 0
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "C36",
+              "actual": 0,
+              "expected": 2
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D36",
+              "actual": 2,
+              "expected": 0
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "C37",
+              "actual": 0,
+              "expected": 2
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D37",
+              "actual": 2,
+              "expected": 0
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "C38",
+              "actual": 0,
+              "expected": 2
+            },
+            {
+              "case": "parameters",
+              "sheet": "CalcB",
+              "cell": "D38",
+              "actual": 3,
+              "expected": 1
+            },
+            {
+              "case": "parameters",
+              "sheet": "Summary",
+              "cell": "C5",
+              "actual": 15,
+              "expected": 78
+            },
+            {
+              "case": "parameters",
+              "sheet": "Summary",
+              "cell": "D5",
+              "actual": 88,
+              "expected": 25
+            }
+          ]
+        },
+        "exhausted": {
+          "checked": 882,
+          "passed": 882,
+          "failures": []
+        }
+      }
+    },
+    "case": "base",
+    "sheet": "CalcF",
+    "cell": "C51",
+    "actual": 1,
+    "expected": 2
+  }
+}

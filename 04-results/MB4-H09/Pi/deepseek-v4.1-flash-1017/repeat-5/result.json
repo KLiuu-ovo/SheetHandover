@@ -1,0 +1,26 @@
+{
+  "id": "MB4-H09",
+  "model": "deepseek-v4.1-flash-1017",
+  "harness": "Pi",
+  "suite": "mb10-v4",
+  "difficulty": "hard",
+  "repeat": 5,
+  "state": "environment_error",
+  "submitted": 0,
+  "score": 0,
+  "category": "环境故障",
+  "artifact_sha256": "",
+  "task_hash": "388922db3dedc3c0208653af4b43dc4b4538e2107086a149ef46276153bd2abd",
+  "plan_id": "b50696979957c0d4da4917137878585b2a3bfc0c3ee79972d4973454c1ea66f0",
+  "trace_sha256": "920e9870deed3ab2b022157ee6bfcd3de4e6893974c2297b87caaac840710ea7",
+  "metrics": {
+    "turns": 71,
+    "tools": 75,
+    "tools_failed": 5,
+    "elapsed_ms": 431353,
+    "http_requests": 71,
+    "input_tokens": 1511146,
+    "output_tokens": 12807
+  },
+  "grading_detail": null
+}

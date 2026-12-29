@@ -1,0 +1,50 @@
+{
+  "id": "ops-E01",
+  "model": "kimi-k3.1-pro",
+  "harness": "Pi",
+  "suite": "ops10",
+  "difficulty": "easy",
+  "repeat": 1,
+  "state": "submitted",
+  "submitted": 1,
+  "score": 1,
+  "category": "通过",
+  "artifact_sha256": "e1957c61f987417ff73c56cb6203652879999b968ff056d9317e6f606a83f1e3",
+  "task_hash": "0aa2f7657f3c8830ae160c1f7103a417e7a75b0b890d1f6e8ffc87e2d8d2c05a",
+  "plan_id": "6ec3eb0b96ec51fd18e688e62fdd02a2be6a64bd6e74fe0e721c64b68cef3367",
+  "trace_sha256": "e6767e2278f63ee04fdd4056d22688f3115d44c135e4aafa26342a5cf32aa1e2",
+  "metrics": {
+    "turns": 9,
+    "tools": 25,
+    "tools_failed": 1,
+    "elapsed_ms": 63938,
+    "http_requests": 9,
+    "input_tokens": 48572,
+    "output_tokens": 2561
+  },
+  "grading_detail": {
+    "score": 1,
+    "cases": 3,
+    "targets": 372,
+    "checkpoints": {
+      "template": "passed",
+      "scenarios": {
+        "base": {
+          "checked": 372,
+          "passed": 372,
+          "failures": []
+        },
+        "observations": {
+          "checked": 372,
+          "passed": 372,
+          "failures": []
+        },
+        "parameters": {
+          "checked": 372,
+          "passed": 372,
+          "failures": []
+        }
+      }
+    }
+  }
+}

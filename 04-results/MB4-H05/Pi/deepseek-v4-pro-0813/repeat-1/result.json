@@ -1,0 +1,145 @@
+{
+  "id": "MB4-H05",
+  "model": "deepseek-v4-pro-0813",
+  "harness": "Pi",
+  "suite": "mb10-v4",
+  "difficulty": "hard",
+  "repeat": 1,
+  "state": "submitted",
+  "submitted": 1,
+  "score": 1,
+  "category": "通过",
+  "artifact_sha256": "54b08758f54d160d811a3ae3019f9bc5d03b41b97c64d43ae4591b910d8cf685",
+  "task_hash": "368e676a5e83ba5923643212c00a7e542649b4ce4e5ae0ea6fb7a53080a6b955",
+  "plan_id": "661e6fc73cca36e51b7064859e548fd1af601c70249756fa8c610f5d9e37b08f",
+  "trace_sha256": "2b14fd800e7a5418c61d20b2f0eaf5a44bd9d7b354098556340ac6afea8c0b07",
+  "metrics": {
+    "turns": 13,
+    "tools": 18,
+    "tools_failed": 2,
+    "elapsed_ms": 127777,
+    "http_requests": 13,
+    "input_tokens": 114991,
+    "output_tokens": 8120
+  },
+  "grading_detail": {
+    "passed": true,
+    "structure": true,
+    "original": true,
+    "passed_cases": 16,
+    "cases": [
+      {
+        "case": "原始业务数据",
+        "passed": true,
+        "checks": 132,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "产能卡重新排序",
+        "passed": true,
+        "checks": 132,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "乙先于加班，甲退出",
+        "passed": true,
+        "checks": 132,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "甲可用工时收缩",
+        "passed": true,
+        "checks": 132,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "三路同价且需求只覆盖部分甲",
+        "passed": true,
+        "checks": 132,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "闲置恰好满足投产",
+        "passed": true,
+        "checks": 132,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "零次品且部分交货改归其他询价单",
+        "passed": true,
+        "checks": 132,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "工时单耗上升且加班无额度",
+        "passed": true,
+        "checks": 132,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "末单交货扩大并调整报价条款",
+        "passed": true,
+        "checks": 132,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "乙限额收紧且甲先于乙",
+        "passed": true,
+        "checks": 132,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "加班溢价提高且两条挤占渠道同价",
+        "passed": true,
+        "checks": 132,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "订单重排且末批数量变化",
+        "passed": true,
+        "checks": 132,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "变更台账末笔数量更正",
+        "passed": true,
+        "checks": 132,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "取消量改归另一询价单",
+        "passed": true,
+        "checks": 132,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "批次明细末行单独增量",
+        "passed": true,
+        "checks": 132,
+        "errors": 0,
+        "examples": []
+      },
+      {
+        "case": "主档轮换，按标识和当前行序重建报表",
+        "passed": true,
+        "checks": 132,
+        "errors": 0,
+        "examples": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,451 @@
+{
+  "id": "MB4-E08",
+  "model": "kimi-k3.1-pro",
+  "harness": "Pi",
+  "suite": "mb10-v4",
+  "difficulty": "easy",
+  "repeat": 1,
+  "state": "submitted",
+  "submitted": 1,
+  "score": 0,
+  "category": "原始场景不符",
+  "artifact_sha256": "318d77a0c71237fbff70272d2c45adf8a1222095e2752eaee96800c34953b4a2",
+  "task_hash": "16c3c7f2817ad7871b5c78f77fd0ec38d5f62104760606396d427356163b5551",
+  "plan_id": "6ffde9b4d3616db9edcd90d96ee60d21e929222c848769eff109e69bc57b80e1",
+  "trace_sha256": "6d6dbf231d5769e860fe82c28a3ec1dad47dde0a13d5d29d6a4dbaea60d7ba64",
+  "metrics": {
+    "turns": 19,
+    "tools": 28,
+    "tools_failed": 3,
+    "elapsed_ms": 99085,
+    "http_requests": 19,
+    "input_tokens": 158099,
+    "output_tokens": 4099
+  },
+  "grading_detail": {
+    "passed": false,
+    "structure": true,
+    "original": false,
+    "passed_cases": 0,
+    "cases": [
+      {
+        "case": "原始业务数据",
+        "passed": false,
+        "checks": 180,
+        "errors": 145,
+        "examples": [
+          {
+            "cell": "C6",
+            "metric": "本季验收（万元）",
+            "expected": 58.0,
+            "got": "200"
+          },
+          {
+            "cell": "D6",
+            "metric": "累计验收（万元）",
+            "expected": 538.0,
+            "got": "680"
+          },
+          {
+            "cell": "E6",
+            "metric": "季末应留（万元）",
+            "expected": 13.45,
+            "got": "20"
+          },
+          {
+            "cell": "F6",
+            "metric": "本季补扣（万元）",
+            "expected": -10.55,
+            "got": "0"
+          },
+          {
+            "cell": "G6",
+            "metric": "本季实付（万元）",
+            "expected": 68.55,
+            "got": "194"
+          }
+        ]
+      },
+      {
+        "case": "月度验收表首尾记录换序，合同结果不变",
+        "passed": false,
+        "checks": 180,
+        "errors": 145,
+        "examples": [
+          {
+            "cell": "C6",
+            "metric": "本季验收（万元）",
+            "expected": 58.0,
+            "got": "200"
+          },
+          {
+            "cell": "D6",
+            "metric": "累计验收（万元）",
+            "expected": 538.0,
+            "got": "680"
+          },
+          {
+            "cell": "E6",
+            "metric": "季末应留（万元）",
+            "expected": 13.45,
+            "got": "20"
+          },
+          {
+            "cell": "F6",
+            "metric": "本季补扣（万元）",
+            "expected": -10.55,
+            "got": "0"
+          },
+          {
+            "cell": "G6",
+            "metric": "本季实付（万元）",
+            "expected": 68.55,
+            "got": "194"
+          }
+        ]
+      },
+      {
+        "case": "首份合同追溯下调，补扣转退还",
+        "passed": false,
+        "checks": 180,
+        "errors": 145,
+        "examples": [
+          {
+            "cell": "C6",
+            "metric": "本季验收（万元）",
+            "expected": 58.0,
+            "got": "200"
+          },
+          {
+            "cell": "D6",
+            "metric": "累计验收（万元）",
+            "expected": 538.0,
+            "got": "680"
+          },
+          {
+            "cell": "E6",
+            "metric": "季末应留（万元）",
+            "expected": 13.45,
+            "got": "20"
+          },
+          {
+            "cell": "F6",
+            "metric": "本季补扣（万元）",
+            "expected": -10.55,
+            "got": "-8"
+          },
+          {
+            "cell": "G6",
+            "metric": "本季实付（万元）",
+            "expected": 68.55,
+            "got": "202"
+          }
+        ]
+      },
+      {
+        "case": "原零进度合同增加一月工程量",
+        "passed": false,
+        "checks": 180,
+        "errors": 145,
+        "examples": [
+          {
+            "cell": "C6",
+            "metric": "本季验收（万元）",
+            "expected": 58.0,
+            "got": "200"
+          },
+          {
+            "cell": "D6",
+            "metric": "累计验收（万元）",
+            "expected": 538.0,
+            "got": "680"
+          },
+          {
+            "cell": "E6",
+            "metric": "季末应留（万元）",
+            "expected": 13.45,
+            "got": "20"
+          },
+          {
+            "cell": "F6",
+            "metric": "本季补扣（万元）",
+            "expected": -10.55,
+            "got": "0"
+          },
+          {
+            "cell": "G6",
+            "metric": "本季实付（万元）",
+            "expected": 68.55,
+            "got": "194"
+          }
+        ]
+      },
+      {
+        "case": "年初累计验收漏记，实留暂不变",
+        "passed": false,
+        "checks": 180,
+        "errors": 145,
+        "examples": [
+          {
+            "cell": "C6",
+            "metric": "本季验收（万元）",
+            "expected": 58.0,
+            "got": "200"
+          },
+          {
+            "cell": "D6",
+            "metric": "累计验收（万元）",
+            "expected": 538.0,
+            "got": "680"
+          },
+          {
+            "cell": "E6",
+            "metric": "季末应留（万元）",
+            "expected": 13.45,
+            "got": "20"
+          },
+          {
+            "cell": "F6",
+            "metric": "本季补扣（万元）",
+            "expected": -10.55,
+            "got": "0"
+          },
+          {
+            "cell": "G6",
+            "metric": "本季实付（万元）",
+            "expected": 68.55,
+            "got": "194"
+          }
+        ]
+      },
+      {
+        "case": "原补扣合同实际留存恰等于应留",
+        "passed": false,
+        "checks": 180,
+        "errors": 145,
+        "examples": [
+          {
+            "cell": "C6",
+            "metric": "本季验收（万元）",
+            "expected": 58.0,
+            "got": "200"
+          },
+          {
+            "cell": "D6",
+            "metric": "累计验收（万元）",
+            "expected": 538.0,
+            "got": "680"
+          },
+          {
+            "cell": "E6",
+            "metric": "季末应留（万元）",
+            "expected": 13.45,
+            "got": "20"
+          },
+          {
+            "cell": "F6",
+            "metric": "本季补扣（万元）",
+            "expected": -10.55,
+            "got": "0"
+          },
+          {
+            "cell": "G6",
+            "metric": "本季实付（万元）",
+            "expected": 68.55,
+            "got": "200"
+          }
+        ]
+      },
+      {
+        "case": "原退还合同调低期初留存",
+        "passed": false,
+        "checks": 180,
+        "errors": 145,
+        "examples": [
+          {
+            "cell": "C6",
+            "metric": "本季验收（万元）",
+            "expected": 58.0,
+            "got": "200"
+          },
+          {
+            "cell": "D6",
+            "metric": "累计验收（万元）",
+            "expected": 538.0,
+            "got": "680"
+          },
+          {
+            "cell": "E6",
+            "metric": "季末应留（万元）",
+            "expected": 13.45,
+            "got": "20"
+          },
+          {
+            "cell": "F6",
+            "metric": "本季补扣（万元）",
+            "expected": 2.45,
+            "got": "13"
+          },
+          {
+            "cell": "G6",
+            "metric": "本季实付（万元）",
+            "expected": 55.55,
+            "got": "194"
+          }
+        ]
+      },
+      {
+        "case": "新签合同二月进度推迟至下季",
+        "passed": false,
+        "checks": 180,
+        "errors": 145,
+        "examples": [
+          {
+            "cell": "C6",
+            "metric": "本季验收（万元）",
+            "expected": 58.0,
+            "got": "200"
+          },
+          {
+            "cell": "D6",
+            "metric": "累计验收（万元）",
+            "expected": 538.0,
+            "got": "680"
+          },
+          {
+            "cell": "E6",
+            "metric": "季末应留（万元）",
+            "expected": 13.45,
+            "got": "20"
+          },
+          {
+            "cell": "F6",
+            "metric": "本季补扣（万元）",
+            "expected": -10.55,
+            "got": "0"
+          },
+          {
+            "cell": "G6",
+            "metric": "本季实付（万元）",
+            "expected": 68.55,
+            "got": "194"
+          }
+        ]
+      },
+      {
+        "case": "末份合同三月追加验收",
+        "passed": false,
+        "checks": 180,
+        "errors": 145,
+        "examples": [
+          {
+            "cell": "C6",
+            "metric": "本季验收（万元）",
+            "expected": 58.0,
+            "got": "200"
+          },
+          {
+            "cell": "D6",
+            "metric": "累计验收（万元）",
+            "expected": 538.0,
+            "got": "680"
+          },
+          {
+            "cell": "E6",
+            "metric": "季末应留（万元）",
+            "expected": 13.45,
+            "got": "20"
+          },
+          {
+            "cell": "F6",
+            "metric": "本季补扣（万元）",
+            "expected": -10.55,
+            "got": "0"
+          },
+          {
+            "cell": "G6",
+            "metric": "本季实付（万元）",
+            "expected": 68.55,
+            "got": "194"
+          }
+        ]
+      },
+      {
+        "case": "零进度合同质保全部释放",
+        "passed": false,
+        "checks": 180,
+        "errors": 144,
+        "examples": [
+          {
+            "cell": "C6",
+            "metric": "本季验收（万元）",
+            "expected": 58.0,
+            "got": "200"
+          },
+          {
+            "cell": "D6",
+            "metric": "累计验收（万元）",
+            "expected": 538.0,
+            "got": "680"
+          },
+          {
+            "cell": "E6",
+            "metric": "季末应留（万元）",
+            "expected": 13.45,
+            "got": "20"
+          },
+          {
+            "cell": "F6",
+            "metric": "本季补扣（万元）",
+            "expected": -10.55,
+            "got": "0"
+          },
+          {
+            "cell": "G6",
+            "metric": "本季实付（万元）",
+            "expected": 68.55,
+            "got": "194"
+          }
+        ]
+      },
+      {
+        "case": "主档轮换，按标识和当前行序重建报表",
+        "passed": false,
+        "checks": 180,
+        "errors": 145,
+        "examples": [
+          {
+            "cell": "C6",
+            "metric": "本季验收（万元）",
+            "expected": 125.0,
+            "got": "58"
+          },
+          {
+            "cell": "D6",
+            "metric": "累计验收（万元）",
+            "expected": 1085.0,
+            "got": "1018"
+          },
+          {
+            "cell": "E6",
+            "metric": "季末应留（万元）",
+            "expected": 54.25,
+            "got": "26.9"
+          },
+          {
+            "cell": "F6",
+            "metric": "本季补扣（万元）",
+            "expected": 25.45,
+            "got": "-15.35"
+          },
+          {
+            "cell": "G6",
+            "metric": "本季实付（万元）",
+            "expected": 99.55,
+            "got": "68.55"
+          }
+        ]
+      }
+    ]
+  }
+}

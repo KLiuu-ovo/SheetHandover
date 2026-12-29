@@ -1,0 +1,142 @@
+{
+  "id": "SBD10",
+  "model": "kimi-k3.1-pro",
+  "harness": "Pi",
+  "suite": "v5-r1",
+  "difficulty": "hard",
+  "repeat": 1,
+  "state": "submitted",
+  "submitted": 1,
+  "score": 1,
+  "category": "通过",
+  "artifact_sha256": "029100406c04401a0bcc7b3bd44e68b5254b0283564c86fe860665d000463fb4",
+  "task_hash": "f4d1a43b033bbc6a66029557957a8029ea1026b6bf35ddd314e8186d0cf2cce6",
+  "plan_id": "2b7e10b3d33d7ed983e10f04069aa2703e4d7e01273b57a2f3446939c034e9a7",
+  "trace_sha256": "c525e38ef5e37e01d64497f758906ddd7f724f7d45ca46da170a2748293595cd",
+  "metrics": {
+    "turns": 19,
+    "tools": 45,
+    "tools_failed": 18,
+    "elapsed_ms": 320290,
+    "http_requests": 19,
+    "input_tokens": 273276,
+    "output_tokens": 16227
+  },
+  "grading_detail": {
+    "artifact_sha256": "029100406c04401a0bcc7b3bd44e68b5254b0283564c86fe860665d000463fb4",
+    "scope_errors": [],
+    "worlds": {
+      "0": {
+        "checked": 910,
+        "failures": [],
+        "decisions": 74,
+        "decision_errors": 0,
+        "checkpoints": {
+          "values": {
+            "checked": 836,
+            "passed": 836
+          },
+          "actions": {
+            "checked": 74,
+            "passed": 74
+          },
+          "identifiers": {
+            "checked": 0,
+            "passed": 0
+          },
+          "headers": {
+            "checked": 0,
+            "passed": 0
+          }
+        }
+      },
+      "1": {
+        "checked": 910,
+        "failures": [],
+        "decisions": 74,
+        "decision_errors": 0,
+        "checkpoints": {
+          "values": {
+            "checked": 836,
+            "passed": 836
+          },
+          "actions": {
+            "checked": 74,
+            "passed": 74
+          },
+          "identifiers": {
+            "checked": 0,
+            "passed": 0
+          },
+          "headers": {
+            "checked": 0,
+            "passed": 0
+          }
+        }
+      },
+      "2": {
+        "checked": 910,
+        "failures": [],
+        "decisions": 74,
+        "decision_errors": 0,
+        "checkpoints": {
+          "values": {
+            "checked": 836,
+            "passed": 836
+          },
+          "actions": {
+            "checked": 74,
+            "passed": 74
+          },
+          "identifiers": {
+            "checked": 0,
+            "passed": 0
+          },
+          "headers": {
+            "checked": 0,
+            "passed": 0
+          }
+        }
+      }
+    },
+    "semantic": {
+      "layout": {},
+      "equivalent_source_diffs": {},
+      "normalized_formula_functions": 0
+    },
+    "scenario_operations": {
+      "0": {
+        "input_cells": 0,
+        "input_sheets": []
+      },
+      "1": {
+        "input_cells": 2,
+        "input_sheets": [
+          "Cashflow (Monthly)",
+          "审批输入"
+        ]
+      },
+      "2": {
+        "input_cells": 2,
+        "input_sheets": [
+          "Cashflow (Monthly)"
+        ]
+      }
+    },
+    "source_probe": {
+      "world": 2,
+      "edit": {
+        "Cashflow (Monthly)": {
+          "AM60": 15.65625,
+          "AM74": 3.6335473246940335
+        }
+      },
+      "sheet": "分红月度审批",
+      "row": 31,
+      "column": 22,
+      "original_decision": "hold",
+      "recalculated_decision": "release"
+    },
+    "passed": true
+  }
+}

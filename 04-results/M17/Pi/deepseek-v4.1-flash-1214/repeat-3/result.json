@@ -1,0 +1,30 @@
+{
+  "id": "M17",
+  "model": "deepseek-v4.1-flash-1214",
+  "harness": "Pi",
+  "suite": "maintenance10",
+  "difficulty": "medium",
+  "repeat": 3,
+  "state": "submitted",
+  "submitted": 1,
+  "score": 0,
+  "category": "固定约束不符",
+  "artifact_sha256": "d84d726141ec9b49009e596a02fad24c3151174870dd18df4cef139c0b2cfa6f",
+  "task_hash": "9a7537ed4e1ca67e7a2685d62c5fe3e04f68858e6d34b53440d75416a5b73d89",
+  "plan_id": "495407bbec5ebfc2d83ae9c4e7147f2125d13ba3f717b80d61c5f7cda0ec59c9",
+  "trace_sha256": "68d02b3a95f36812ae6335460711547946430cddca59f3f1c3c36ad3c8c1968b",
+  "metrics": {
+    "turns": 26,
+    "tools": 29,
+    "tools_failed": 0,
+    "elapsed_ms": 81931,
+    "http_requests": 26,
+    "input_tokens": 412879,
+    "output_tokens": 6423
+  },
+  "grading_detail": {
+    "score": 0,
+    "rule": "template_or_values",
+    "detail": "交接!C5 交接或补录值不符"
+  }
+}

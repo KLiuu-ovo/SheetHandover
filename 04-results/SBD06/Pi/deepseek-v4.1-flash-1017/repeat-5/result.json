@@ -1,0 +1,681 @@
+{
+  "id": "SBD06",
+  "model": "deepseek-v4.1-flash-1017",
+  "harness": "Pi",
+  "suite": "v5-r1",
+  "difficulty": "medium",
+  "repeat": 5,
+  "state": "submitted",
+  "submitted": 1,
+  "score": 0,
+  "category": "原始场景不符",
+  "artifact_sha256": "10a942df8688b1923973dad56df722d0e54888916e52d0a6b499db6b0b9894a5",
+  "task_hash": "23698d2a23fa38d48c5428a14eaf0e78beee5b28502b412b5e8b98a5a6df6638",
+  "plan_id": "5c01a0fd512e1d56de49b3544eaf8e52a0e16edb67b590bc5466037a4be1c058",
+  "trace_sha256": "7988f7ff03f36f34448f1c3aa2252fc3c092611dea8b9f22734d55cadc3a98f6",
+  "metrics": {
+    "turns": 19,
+    "tools": 33,
+    "tools_failed": 12,
+    "elapsed_ms": 67288,
+    "http_requests": 19,
+    "input_tokens": 298725,
+    "output_tokens": 5358
+  },
+  "grading_detail": {
+    "artifact_sha256": "10a942df8688b1923973dad56df722d0e54888916e52d0a6b499db6b0b9894a5",
+    "scope_errors": [],
+    "worlds": {
+      "0": {
+        "checked": 682,
+        "failures": [
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 2,
+            "column": 5,
+            "expected": 0,
+            "actual": 11613
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 2,
+            "column": 6,
+            "expected": 0,
+            "actual": 10750
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 3,
+            "column": 5,
+            "expected": 0,
+            "actual": 33817
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 3,
+            "column": 6,
+            "expected": 0,
+            "actual": 31819
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 4,
+            "column": 5,
+            "expected": 0,
+            "actual": 10504
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 4,
+            "column": 6,
+            "expected": 0,
+            "actual": 9809
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 5,
+            "column": 5,
+            "expected": 0,
+            "actual": 44321
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 5,
+            "column": 6,
+            "expected": 0,
+            "actual": 41628
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 6,
+            "column": 5,
+            "expected": 0,
+            "actual": 10883
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 6,
+            "column": 6,
+            "expected": 0,
+            "actual": 10597
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 7,
+            "column": 5,
+            "expected": 0,
+            "actual": 12076
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 7,
+            "column": 6,
+            "expected": 0,
+            "actual": 11607
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 8,
+            "column": 5,
+            "expected": 0,
+            "actual": 22959
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 8,
+            "column": 6,
+            "expected": 0,
+            "actual": 22204
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 9,
+            "column": 5,
+            "expected": 0,
+            "actual": 11602
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 9,
+            "column": 6,
+            "expected": 0,
+            "actual": 11613
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 10,
+            "column": 5,
+            "expected": 0,
+            "actual": 34561
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 10,
+            "column": 6,
+            "expected": 0,
+            "actual": 33817
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 11,
+            "column": 5,
+            "expected": 0,
+            "actual": 11336
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 11,
+            "column": 6,
+            "expected": 0,
+            "actual": 10504
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 12,
+            "column": 5,
+            "expected": 0,
+            "actual": 45897
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 12,
+            "column": 6,
+            "expected": 0,
+            "actual": 44321
+          }
+        ],
+        "decisions": 88,
+        "decision_errors": 0,
+        "validity_equivalences": {
+          "formatted_percent_outputs_correct": 0,
+          "display_precision_accepted": 0
+        },
+        "checkpoints": {
+          "values": {
+            "checked": 594,
+            "passed": 572
+          },
+          "actions": {
+            "checked": 88,
+            "passed": 88
+          },
+          "identifiers": {
+            "checked": 99,
+            "passed": 99
+          },
+          "headers": {
+            "checked": 0,
+            "passed": 0
+          }
+        }
+      },
+      "1": {
+        "checked": 682,
+        "failures": [
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 2,
+            "column": 5,
+            "expected": 10,
+            "actual": 11603
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 2,
+            "column": 6,
+            "expected": 0,
+            "actual": 10750
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 3,
+            "column": 5,
+            "expected": 0,
+            "actual": 33817
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 3,
+            "column": 6,
+            "expected": 0,
+            "actual": 31819
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 4,
+            "column": 5,
+            "expected": 0,
+            "actual": 10504
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 4,
+            "column": 6,
+            "expected": 0,
+            "actual": 9809
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 5,
+            "column": 5,
+            "expected": 0,
+            "actual": 44321
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 5,
+            "column": 6,
+            "expected": 0,
+            "actual": 41628
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 6,
+            "column": 5,
+            "expected": 0,
+            "actual": 10883
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 6,
+            "column": 6,
+            "expected": 0,
+            "actual": 10597
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 7,
+            "column": 5,
+            "expected": 0,
+            "actual": 12076
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 7,
+            "column": 6,
+            "expected": 0,
+            "actual": 11607
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 8,
+            "column": 5,
+            "expected": 0,
+            "actual": 22959
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 8,
+            "column": 6,
+            "expected": 0,
+            "actual": 22204
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 9,
+            "column": 5,
+            "expected": 0,
+            "actual": 11602
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 9,
+            "column": 6,
+            "expected": 0,
+            "actual": 11613
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 10,
+            "column": 5,
+            "expected": 0,
+            "actual": 34561
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 10,
+            "column": 6,
+            "expected": 0,
+            "actual": 33817
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 11,
+            "column": 5,
+            "expected": 0,
+            "actual": 11336
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 11,
+            "column": 6,
+            "expected": 0,
+            "actual": 10504
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 12,
+            "column": 5,
+            "expected": -467,
+            "actual": 46364
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 12,
+            "column": 6,
+            "expected": -731,
+            "actual": 45052
+          }
+        ],
+        "decisions": 88,
+        "decision_errors": 0,
+        "validity_equivalences": {
+          "formatted_percent_outputs_correct": 0,
+          "display_precision_accepted": 0
+        },
+        "checkpoints": {
+          "values": {
+            "checked": 594,
+            "passed": 572
+          },
+          "actions": {
+            "checked": 88,
+            "passed": 88
+          },
+          "identifiers": {
+            "checked": 99,
+            "passed": 99
+          },
+          "headers": {
+            "checked": 0,
+            "passed": 0
+          }
+        }
+      },
+      "2": {
+        "checked": 682,
+        "failures": [
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 2,
+            "column": 5,
+            "expected": 0,
+            "actual": 11613
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 2,
+            "column": 6,
+            "expected": 0,
+            "actual": 10750
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 3,
+            "column": 5,
+            "expected": 0,
+            "actual": 33817
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 3,
+            "column": 6,
+            "expected": 0,
+            "actual": 31819
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 4,
+            "column": 5,
+            "expected": 0,
+            "actual": 10504
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 4,
+            "column": 6,
+            "expected": 0,
+            "actual": 9809
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 5,
+            "column": 5,
+            "expected": 0,
+            "actual": 44321
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 5,
+            "column": 6,
+            "expected": 0,
+            "actual": 41628
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 6,
+            "column": 5,
+            "expected": 0,
+            "actual": 10883
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 6,
+            "column": 6,
+            "expected": 0,
+            "actual": 10597
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 7,
+            "column": 5,
+            "expected": 0,
+            "actual": 12076
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 7,
+            "column": 6,
+            "expected": 0,
+            "actual": 11607
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 8,
+            "column": 5,
+            "expected": 0,
+            "actual": 22959
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 8,
+            "column": 6,
+            "expected": 0,
+            "actual": 22204
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 9,
+            "column": 5,
+            "expected": 0,
+            "actual": 11602
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 9,
+            "column": 6,
+            "expected": 0,
+            "actual": 11613
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 10,
+            "column": 5,
+            "expected": 0,
+            "actual": 34561
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 10,
+            "column": 6,
+            "expected": 0,
+            "actual": 33817
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 11,
+            "column": 5,
+            "expected": 0,
+            "actual": 11336
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 11,
+            "column": 6,
+            "expected": 0,
+            "actual": 10504
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 12,
+            "column": 5,
+            "expected": 0,
+            "actual": 45897
+          },
+          {
+            "rule": "result",
+            "sheet": "披露对勾",
+            "row": 12,
+            "column": 6,
+            "expected": 0,
+            "actual": 44321
+          }
+        ],
+        "decisions": 88,
+        "decision_errors": 0,
+        "validity_equivalences": {
+          "formatted_percent_outputs_correct": 0,
+          "display_precision_accepted": 0
+        },
+        "checkpoints": {
+          "values": {
+            "checked": 594,
+            "passed": 572
+          },
+          "actions": {
+            "checked": 88,
+            "passed": 88
+          },
+          "identifiers": {
+            "checked": 99,
+            "passed": 99
+          },
+          "headers": {
+            "checked": 0,
+            "passed": 0
+          }
+        }
+      }
+    },
+    "semantic": {
+      "layout": {
+        "分部发稿复核": {
+          "row_offset": 0,
+          "column_offset": 2,
+          "identified_by_headers": 7
+        },
+        "披露对勾": {
+          "row_offset": 0,
+          "column_offset": 1,
+          "identified_by_headers": 6
+        }
+      },
+      "equivalent_source_diffs": {},
+      "normalized_formula_functions": 0
+    },
+    "scenario_operations": {
+      "0": {
+        "input_cells": 0,
+        "input_sheets": []
+      },
+      "1": {
+        "input_cells": 3,
+        "input_sheets": [
+          "内部交易脚注"
+        ]
+      },
+      "2": {
+        "input_cells": 1,
+        "input_sheets": [
+          "候发台账"
+        ]
+      }
+    },
+    "passed": false
+  }
+}
